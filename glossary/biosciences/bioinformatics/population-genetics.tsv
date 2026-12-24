@@ -2,7 +2,7 @@
 allele	allele	keep
 co-segregation	co-segregation	keep
 compound heterozygous	compound heterozygous	keep
-genetic ancestry	genetic ancestry	keep
+genetic ancestry	유전적 계통	translate
 genetic architecture	유전적 조성	translate
 genetic relatedness	genetic relatedness	keep
 genome	genome	keep

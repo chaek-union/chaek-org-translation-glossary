@@ -17,4 +17,5 @@ log2 fold change	log2 fold change	keep
 multi-omics	멀티오믹스	translate
 omics	오믹스	translate
 peak calling	peak calling	keep
+phosphopeptide enrichment	인산화 펩타이드 농축	translate
 proteogenomic	proteogenomic	keep

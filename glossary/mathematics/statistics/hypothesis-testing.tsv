@@ -2,6 +2,7 @@
 binomial test	binomial test	keep
 Bonferroni correction	Bonferroni correction	keep
 confidence interval	confidence interval	keep
+enrichment test	enrichment 검정	translate
 false discovery rate	false discovery rate	keep
 family of tests	family of tests	keep
 family-wise error rate	family-wise error rate	keep
