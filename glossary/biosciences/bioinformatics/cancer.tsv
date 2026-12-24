@@ -1,5 +1,6 @@
 #en	ko	mode
 copy number signature	copy number 시그니쳐	translate
+exposure	exposure	keep
 gene fusion	gene fusion	keep
 loss of heterozygosity	loss of heterozygosity	keep
 loss-of-heterozygosity	loss-of-heterozygosity	keep

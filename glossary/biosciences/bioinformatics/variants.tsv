@@ -1,6 +1,7 @@
 #en	ko	mode
 allele balance	allele balance	keep
 allele-specific copy number	allele-specific copy number	keep
+call rate	판정률	translate
 common variant	common variant	keep
 copy number variant	copy number variant	keep
 cryptic exon	cryptic exon	keep
@@ -11,6 +12,8 @@ frameshift variant	frameshift variant	keep
 gain of function	gain of function	keep
 gain-of-function	gain-of-function	keep
 gene constraint	gene constraint	keep
+genotype call	genotype 판정	translate
+genotype likelihood	유전형 우도	translate
 loss of function	loss of function	keep
 loss-of-function	loss-of-function	keep
 missense variant	missense variant	keep
@@ -24,6 +27,7 @@ protein-truncating variant	protein-truncating variant	keep
 rare deleterious variant	rare deleterious variant	keep
 rare noncoding variant	rare noncoding variant	keep
 rare variant	rare variant	keep
+reference call	기준 서열과 일치한다는 판정	translate
 single-nucleotide variant	single-nucleotide variant	keep
 splicing variant	splicing variant	keep
 structural variant	structural variant	keep

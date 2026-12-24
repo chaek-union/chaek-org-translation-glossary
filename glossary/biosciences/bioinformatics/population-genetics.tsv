@@ -1,5 +1,8 @@
 #en	ko	mode
 allele	allele	keep
+allele count	allele의 갯수	translate
+allele frequency	allele의 빈도	translate
+allele number	allele의 총 갯수	translate
 co-segregation	co-segregation	keep
 compound heterozygous	compound heterozygous	keep
 genetic ancestry	유전적 계통	translate
