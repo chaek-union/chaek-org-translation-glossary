@@ -3,6 +3,7 @@ allele	allele	keep
 allele count	allele의 갯수	translate
 allele frequency	allele의 빈도	translate
 allele number	allele의 총 갯수	translate
+alternate allele	alternate allele	keep
 co-segregation	co-segregation	keep
 compound heterozygous	compound heterozygous	keep
 genetic ancestry	유전적 계통	translate
@@ -19,6 +20,7 @@ joint genotyping	joint genotyping	keep
 linkage disequilibrium	linkage disequilibrium	keep
 Mendelian violation	Mendelian violation	keep
 population stratification	population stratification	keep
+reference allele	reference allele	keep
 reference panel	reference panel	keep
 SNP array	SNP array	keep
 transmission bias	transmission bias	keep

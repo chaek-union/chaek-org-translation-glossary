@@ -1,10 +1,12 @@
 #en	ko	mode
 aligner	aligner	keep
 callset	callset	keep
+coverage	coverage	keep
 long-read	롱리드	translate
 long-read sequencing	롱리드 시퀀싱	translate
 low-complexity region	low-complexity region	keep
 multiple sequence alignment	multiple sequence alignment	keep
+read depth	해당 위치의 read 수	translate
 sequencing	시퀀싱	translate
 short-read	숏리드	translate
 short-read sequencing	숏리드 시퀀싱	translate

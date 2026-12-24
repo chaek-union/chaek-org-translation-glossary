@@ -37,5 +37,6 @@ tandem repeat	tandem repeat	keep
 tandem repeat expansion	tandem repeat expansion	keep
 trinucleotide context	trinucleotide context	keep
 ultra-rare variant	극희귀변이	translate
+variant	variant	keep
 variant caller	variant caller	keep
 variant calling	variant calling	keep
