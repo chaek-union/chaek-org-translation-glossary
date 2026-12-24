@@ -47,6 +47,7 @@ genome	genome	keep
 - 여러 단어가 겹치면 긴 표현을 먼저 읽는다. `ultra-rare variant`는 ‘극희귀변이’로 쓰고 `rare variant`는 영어로 둔다.
 - 실험에서 분리하는 과정은 ‘인산화 펩타이드 농축’, 통계적 검정은 ‘enrichment 검정’으로 구별한다. 암에서 관찰한 패턴을 일컫는 signature는 ‘시그니쳐’로 쓴다.
 - reference allele과 alternate allele은 영어로 쓰고 처음 나올 때 각각 기준 서열에 있는 allele과 그와 다른 allele이라고 풀이한다. variant와 mutation은 구분해 원문을 쓴다. read depth는 ‘해당 위치의 read 수’로 풀고 coverage는 영어로 쓴다.
+- 유전적 관계의 단계와 한국의 촌수는 다르다. 예를 들어 사촌은 유전적으로 3단계 친족이다.
 - 새 용어를 제안할 때는 해당 소분류 파일에 탭으로 구분한 한 줄을 추가한다. 뜻이 여러 개인 단어는 문맥을 알 수 있는 구로 쓴다. 다른 표기가 필요하면 기존 행의 변경 이유를 PR에 적는다.
 - 저장소 루트에서 `python3 check.py`로 중복과 형식을 검사한다. `python3 check.py chapter.md`로 원고에 등장하는 표제어를 찾는다. 검색 결과에는 코드와 링크도 포함되므로 본문 문맥을 대조한다.
 
@@ -64,7 +65,7 @@ genome	genome	keep
 | 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 6 |
 | 생명과학 | 대사체학 | [질량분석](glossary/biosciences/metabolomics/mass-spectrometry.tsv) | 14 |
 | 생명과학 | 대사체학 | [화합물 동정](glossary/biosciences/metabolomics/identification.tsv) | 8 |
-| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 6 |
+| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 8 |
 | 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 7 |
 | 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 5 |
 | 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 8 |
