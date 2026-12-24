@@ -1,0 +1,37 @@
+#en	ko	mode
+allele balance	allele balance	keep
+allele-specific copy number	allele-specific copy number	keep
+common variant	common variant	keep
+copy number variant	copy number variant	keep
+cryptic exon	cryptic exon	keep
+de novo variant	de novo variant	keep
+exome	exome	keep
+exon skipping	exon skipping	keep
+frameshift variant	frameshift variant	keep
+gain of function	gain of function	keep
+gain-of-function	gain-of-function	keep
+gene constraint	gene constraint	keep
+loss of function	loss of function	keep
+loss-of-function	loss-of-function	keep
+missense variant	missense variant	keep
+mutation	mutation	keep
+mutation rate	mutation rate	keep
+noncoding variant	noncoding variant	keep
+nonsense variant	nonsense variant	keep
+pangenome	pangenome	keep
+private variant	private variant	keep
+protein-truncating variant	protein-truncating variant	keep
+rare deleterious variant	rare deleterious variant	keep
+rare noncoding variant	rare noncoding variant	keep
+rare variant	rare variant	keep
+single-nucleotide variant	single-nucleotide variant	keep
+splicing variant	splicing variant	keep
+structural variant	structural variant	keep
+synonymous variant	synonymous variant	keep
+tandem duplication	tandem duplication	keep
+tandem repeat	tandem repeat	keep
+tandem repeat expansion	tandem repeat expansion	keep
+trinucleotide context	trinucleotide context	keep
+ultra-rare variant	극희귀변이	translate
+variant caller	variant caller	keep
+variant calling	variant calling	keep

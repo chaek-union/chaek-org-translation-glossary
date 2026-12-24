@@ -1,0 +1,11 @@
+#en	ko	mode
+aligner	aligner	keep
+callset	callset	keep
+long-read	롱리드	translate
+long-read sequencing	롱리드 시퀀싱	translate
+low-complexity region	low-complexity region	keep
+multiple sequence alignment	multiple sequence alignment	keep
+sequencing	시퀀싱	translate
+short-read	숏리드	translate
+short-read sequencing	숏리드 시퀀싱	translate
+variant callset	variant callset	keep

@@ -1,0 +1,15 @@
+#en	ko	mode
+adduct	adduct	keep
+blank sample	Blank 시료	translate
+decoy mass	decoy mass	keep
+fragment ion	fragment ion	keep
+in-source fragment	in-source fragment	keep
+in-source fragmentation	in-source fragmentation	keep
+mass error	mass error	keep
+matched fragment ion	matched fragment ion	keep
+neutral mass	neutral mass	keep
+precursor ion	precursor ion	keep
+precursor m/z	precursor m/z	keep
+QC sample	QC 시료	translate
+quality control sample	QC 시료	translate
+retention time	retention time	keep
