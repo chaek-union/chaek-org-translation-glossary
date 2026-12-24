@@ -6,6 +6,8 @@ gene regulatory network	gene regulatory network	keep
 GO enrichment	GO 연관 분석	translate
 hub gene	hub gene	keep
 module eigengene	module eigengene	keep
+node degree	node degree	keep
+node strength	node strength	keep
 over-representation analysis	over-representation analysis	keep
 pathway enrichment	경로 연관 분석	translate
 prior knowledge network	prior knowledge network	keep

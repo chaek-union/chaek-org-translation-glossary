@@ -4,6 +4,7 @@ burden test	burden 검정	translate
 colocalization	colocalization	keep
 conditional analysis	conditional analysis	keep
 discovery cohort	discovery cohort	keep
+effect allele	effect allele	keep
 fine-mapping	fine-mapping	keep
 gene-based association test	gene-based association test	keep
 gene-based test	gene-based test	keep
