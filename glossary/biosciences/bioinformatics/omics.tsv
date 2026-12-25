@@ -19,3 +19,24 @@ omics	오믹스	translate
 peak calling	peak calling	keep
 phosphopeptide enrichment	인산화 펩타이드 농축	translate
 proteogenomic	proteogenomic	keep
+artifact	artifact	keep
+dataset artifact	데이터셋 artifact	translate
+technical artifact	기술적 artifact	translate
+regulatory genomics	조절 유전체학	translate
+epigenome	후성유전체	translate
+epigenomics	후성유전체학	translate
+proteoform	proteoform	keep
+flux balance analysis	플럭스 균형 분석	translate
+whole-cell modeling	전세포 모델링	translate
+whole-cell model	전세포 모델	translate
+mechanistic model	기전 기반 모델	translate
+enzyme crowding	enzyme crowding	keep
+futile cycle	futile cycle	keep
+orphan subunit	복합체에 조립되지 않은 소단위체	translate
+codon optimality	codon optimality	keep
+intrinsically disordered region	내재적 무질서 영역	translate
+sequence identity	서열 동일성	translate
+sequence homology	서열 상동성	translate
+acrocentric chromosome	첨단동원체 염색체	translate
+transposable element	전이인자	translate
+open reading frame	개방 해독틀	translate

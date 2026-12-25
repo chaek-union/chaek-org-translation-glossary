@@ -43,3 +43,27 @@ ultra-rare variant	극희귀변이	translate
 variant	variant	keep
 variant caller	variant caller	keep
 variant calling	variant calling	keep
+de novo mutation	de novo mutation	keep
+Likely benign	Likely benign	keep
+Likely pathogenic	Likely pathogenic	keep
+pathogenic variant	병원성 변이	translate
+driver mutation	driver mutation	keep
+passenger mutation	passenger mutation	keep
+point mutation	point mutation	keep
+in-frame indel	in-frame indel	keep
+deep-intronic variant	deep-intronic variant	keep
+transcript consequence	transcript consequence	keep
+variant effect predictor	변이 효과 예측 모델	translate
+variant prioritization	변이 우선순위화	translate
+gene dosage	gene dosage	keep
+gene dosage sensitivity	gene dosage 민감성	translate
+regional missense constraint	regional missense constraint	keep
+biallelic	biallelic	keep
+proxy-neutral	proxy-neutral	keep
+rejected substitutions	rejected substitutions	keep
+CpG depletion	CpG depletion	keep
+epistasis	epistasis	keep
+pleiotropy	다면발현	translate
+polygenicity	다유전자성	translate
+mutational saturation	mutational saturation	keep
+trio filtering	trio filtering	keep

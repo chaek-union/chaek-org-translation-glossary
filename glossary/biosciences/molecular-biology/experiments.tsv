@@ -3,5 +3,19 @@ isogenic	isogenic	keep
 massively-parallel reporter assay	massively-parallel reporter assay	keep
 MaveDB	MaveDB	keep
 non-isogenic	non-isogenic	keep
-perturbation	섭동	translate
+perturbation	perturbation	keep
 wet lab	wet lab	keep
+deep mutational scanning	deep mutational scanning	keep
+in silico mutagenesis	in silico mutagenesis	keep
+in silico perturbation	in silico perturbation	keep
+genetic perturbation	genetic perturbation	keep
+CRISPR perturbation	CRISPR perturbation	keep
+episomal reporter assay	episomal reporter assay	keep
+minigene assay	minigene assay	keep
+transfection	transfection	keep
+dominant-negative construct	dominant-negative construct	keep
+knockdown	knockdown	keep
+lab-in-the-loop	lab-in-the-loop	keep
+orthogonal validation	독립적인 실험 방법을 통한 검증	translate
+high-throughput screening	고처리량 스크리닝	translate
+paired multimodal assay	동일 세포 기반 멀티모달 분석	translate

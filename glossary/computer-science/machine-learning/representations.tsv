@@ -7,3 +7,18 @@ non-negative matrix factorization	non-negative matrix factorization	keep
 optimal transport	최적수송	translate
 principal component analysis	principal component analysis	keep
 singular value decomposition	singular value decomposition	keep
+tokenization	토큰화	translate
+subword tokenization	서브워드 토큰화	translate
+byte-pair encoding	바이트 쌍 인코딩	translate
+one-hot encoding	원-핫 인코딩	translate
+positional encoding	위치 인코딩	translate
+relative positional encoding	상대 위치 인코딩	translate
+rotary position embedding	회전 위치 임베딩	translate
+contextualized embedding	문맥 의존적 임베딩	translate
+latent space	잠재 공간	translate
+latent disentanglement	latent disentanglement	keep
+sparse autoencoder	희소 오토인코더	translate
+Morgan fingerprint	Morgan fingerprint	keep
+context window	입력 문맥 구간	translate
+context length	입력 문맥 길이	translate
+monosemantic feature	단일 개념에 대응하는 feature	translate

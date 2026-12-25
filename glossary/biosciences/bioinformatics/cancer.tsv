@@ -10,3 +10,4 @@ mutation signature	mutation 시그니쳐	translate
 mutational signature	mutation 시그니쳐	translate
 somatic variant	somatic variant	keep
 tumor purity	tumor purity	keep
+clonal sweep	clonal sweep	keep

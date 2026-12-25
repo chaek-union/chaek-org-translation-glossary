@@ -12,3 +12,12 @@ sequencing chemistry	시퀀싱 화학	translate
 short-read	숏리드	translate
 short-read sequencing	숏리드 시퀀싱	translate
 variant callset	variant callset	keep
+read pileup	read pileup	keep
+read count	read count	keep
+read profile	read profile	keep
+ultra-long read	ultra-long read	keep
+low-pass WGS	low-pass WGS	keep
+sequencing by synthesis	합성에 의한 시퀀싱	translate
+bisulfite conversion	bisulfite conversion	keep
+assembly gap	assembly gap	keep
+whole-genome alignment	whole-genome alignment	keep

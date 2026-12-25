@@ -7,3 +7,16 @@ posterior probability	posterior probability	keep
 prior probability	prior probability	keep
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep
+epistemic uncertainty	epistemic uncertainty	keep
+aleatoric uncertainty	aleatoric uncertainty	keep
+credible interval	신용구간	translate
+equal-tailed credible interval	등꼬리 신용구간	translate
+highest posterior density interval	최고 사후밀도 구간	translate
+informative prior	정보적 사전분포	translate
+marginal likelihood	주변우도	translate
+posterior mode	사후 최빈값	translate
+maximum a posteriori estimation	최대 사후확률 추정	translate
+negative log-likelihood	음의 로그 우도	translate
+binomial deviance	이항 이탈도	translate
+zero-truncated Poisson	0에서 절단된 포아송 분포	translate
+dispersion	산포	translate

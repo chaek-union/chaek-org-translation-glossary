@@ -8,3 +8,49 @@ intron retention	intron retention	keep
 isoform	isoform	keep
 post-translational modification	post-translational modification	keep
 synthetic enhancer	합성 인핸서	translate
+enhancer	인핸서	translate
+promoter	프로모터	translate
+core promoter	코어 프로모터	translate
+silencer	사일런서	translate
+insulator	인슐레이터	translate
+primed enhancer	primed enhancer	keep
+shadow enhancer	shadow enhancer	keep
+super-enhancer	super-enhancer	keep
+enhancer hijacking	enhancer hijacking	keep
+enhancer grammar	enhancer grammar	keep
+regulatory grammar	조절 문법	translate
+regulatory syntax	조절 구문	translate
+consensus motif	consensus motif	keep
+degenerate motif	degenerate motif	keep
+composite motif	composite motif	keep
+histone mark	히스톤 표지	translate
+histone modification	히스톤 변형	translate
+bivalent chromatin	bivalent chromatin	keep
+constitutive heterochromatin	constitutive heterochromatin	keep
+chromatin loop	chromatin loop	keep
+loop extrusion	loop extrusion	keep
+insulation score	insulation score	keep
+convergent CTCF motif	convergent CTCF motif	keep
+topologically associating domain	위상 연관 도메인	translate
+locus control region	locus control region	keep
+pioneer factor	pioneer factor	keep
+transcription factor footprint	transcription factor footprint	keep
+footprinting	footprinting	keep
+DNase hypersensitive peak	DNase hypersensitive peak	keep
+transcriptional bursting	transcriptional bursting	keep
+divergent transcription	divergent transcription	keep
+splicing	스플라이싱	translate
+canonical splice site	canonical splice site	keep
+canonical splice junction	canonical splice junction	keep
+canonical transcript	canonical transcript	keep
+cryptic splice site	cryptic splice site	keep
+cryptic splicing	cryptic splicing	keep
+exon definition	exon definition	keep
+pseudoexon	pseudoexon	keep
+exonic splicing enhancer	엑손 스플라이싱 인핸서	translate
+nonsense-mediated decay	nonsense-mediated decay	keep
+housekeeping gene	housekeeping gene	keep
+monoallelic activation	한쪽 allele에서의 활성화	translate
+whole transcriptome	전체 전사체	translate
+dinucleotide	이염기 서열	translate
+trinucleotide	삼염기 서열	translate

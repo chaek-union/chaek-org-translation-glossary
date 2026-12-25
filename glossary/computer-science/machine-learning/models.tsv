@@ -11,3 +11,71 @@ knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
 neural stochastic differential equation	신경 확률미분방정식	translate
 random forest	random forest	keep
+foundation model	파운데이션 모델	translate
+DNA language model	DNA 언어 모델	translate
+transformer	트랜스포머	translate
+self-attention	셀프 어텐션	translate
+multi-head attention	멀티헤드 어텐션	translate
+scaled dot-product attention	scaled dot-product attention	keep
+sparse attention	희소 어텐션	translate
+dilated convolution	dilated convolution	keep
+long convolution	long convolution	keep
+state-space model	상태 공간 모델	translate
+selective state-space model	선택적 상태 공간 모델	translate
+sub-quadratic	sub-quadratic	keep
+shared trunk	공유 신경망 본체	translate
+structural trunk	구조 예측 핵심 네트워크	translate
+convolutional stem	초기 합성곱 블록	translate
+transformer trunk	트랜스포머 본체	translate
+cropping layer	cropping layer	keep
+fully-connected layer	완전 연결층	translate
+bias term	편향항	translate
+inductive bias	귀납적 편향	translate
+activation function	활성화 함수	translate
+backpropagation	역전파	translate
+gradient descent	경사 하강법	translate
+vanishing gradient	기울기 소실	translate
+residual connection	잔차 연결	translate
+skip connection	스킵 연결	translate
+reverse-complement equivariance	역상보 등변성	translate
+permutation-equivariant	순열 등변	translate
+permutation-invariant	순열 불변	translate
+self-supervised learning	자기지도 학습	translate
+transfer learning	전이 학습	translate
+active learning	능동 학습	translate
+multi-task learning	다중 과제 학습	translate
+ensemble learning	앙상블 학습	translate
+masked language modeling	마스크드 언어 모델링	translate
+causal language modeling	인과적 언어 모델링	translate
+pretraining	사전학습	translate
+fine-tuning	파인튜닝	translate
+parameter-efficient fine-tuning	매개변수 효율적 파인튜닝	translate
+low-rank adaptation	저랭크 적응	translate
+zero-shot	zero-shot	keep
+few-shot learning	퓨샷 학습	translate
+frozen probing	frozen probing	keep
+linear probing	선형 프로빙	translate
+downstream task	downstream task	keep
+shortcut learning	shortcut learning	keep
+hallucination	환각	translate
+knowledge distillation	지식 증류	translate
+induction head	induction head	keep
+bag-of-tokens	bag-of-tokens	keep
+acquisition rule	실험 대상 선택 규칙	translate
+transition closure	transition closure	keep
+Monge gap	Monge gap	keep
+mechanistic interpretability	기전적 해석 가능성	translate
+saliency	saliency	keep
+saliency track	saliency track	keep
+simplex-corrected saliency	simplex 보정 saliency	translate
+seqlet	seqlet	keep
+motif marginalization	motif marginalization	keep
+model attribution	모델 기여도 분석	translate
+gene-identity confounding	유전자 식별 정보에 의한 교란	translate
+benchmark circularity	벤치마크 순환성	translate
+mean reciprocal rank	순위 역수의 평균	translate
+area under the precision-recall curve	정밀도–재현율 곡선 아래 면적	translate
+conformal prediction	conformal prediction	keep
+out-of-distribution shift	OOD shift	translate
+domain shift	도메인 이동	translate
+catastrophic forgetting	파국적 망각	translate

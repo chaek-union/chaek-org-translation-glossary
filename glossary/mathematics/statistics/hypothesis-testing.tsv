@@ -22,3 +22,9 @@ two-sided test	two-sided test	keep
 Wald test	Wald test	keep
 Wilcoxon rank-sum test	Wilcoxon rank-sum test	keep
 Z-score	Z-score	keep
+false-positive rate	위양성률	translate
+true-positive rate	진양성률	translate
+positive predictive value	양성 예측도	translate
+score test	스코어 검정	translate
+causal inference	인과 추론	translate
+do-intervention	do-intervention	keep

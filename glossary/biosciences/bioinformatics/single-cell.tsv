@@ -14,3 +14,21 @@ spatial transcriptomics	spatial transcriptomics	keep
 spatially variable gene	spatially variable gene	keep
 trajectory inference	trajectory inference	keep
 virtual cell	가상세포	translate
+dropout	dropout	keep
+spatial imputation	공간 발현값 추정	translate
+spatial niche	spatial niche	keep
+co-accessibility	co-accessibility	keep
+multiplet	multiplet	keep
+heterotypic doublet	heterotypic doublet	keep
+homotypic multiplet	homotypic multiplet	keep
+cellular senescence	세포 노화 상태	translate
+quiescence	세포 휴지 상태	translate
+donor-disjoint split	공여자 비중복 분할	translate
+composition effect	구성 효과	translate
+rank-value encoding	순위값 인코딩	translate
+equal-mass binning	동일 빈도 구간화	translate
+single-cell foundation model	단일세포 파운데이션 모델	translate
+naive T cell	naive T세포	translate
+effector T cell	효과기 T세포	translate
+effector cell	효과기 세포	translate
+pulmonary surfactant	폐 표면활성물질	translate

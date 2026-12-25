@@ -6,7 +6,7 @@ allele number	allele의 총 갯수	translate
 alternate allele	alternate allele	keep
 co-segregation	co-segregation	keep
 compound heterozygous	compound heterozygous	keep
-genetic ancestry	유전적 계통	translate
+genetic ancestry	genetic ancestry	keep
 genetic architecture	유전적 조성	translate
 genetic relatedness	genetic relatedness	keep
 genome	genome	keep
@@ -25,3 +25,19 @@ reference panel	reference panel	keep
 SNP array	SNP array	keep
 transmission bias	transmission bias	keep
 transmission disequilibrium test	transmission disequilibrium test	keep
+ascertainment bias	ascertainment bias	keep
+population ascertainment bias	population ascertainment bias	keep
+population-free model	population-free 모델	translate
+minor allele frequency	minor allele frequency	keep
+derived allele	derived allele	keep
+allele fraction	allele fraction	keep
+balancing selection	균형 선택	translate
+reproductive fitness	생식 적합도	translate
+heritability	유전력	translate
+phasing	phasing	keep
+phased haplotype	phased haplotype	keep
+private haplotype	개인 특이적 haplotype	translate
+family segregation	가족 내 변이 분리 양상	translate
+parental segregation	부모의 유전형 및 변이 유전 양상	translate
+tag SNP	tag SNP	keep
+lead SNP	lead SNP	keep
