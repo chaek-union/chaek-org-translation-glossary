@@ -46,7 +46,7 @@ genome	genome	keep
 - 세 열짜리 규칙은 영한 번역에만 쓴다. 같은 표제어가 두 열짜리 파일에도 있으면 영한 번역에서는 세 열짜리 규칙이 우선한다. 한영 번역에서는 기존 두 열짜리 파일을 쓴다.
 - 여러 단어가 겹치면 긴 표현을 먼저 읽는다. `ultra-rare variant`는 ‘극희귀변이’로 쓰고 `rare variant`는 영어로 둔다.
 - 실험에서 분리하는 과정은 ‘인산화 펩타이드 농축’, 통계적 검정은 ‘enrichment 검정’으로 구별한다. 암에서 관찰한 패턴을 일컫는 signature는 ‘시그니쳐’로 쓴다.
-- reference allele과 alternate allele은 영어로 쓰고 처음 나올 때 각각 기준 서열에 있는 allele과 그와 다른 allele이라고 풀이한다. variant와 mutation은 구분해 원문을 쓴다. read depth는 ‘해당 위치의 read 수’로 풀고 coverage는 영어로 쓴다.
+- reference allele과 alternate allele은 영어로 쓰고 처음 나올 때 각각 기준 서열에 있는 allele과 그와 다른 allele이라고 풀이한다. variant와 mutation은 구분해 원문을 쓴다. read depth와 coverage는 영어로 쓰고, read depth는 처음 나올 때 해당 위치를 덮는 시퀀싱 read의 수라고 풀이한다.
 - DNA에 염기서열이 추가되거나 빠지는 사건은 각각 insertion과 deletion으로 쓰고 두 종류를 통틀어 indel로 쓴다. 일반 문서의 편집 용어와 구별하도록 자동번역용 표에는 DNA insertion과 DNA deletion으로 등록한다.
 - 유전적 관계의 단계와 한국의 촌수는 다르다. 예를 들어 사촌은 유전적으로 3단계 친족이다.
 - 단순 무방향 그래프의 degree는 직접 연결된 서로 다른 이웃 수이고 strength는 그 노드에 연결된 가중치의 합이다. 둘 다 영어로 쓴다. 다른 분야에서 쓰는 일반어와 구별하려고 자동번역용 표에는 node degree와 node strength로 등록한다.

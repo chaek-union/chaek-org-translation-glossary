@@ -15,7 +15,7 @@ gain of function	gain of function	keep
 gain-of-function	gain-of-function	keep
 gene constraint	gene constraint	keep
 genotype call	genotype 판정	translate
-genotype likelihood	유전형 우도	translate
+genotype likelihood	genotype 우도	translate
 indel	indel	keep
 loss of function	loss of function	keep
 loss-of-function	loss-of-function	keep
