@@ -1,6 +1,10 @@
 #en	ko	mode
 ambient RNA	ambient RNA	keep
+cell cluster	세포 군집	translate
+cell composition	세포 구성	translate
 cell segmentation	cell segmentation	keep
+cell type label	세포 유형 레이블	translate
+cluster purity	군집 순도	translate
 doublet	doublet	keep
 doublet removal	doublet removal	keep
 highly variable gene	highly variable gene	keep

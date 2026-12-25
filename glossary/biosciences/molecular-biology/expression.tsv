@@ -3,8 +3,14 @@ alternative splicing	alternative splicing	keep
 antisense oligonucleotide	antisense oligonucleotide	keep
 cell fate	세포 운명	translate
 chromatin accessibility	chromatin accessibility	keep
+coactivator	전사 공동활성인자	translate
+downstream target	하위 표적 유전자	translate
 fusion transcript	fusion transcript	keep
 intron retention	intron retention	keep
 isoform	isoform	keep
 post-translational modification	post-translational modification	keep
+signaling cascade	연쇄적 신호 전달 과정	translate
 synthetic enhancer	합성 인핸서	translate
+transcript	전사 산물	translate
+transcription factor	전사인자	translate
+transcriptional machinery	전사 기구	translate
