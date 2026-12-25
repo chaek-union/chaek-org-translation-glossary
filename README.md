@@ -45,26 +45,27 @@ genome	genome	keep
 - `translate`는 두 번째 열에 적은 표기를 쓴다. `keep`은 원문 철자와 대소문자를 유지한다.
 - 세 열짜리 규칙은 영한 번역에만 쓴다. 같은 표제어가 두 열짜리 파일에도 있으면 영한 번역에서는 세 열짜리 규칙이 우선한다. 한영 번역에서는 기존 두 열짜리 파일을 쓴다.
 - 여러 단어가 겹치면 긴 표현을 먼저 읽는다. `ultra-rare variant`는 ‘극희귀변이’로 쓰고 `rare variant`는 영어로 둔다.
-- 실험에서 분리하는 과정은 ‘인산화 펩타이드 농축’, 통계적 검정은 ‘enrichment 검정’으로 구별한다. 암에서 관찰한 패턴을 일컫는 signature는 ‘시그니쳐’로 쓴다.
+- 실험에서 분리하는 과정은 ‘인산화 펩타이드 농축’, 통계적 검정은 ‘enrichment 검정’으로 구별한다. 암에서 관찰한 패턴을 일컫는 signature는 ‘시그니처’로 쓴다.
 - reference allele과 alternate allele은 영어로 쓰고 처음 나올 때 각각 기준 서열에 있는 allele과 그와 다른 allele이라고 풀이한다. variant와 mutation은 구분해 원문을 쓴다. read depth는 ‘해당 위치의 read 수’로 풀고 coverage는 영어로 쓴다.
 - DNA에 염기서열이 추가되거나 빠지는 사건은 각각 insertion과 deletion으로 쓰고 두 종류를 통틀어 indel로 쓴다. 일반 문서의 편집 용어와 구별하도록 자동번역용 표에는 DNA insertion과 DNA deletion으로 등록한다.
 - 유전적 관계의 단계와 한국의 촌수는 다르다. 예를 들어 사촌은 유전적으로 3단계 친족이다.
 - 단순 무방향 그래프의 degree는 직접 연결된 서로 다른 이웃 수이고 strength는 그 노드에 연결된 가중치의 합이다. 둘 다 영어로 쓴다. 다른 분야에서 쓰는 일반어와 구별하려고 자동번역용 표에는 node degree와 node strength로 등록한다.
 - effect allele은 영어로 쓰고 처음 나올 때 회귀계수를 추정할 때 사본 수를 세는 allele이라고 풀이한다.
+- 고전 번역어가 현대 유전체학·통계학 개념을 왜곡하는 경우(locus←유전자좌, allele←대립유전자, enrichment←통계적 농축, over-representation←과대표현, burden←부담, read←판독값, motif←모티프, eigengene←고유유전자, haplotype←일배체형, signature←서명)에는 영문을 유지하고 장별 첫 등장에 개념을 한국어로 풀이한다.
 - 새 용어를 제안할 때는 해당 소분류 파일에 탭으로 구분한 한 줄을 추가한다. 뜻이 여러 개인 단어는 문맥을 알 수 있는 구로 쓴다. 다른 표기가 필요하면 기존 행의 변경 이유를 PR에 적는다.
 - 저장소 루트에서 `python3 check.py`로 중복과 형식을 검사한다. `python3 check.py chapter.md`로 원고에 등장하는 표제어를 찾는다. 검색 결과에는 코드와 링크도 포함되므로 본문 문맥을 대조한다.
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
-| 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 13 |
+| 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 23 |
 | 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 44 |
-| 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 26 |
+| 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 32 |
 | 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 18 |
-| 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 11 |
-| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 20 |
+| 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 40 |
+| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 28 |
 | 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 15 |
-| 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 16 |
-| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 9 |
+| 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 19 |
+| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 14 |
 | 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 6 |
 | 생명과학 | 대사체학 | [질량분석](glossary/biosciences/metabolomics/mass-spectrometry.tsv) | 14 |
 | 생명과학 | 대사체학 | [화합물 동정](glossary/biosciences/metabolomics/identification.tsv) | 8 |
@@ -73,6 +74,6 @@ genome	genome	keep
 | 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 5 |
 | 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 8 |
 | 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 23 |
-| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 14 |
-| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 12 |
+| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 33 |
+| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 15 |
 | 컴퓨터과학 | 기계학습 | [표현과 차원 축소](glossary/computer-science/machine-learning/representations.tsv) | 8 |

@@ -1,10 +1,15 @@
 #en	ko	mode
 alternative splicing	alternative splicing	keep
 antisense oligonucleotide	antisense oligonucleotide	keep
+binding motif	binding motif	keep
 cell fate	세포 운명	translate
 chromatin accessibility	chromatin accessibility	keep
 fusion transcript	fusion transcript	keep
 intron retention	intron retention	keep
 isoform	isoform	keep
+motif	motif	keep
+motif enrichment	motif enrichment	keep
 post-translational modification	post-translational modification	keep
+regulatory element	조절 요소	translate
+regulatory elements	조절 요소	translate
 synthetic enhancer	합성 인핸서	translate
