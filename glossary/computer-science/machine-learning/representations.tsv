@@ -22,3 +22,18 @@ Morgan fingerprint	Morgan fingerprint	keep
 context window	입력 문맥 구간	translate
 context length	입력 문맥 길이	translate
 monosemantic feature	단일 개념에 대응하는 feature	translate
+feature map	특성 맵	translate
+token sparsity	토큰 희소성	translate
+token granularity	서열 분할 단위	translate
+marginal decoding	주변확률 기반 디코딩	translate
+marginal variant decoding	주변확률 기반 변이 디코딩	translate
+factorized nucleotide-level supervision	염기 수준으로 분해된 지도학습	translate
+frame-shift sensitivity	토큰 분할 경계 이동 민감성	translate
+circular fingerprint	circular fingerprint	keep
+alive feature	alive feature	keep
+superposition	superposition	keep
+gene representation	유전자 표현 벡터	translate
+protein-anchored	단백질 임베딩 기반	translate
+soft basis bin	soft basis bin	keep
+parallel associative scan	parallel associative scan	keep
+associative recall	연관 정보 검색	translate

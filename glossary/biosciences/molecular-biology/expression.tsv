@@ -54,3 +54,15 @@ monoallelic activation	한쪽 allele에서의 활성화	translate
 whole transcriptome	전체 전사체	translate
 dinucleotide	이염기 서열	translate
 trinucleotide	삼염기 서열	translate
+DNase footprint	DNase footprint	keep
+spliced mRNA	스플라이싱된 mRNA	translate
+unspliced pre-mRNA	스플라이싱되지 않은 전구 mRNA	translate
+poised enhancer	poised enhancer	keep
+polyadenylation site	폴리아데닐화 부위	translate
+polypyrimidine tract	polypyrimidine tract	keep
+homopolymer	homopolymer	keep
+G-quadruplex	G-quadruplex	keep
+ortholog	ortholog	keep
+paralog	paralog	keep
+sense strand	sense strand	keep
+antisense strand	antisense strand	keep

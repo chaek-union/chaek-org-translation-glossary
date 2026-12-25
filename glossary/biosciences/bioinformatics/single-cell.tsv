@@ -32,3 +32,30 @@ naive T cell	naive T세포	translate
 effector T cell	효과기 T세포	translate
 effector cell	효과기 세포	translate
 pulmonary surfactant	폐 표면활성물질	translate
+niche	niche	keep
+count-aware	count-aware	keep
+cross-modal translation	모달리티 간 변환	translate
+paired integration	paired 통합	translate
+unpaired integration	unpaired 통합	translate
+pseudo-pair	pseudo-pair	keep
+static-to-predictive gap	정적 표현과 예측 간 간극	translate
+perturbed centroid	perturbed centroid	keep
+technical duplicate	기술적 반복 측정	translate
+replicate ceiling	반복 실험 기반 성능 상한	translate
+multiplexed spatial proteomics	다중 표지 공간 단백질체학	translate
+cell-state manifold	세포 상태 다양체	translate
+systematic perturbation variation	체계적 perturbation 변동	translate
+zero-donor ceiling	zero-donor ceiling	keep
+macrogene	macrogene	keep
+capture depth	전사산물 포획 깊이	translate
+analytic Pearson residuals	해석적 Pearson 잔차	translate
+average silhouette width	평균 silhouette width	translate
+Leiden clustering	Leiden 군집화	translate
+scar-associated macrophage	scar-associated macrophage	keep
+metabolic zonation	대사 구역화	translate
+agent-based modeling	에이전트 기반 모델링	translate
+agent-based simulation	에이전트 기반 시뮬레이션	translate
+gene-disjoint split	유전자 비중복 분할	translate
+chromosome-disjoint split	염색체 비중복 분할	translate
+homology leakage	서열 상동성에 의한 데이터 누출	translate
+gene-position confounding	유전자 위치 교란	translate

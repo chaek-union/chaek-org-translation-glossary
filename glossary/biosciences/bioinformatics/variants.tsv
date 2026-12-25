@@ -67,3 +67,8 @@ pleiotropy	다면발현	translate
 polygenicity	다유전자성	translate
 mutational saturation	mutational saturation	keep
 trio filtering	trio filtering	keep
+variant consequence	variant consequence	keep
+protein-altering SNV	단백질 서열을 변화시키는 SNV	translate
+germline SNV	germline SNV	keep
+germline variant	생식세포 유전변이	translate
+global epistasis	전역 epistasis	translate

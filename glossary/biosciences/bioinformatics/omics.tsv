@@ -39,4 +39,9 @@ sequence identity	서열 동일성	translate
 sequence homology	서열 상동성	translate
 acrocentric chromosome	첨단동원체 염색체	translate
 transposable element	전이인자	translate
-open reading frame	개방 해독틀	translate
+open reading frame	open reading frame	keep
+amino acid importer	아미노산 유입 수송체	translate
+catalytic turnover number	촉매 상수	translate
+protein turnover	단백질 교체	translate
+aerobic glycolysis	호기성 해당과정	translate
+oxidative respiration	산화적 호흡	translate

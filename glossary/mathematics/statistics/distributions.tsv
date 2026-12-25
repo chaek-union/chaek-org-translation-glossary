@@ -18,5 +18,13 @@ posterior mode	사후 최빈값	translate
 maximum a posteriori estimation	최대 사후확률 추정	translate
 negative log-likelihood	음의 로그 우도	translate
 binomial deviance	이항 이탈도	translate
-zero-truncated Poisson	0에서 절단된 포아송 분포	translate
+zero-truncated Poisson	zero-truncated Poisson	keep
 dispersion	산포	translate
+marginalization	주변화	translate
+marginal probability	주변확률	translate
+marginal co-occurrence	marginal co-occurrence	keep
+training support	학습 분포의 지지집합	translate
+maximum mean discrepancy	최대 평균 불일치	translate
+Sinkhorn divergence	Sinkhorn 발산	translate
+energy distance	에너지 거리	translate
+Poisson distribution	포아송 분포	translate
