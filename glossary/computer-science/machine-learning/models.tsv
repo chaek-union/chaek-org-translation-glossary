@@ -1,0 +1,13 @@
+#en	ko	mode
+ablation analysis	ablation analysis	keep
+ablation study	ablation study	keep
+consensus clustering	consensus clustering	keep
+convolutional neural network	convolutional neural network	keep
+cross-validation	cross-validation	keep
+dev set	dev set	keep
+evaluation set	evaluation set	keep
+genomic language model	genomic language model	keep
+knowledge graph	knowledge graph	keep
+latent Dirichlet allocation	latent Dirichlet allocation	keep
+neural stochastic differential equation	신경 확률미분방정식	translate
+random forest	random forest	keep

@@ -1,0 +1,21 @@
+#en	ko	mode
+batch correction	batch correction	keep
+batch effect	batch effect	keep
+batch effect removal	batch effect removal	keep
+deconvolution	deconvolution	keep
+differential abundance	differential abundance	keep
+differential accessibility	differential accessibility	keep
+differential binding	differential binding	keep
+differential expression	differential expression	keep
+differential gene expression	differential gene expression	keep
+differential methylation	differential methylation	keep
+differential phosphorylation	differential phosphorylation	keep
+differential splicing	differential splicing	keep
+differentially expressed gene	differentially expressed gene	keep
+fold change	fold change	keep
+log2 fold change	log2 fold change	keep
+multi-omics	멀티오믹스	translate
+omics	오믹스	translate
+peak calling	peak calling	keep
+phosphopeptide enrichment	인산화 펩타이드 농축	translate
+proteogenomic	proteogenomic	keep

@@ -1,0 +1,16 @@
+#en	ko	mode
+ambient RNA	ambient RNA	keep
+cell segmentation	cell segmentation	keep
+doublet	doublet	keep
+doublet removal	doublet removal	keep
+highly variable gene	highly variable gene	keep
+pseudobulk	pseudobulk	keep
+pseudotime	pseudotime	keep
+RNA velocity	RNA velocity	keep
+single-cell state dynamics modelling	단일세포 상태 동역학 모델링	translate
+spatial autocorrelation	spatial autocorrelation	keep
+spatial domain	spatial domain	keep
+spatial transcriptomics	spatial transcriptomics	keep
+spatially variable gene	spatially variable gene	keep
+trajectory inference	trajectory inference	keep
+virtual cell	가상세포	translate
