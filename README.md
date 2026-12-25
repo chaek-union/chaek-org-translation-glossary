@@ -50,16 +50,16 @@ genome	genome	keep
 - DNA에 염기서열이 추가되거나 빠지는 사건은 각각 insertion과 deletion으로 쓰고 두 종류를 통틀어 indel로 쓴다. 일반 문서의 편집 용어와 구별하도록 자동번역용 표에는 DNA insertion과 DNA deletion으로 등록한다.
 - 유전적 관계의 단계와 한국의 촌수는 다르다. 예를 들어 사촌은 유전적으로 3단계 친족이다.
 - 단순 무방향 그래프의 degree는 직접 연결된 서로 다른 이웃 수이고 strength는 그 노드에 연결된 가중치의 합이다. 둘 다 영어로 쓴다. 다른 분야에서 쓰는 일반어와 구별하려고 자동번역용 표에는 node degree와 node strength로 등록한다.
-- effect allele은 영어로 쓰고 처음 나올 때 회귀계수를 추정할 때 사본 수를 세는 allele이라고 풀이한다.
-- locus, motif, haplotype, perturbation, haploinsufficiency, acrocentric chromosome, transposase 등 고전 번역이 현대 유전체학과 분자생물학 개념을 왜곡하는 용어는 영문을 유지하고 처음 나올 때 개념을 풀이한다.
-- allele count는 ‘allele 사본 수’, allele number는 ‘전체 allele 사본 수’, allele frequency는 ‘allele 빈도’로 쓴다. 개별 RNA 분자인 transcript는 ‘전사산물’, 전체 집합인 transcriptome은 ‘전사체’로 구별하고, 단백질 코딩 영역은 ‘암호화’ 대신 ‘단백질 코딩’과 ‘비코딩’으로 쓴다.
+- effect allele은 영어로 쓰고 처음 나올 때 회귀계수를 추정할 때 copy 수를 세는 allele이라고 풀이한다.
+- locus, motif, haplotype, perturbation, haploinsufficiency, acrocentric chromosome, transposase, allele, copy 등 고전 번역이나 직역이 현대 유전체학과 분자생물학 개념을 왜곡하는 용어는 영문을 유지하고 처음 나올 때 개념을 풀이한다. 특히 allele은 ‘대립유전자’나 ‘유전자’로 번역하지 않고, 생물학적 copy는 ‘사본’으로 번역하지 않고 원문 copy를 유지한다.
+- allele count는 ‘allele copy 수’, allele number는 ‘전체 allele copy 수’, allele frequency는 ‘allele 빈도’로 쓴다. 개별 RNA 분자인 transcript는 ‘전사산물’, 전체 집합인 transcriptome은 ‘전사체’로 구별하고, 단백질 코딩 영역은 ‘암호화’ 대신 ‘단백질 코딩’과 ‘비코딩’으로 쓴다.
 - 새 용어를 제안할 때는 해당 소분류 파일에 탭으로 구분한 한 줄을 추가한다. 뜻이 여러 개인 단어는 문맥을 알 수 있는 구로 쓴다. 다른 표기가 필요하면 기존 행의 변경 이유를 PR에 적는다.
 - 저장소 루트에서 `python3 check.py`로 중복과 형식을 검사한다. `python3 check.py chapter.md`로 원고에 등장하는 표제어를 찾는다. 검색 결과에는 코드와 링크도 포함되므로 본문 문맥을 대조한다.
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
 | 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 24 |
-| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 68 |
+| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 69 |
 | 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 41 |
 | 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 28 |
 | 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 11 |
