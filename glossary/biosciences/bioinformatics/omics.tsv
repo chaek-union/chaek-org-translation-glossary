@@ -1,4 +1,5 @@
 #en	ko	mode
+batch confounding	배치에 의한 교란	translate
 batch correction	batch correction	keep
 batch effect	batch effect	keep
 batch effect removal	batch effect removal	keep
@@ -12,10 +13,17 @@ differential methylation	differential methylation	keep
 differential phosphorylation	differential phosphorylation	keep
 differential splicing	differential splicing	keep
 differentially expressed gene	differentially expressed gene	keep
+exploratory data analysis	탐색적 데이터 분석	translate
 fold change	fold change	keep
+global proteomics	전반적 단백질체 분석	translate
+kinase activity	인산화효소 활성	translate
 log2 fold change	log2 fold change	keep
+molecular subtype	분자 아형	translate
+molecular subtyping	분자 아형 분류	translate
 multi-omics	멀티오믹스	translate
 omics	오믹스	translate
 peak calling	peak calling	keep
 phosphopeptide enrichment	인산화 펩타이드 농축	translate
+phosphoproteomics	인산화 단백질체 분석	translate
+processing batch	실험 처리 배치	translate
 proteogenomic	proteogenomic	keep

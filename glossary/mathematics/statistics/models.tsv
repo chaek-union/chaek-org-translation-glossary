@@ -6,6 +6,7 @@ change-point	변화점	translate
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
 concordance	일치도	translate
+counting unit	계수 단위	translate
 data curation	선별과 정제 과정	translate
 downward bias	하향 편향	translate
 dynamic programming	동적 계획법	translate
@@ -29,4 +30,5 @@ right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
 squared error	제곱오차	translate
 sum of squared errors	제곱오차합	translate
+test calibration	검정의 통계적 보정	translate
 unbiased sampling	비편향 표집	translate

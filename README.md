@@ -45,7 +45,7 @@ genome	genome	keep
 - `translate`는 두 번째 열에 적은 표기를 쓴다. `keep`은 원문 철자와 대소문자를 유지한다.
 - 세 열짜리 규칙은 영한 번역에만 쓴다. 같은 표제어가 두 열짜리 파일에도 있으면 영한 번역에서는 세 열짜리 규칙이 우선한다. 한영 번역에서는 기존 두 열짜리 파일을 쓴다.
 - 여러 단어가 겹치면 긴 표현을 먼저 읽는다. `ultra-rare variant`는 ‘극희귀변이’로 쓰고 `rare variant`는 영어로 둔다.
-- 실험에서 분리하는 과정은 ‘인산화 펩타이드 농축’, 통계적 검정은 ‘enrichment 검정’으로 구별한다. 암에서 관찰한 패턴을 일컫는 signature는 ‘시그니쳐’로 쓴다.
+- 실험에서 분리하는 과정은 ‘인산화 펩타이드 농축’, 통계적 검정은 ‘enrichment 검정’으로 구별한다. 암에서 관찰한 패턴을 일컫는 signature는 ‘시그니처’로 쓴다.
 - reference allele과 alternate allele은 영어로 쓰고 처음 나올 때 각각 기준 서열에 있는 allele과 그와 다른 allele이라고 풀이한다. variant와 mutation은 구분해 원문을 쓴다. read depth는 ‘해당 위치의 read 수’로 풀고 coverage는 영어로 쓴다.
 - DNA에 염기서열이 추가되거나 빠지는 사건은 각각 insertion과 deletion으로 쓰고 두 종류를 통틀어 indel로 쓴다. 일반 문서의 편집 용어와 구별하도록 자동번역용 표에는 DNA insertion과 DNA deletion으로 등록한다.
 - 유전적 관계의 단계와 한국의 촌수는 다르다. 예를 들어 사촌은 유전적으로 3단계 친족이다.
@@ -61,10 +61,10 @@ genome	genome	keep
 | 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 26 |
 | 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 18 |
 | 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 40 |
-| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 20 |
+| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 28 |
 | 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 15 |
 | 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 16 |
-| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 9 |
+| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 11 |
 | 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 6 |
 | 생명과학 | 대사체학 | [질량분석](glossary/biosciences/metabolomics/mass-spectrometry.tsv) | 14 |
 | 생명과학 | 대사체학 | [화합물 동정](glossary/biosciences/metabolomics/identification.tsv) | 8 |
@@ -73,6 +73,6 @@ genome	genome	keep
 | 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 5 |
 | 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 8 |
 | 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 23 |
-| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 31 |
-| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 12 |
+| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 33 |
+| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 15 |
 | 컴퓨터과학 | 기계학습 | [표현과 차원 축소](glossary/computer-science/machine-learning/representations.tsv) | 8 |

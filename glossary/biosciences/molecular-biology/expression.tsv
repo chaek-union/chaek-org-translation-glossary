@@ -7,4 +7,6 @@ fusion transcript	fusion transcript	keep
 intron retention	intron retention	keep
 isoform	isoform	keep
 post-translational modification	post-translational modification	keep
+regulatory element	조절 요소	translate
+regulatory elements	조절 요소	translate
 synthetic enhancer	합성 인핸서	translate

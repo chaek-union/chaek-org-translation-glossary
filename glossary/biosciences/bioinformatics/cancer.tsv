@@ -9,7 +9,7 @@ chromosomal instability	염색체 불안정성	translate
 clonal analysis	단일 클론을 가정한 분석	translate
 clonal mutation	클론성 mutation	translate
 copy number profile	사본 수 프로파일	translate
-copy number signature	copy number 시그니쳐	translate
+copy number signature	copy number 시그니처	translate
 copy time	사본 수와 시간의 곱	translate
 copy-neutral LOH	사본 수 변화가 없는 LOH	translate
 exposure	exposure	keep
@@ -26,8 +26,8 @@ microsatellite instability	microsatellite instability	keep
 minor copy number	minor copy number	keep
 molecular time	분자 시간	translate
 mutation multiplicity	mutation multiplicity	keep
-mutation signature	mutation 시그니쳐	translate
-mutational signature	mutation 시그니쳐	translate
+mutation signature	mutation 시그니처	translate
+mutational signature	mutation 시그니처	translate
 pan-cancer	범암종	translate
 ploidy	배수성	translate
 single-copy deletion	단일 사본 결실	translate
