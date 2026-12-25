@@ -1,12 +1,41 @@
 #en	ko	mode
+allelic imbalance	allele 간 불균형	translate
+allelic state	allele 상태	translate
+aneuploidy	이수성	translate
+B-allele frequency	B-allele frequency	keep
+balanced doubling	균형을 유지한 배가	translate
+calendar time	실제 경과 시간	translate
+chromosomal instability	염색체 불안정성	translate
+clonal analysis	단일 클론을 가정한 분석	translate
+clonal mutation	클론성 mutation	translate
+copy number profile	사본 수 프로파일	translate
 copy number signature	copy number 시그니쳐	translate
+copy time	사본 수와 시간의 곱	translate
+copy-neutral LOH	사본 수 변화가 없는 LOH	translate
 exposure	exposure	keep
+focal amplification	국소 증폭	translate
+focal gain	국소 증가	translate
 gene fusion	gene fusion	keep
+homozygous deletion	동형접합 결실	translate
+inactivating mutation	기능 불활성화 mutation	translate
 loss of heterozygosity	loss of heterozygosity	keep
 loss-of-heterozygosity	loss-of-heterozygosity	keep
+major copy number	major copy number	keep
 matched normal	matched normal	keep
 microsatellite instability	microsatellite instability	keep
+minor copy number	minor copy number	keep
+molecular time	분자 시간	translate
+mutation multiplicity	mutation multiplicity	keep
 mutation signature	mutation 시그니쳐	translate
 mutational signature	mutation 시그니쳐	translate
+pan-cancer	범암종	translate
+ploidy	배수성	translate
+single-copy deletion	단일 사본 결실	translate
+somatic copy number alteration	somatic copy number alteration	keep
 somatic variant	somatic variant	keep
+tetraploid	사배체	translate
 tumor purity	tumor purity	keep
+tumor subclone	종양 하위 클론	translate
+tumor suppressor gene	종양억제 유전자	translate
+whole-chromosome gain	염색체 전체 증가	translate
+whole-genome doubling	whole-genome doubling	keep

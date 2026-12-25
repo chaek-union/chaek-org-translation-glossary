@@ -1,15 +1,32 @@
 #en	ko	mode
+additive factorization	가법적 분해	translate
+analytical artifact	분석 인공물	translate
 censoring	censoring	keep
+change-point	변화점	translate
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
+concordance	일치도	translate
+data curation	선별과 정제 과정	translate
+downward bias	하향 편향	translate
+dynamic programming	동적 계획법	translate
 Firth logistic regression	Firth logistic regression	keep
 generalized linear model	generalized linear model	keep
+genomic segmentation	구간 분할	translate
+global optimum	전역 최적해	translate
 hazard ratio	hazard ratio	keep
 incidence rate ratio	incidence rate ratio	keep
 linear mixed model	linear mixed model	keep
+log likelihood ratio	로그우도비	translate
+measurement noise	측정 잡음	translate
+numerical optimization	수치 최적화	translate
 odds ratio	odds ratio	keep
+penalized cost	벌점을 포함한 총비용	translate
+Poisson resampling	포아송 재표집	translate
 proportional hazards	proportional hazards	keep
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+squared error	제곱오차	translate
+sum of squared errors	제곱오차합	translate
+unbiased sampling	비편향 표집	translate
