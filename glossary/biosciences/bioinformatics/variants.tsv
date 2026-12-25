@@ -1,30 +1,53 @@
 #en	ko	mode
+acrocentric chromosome	acrocentric chromosome	keep
 allele balance	allele balance	keep
 allele-specific copy number	allele-specific copy number	keep
+ampliconic gene	ampliconic gene	keep
+benign variant	benign variant	keep
+breakend	breakend	keep
 call rate	판정률	translate
+canonical splice site	canonical splice site	keep
+chromothripsis	chromothripsis	keep
 common variant	common variant	keep
+copy number	copy number	keep
 copy number variant	copy number variant	keep
+copy-number variant	copy-number variant	keep
 cryptic exon	cryptic exon	keep
+cryptic splice site	cryptic splice site	keep
+cryptic splice variant	cryptic splice variant	keep
 de novo variant	de novo variant	keep
+deep intronic variant	deep intronic variant	keep
 DNA deletion	DNA deletion	keep
 DNA insertion	DNA insertion	keep
+dominant-negative	dominant-negative	keep
 exome	exome	keep
 exon skipping	exon skipping	keep
 frameshift variant	frameshift variant	keep
 gain of function	gain of function	keep
 gain-of-function	gain-of-function	keep
 gene constraint	gene constraint	keep
-genotype call	genotype 판정	translate
+gene intolerance	gene intolerance	keep
+genotype call	유전형 판정	translate
 genotype likelihood	유전형 우도	translate
+haploinsufficiency	haploinsufficiency	keep
+haplosufficiency	haplosufficiency	keep
 indel	indel	keep
+likely benign	likely benign	keep
+likely pathogenic	likely pathogenic	keep
+locus	locus	keep
 loss of function	loss of function	keep
 loss-of-function	loss-of-function	keep
+low-frequency variant	low-frequency variant	keep
 missense variant	missense variant	keep
+motif	motif	keep
+multiallelic copy-number variant	multiallelic copy-number variant	keep
 mutation	mutation	keep
 mutation rate	mutation rate	keep
+non-coding variant	non-coding variant	keep
 noncoding variant	noncoding variant	keep
 nonsense variant	nonsense variant	keep
 pangenome	pangenome	keep
+pathogenic variant	pathogenic variant	keep
 private variant	private variant	keep
 protein-truncating variant	protein-truncating variant	keep
 rare deleterious variant	rare deleterious variant	keep
@@ -32,6 +55,7 @@ rare noncoding variant	rare noncoding variant	keep
 rare variant	rare variant	keep
 reference call	기준 서열과 일치한다는 판정	translate
 single-nucleotide variant	single-nucleotide variant	keep
+splice-site variant	splice-site variant	keep
 splicing variant	splicing variant	keep
 structural variant	structural variant	keep
 synonymous variant	synonymous variant	keep

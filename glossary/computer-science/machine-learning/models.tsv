@@ -1,13 +1,18 @@
 #en	ko	mode
 ablation analysis	ablation analysis	keep
 ablation study	ablation study	keep
+bag-of-transcripts	bag-of-transcripts	keep
 consensus clustering	consensus clustering	keep
 convolutional neural network	convolutional neural network	keep
 cross-validation	cross-validation	keep
 dev set	dev set	keep
 evaluation set	evaluation set	keep
 genomic language model	genomic language model	keep
+held-out context	학습에서 제외한 조건	translate
 knowledge graph	knowledge graph	keep
+lab-in-the-loop	lab-in-the-loop	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
+modality	modality	keep
 neural stochastic differential equation	신경 확률미분방정식	translate
+protein-anchored	단백질 임베딩 기반	translate
 random forest	random forest	keep
