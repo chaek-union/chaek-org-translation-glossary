@@ -25,3 +25,30 @@ reference panel	reference panel	keep
 SNP array	SNP array	keep
 transmission bias	transmission bias	keep
 transmission disequilibrium test	transmission disequilibrium test	keep
+ancestral allele	조상형 allele	translate
+cryptic relatedness	숨은 혈연관계	translate
+fitness	적합도	translate
+founder population	창시 집단	translate
+genetic drift	유전적 부동	translate
+genetic variation	유전적 변이	translate
+germline genetics	생식세포 계열의 유전적 특성	translate
+heterozygote	이형접합체	translate
+homozygote	동형접합체	translate
+kinship coefficient	혈연계수	translate
+long-range LD	장거리 LD	translate
+Mendelian conflict	멘델 유전 불일치	translate
+Mendelian error	멘델 유전 오류	translate
+natural selection	자연선택	translate
+negative selection	음성 선택	translate
+opposite homozygotes	서로 반대인 동형접합체	translate
+penetrance	침투도	translate
+population structure	집단 구조	translate
+private allele	private allele	keep
+purifying selection	정화선택	translate
+recombinant chromosome	재조합 염색체	translate
+recombination hotspot	재조합 핫스폿	translate
+relative fitness	상대적 적합도	translate
+reproductive success	번식 성공도	translate
+selection coefficient	선택계수	translate
+singleton	singleton	keep
+transmission test	유전적 전달 검정	translate

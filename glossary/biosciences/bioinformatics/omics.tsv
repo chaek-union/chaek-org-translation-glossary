@@ -19,3 +19,37 @@ omics	오믹스	translate
 peak calling	peak calling	keep
 phosphopeptide enrichment	인산화 펩타이드 농축	translate
 proteogenomic	proteogenomic	keep
+accessibility deviation	접근성 편차	translate
+autonormalization	자동 정규화	translate
+compositional artifact	염기 조성에 따른 인위적 신호	translate
+confounded batch effect	실험 조건과 교락된 batch effect	translate
+coordinated expression	일관된 발현	translate
+differentially accessible peak	접근성에 차이가 있는 피크	translate
+donor	공여자	translate
+early integration	초기 통합	translate
+expression matrix	발현 행렬	translate
+fragment count	DNA 단편 수	translate
+instrument batch	기기 측정 배치	translate
+intermediate integration	중간 통합	translate
+kinase-substrate enrichment analysis	인산화효소-기질 풍부도 분석	translate
+late integration	후기 통합	translate
+low-count filtering	read count가 낮은 유전자의 필터링	translate
+mass-spectrometry proteomics	질량분석 기반 단백질체학	translate
+matched background	매칭한 배경	translate
+metagene	메타유전자	translate
+motif hit	motif 일치	translate
+multi-omics integration	멀티오믹스 통합	translate
+orthogonal assay	서로 다른 측정 원리에 기반한 검증 실험	translate
+phosphopeptide	인산화 펩타이드	translate
+phosphoproteome	인산화 단백질체	translate
+phosphosite	인산화 부위	translate
+position frequency matrix	위치 빈도 행렬	translate
+position probability matrix	위치 확률 행렬	translate
+position weight matrix	위치 가중치 행렬	translate
+protein abundance	단백질 존재량	translate
+proteomics data	단백질체 데이터	translate
+pseudocount	가상 카운트	translate
+site localization	변형 부위 결정	translate
+site occupancy	부위 점유율	translate
+transcriptomics data	전사체 데이터	translate
+variance-stabilizing transformation	분산 안정화 변환	translate

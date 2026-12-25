@@ -7,3 +7,29 @@ posterior probability	posterior probability	keep
 prior probability	prior probability	keep
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep
+absorbing Markov chain	흡수 마르코프 연쇄	translate
+conditional independence	조건부 독립	translate
+cumulant generating function	누적량 생성함수	translate
+information content	정보량	translate
+marginal distribution	주변분포	translate
+mixture density	혼합 밀도	translate
+multinomial distribution	다항분포	translate
+mutual information	상호정보량	translate
+order statistic	순서통계량	translate
+Poisson distribution	포아송 분포	translate
+posterior error probability	사후 오류 확률	translate
+posterior odds	사후 오즈	translate
+prior odds	사전 오즈	translate
+random walk	무작위 보행	translate
+rate parameter of a gamma distribution	율 모수	translate
+reference distribution	기준분포	translate
+row-stochastic transition matrix	행 확률 전이 행렬	translate
+saddlepoint approximation	안장점 근사	translate
+sampling noise	표본추출 잡음	translate
+sampling without replacement	비복원 추출	translate
+Shannon entropy	섀넌 엔트로피	translate
+shape parameter	형상 모수	translate
+stationary distribution	정상분포	translate
+tail probability	꼬리 확률	translate
+two-groups mixture model	두 집단 혼합 모형	translate
+unimodal prior	단봉 사전분포	translate

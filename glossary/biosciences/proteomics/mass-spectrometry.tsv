@@ -1,0 +1,35 @@
+#en	ko	mode
+bottom-up proteomics	상향식 단백질체 분석	translate
+charge number	전하수	translate
+chromatogram	크로마토그램	translate
+coisolated precursor	동시에 격리된 전구체 이온	translate
+decoy match	미끼 서열 매칭	translate
+decoy sequence	미끼 서열	translate
+electrospray	전기분무	translate
+extracted ion chromatogram	추출 이온 크로마토그램	translate
+integrated area	적분 면적	translate
+label-free experiment	비표지 실험	translate
+liquid chromatography	액체 크로마토그래피	translate
+mass spectrometry	질량분석법	translate
+mass spectrum	질량 스펙트럼	translate
+mass-to-charge ratio	질량 대 전하비	translate
+multiplexed experiment	다중화 실험	translate
+parent protein	모단백질	translate
+peptide fragment	단편	translate
+peptide fragmentation	펩타이드 단편화	translate
+peptide response	펩타이드의 검출 응답	translate
+peptide-spectrum match	펩타이드-스펙트럼 매칭	translate
+pooled reference	혼합 기준 시료	translate
+protein group	단백질군	translate
+protein inference	단백질 추론	translate
+protein pool	단백질 풀	translate
+protein turnover	단백질 회전율	translate
+ratio compression	비율 압축	translate
+relative abundance	상대량	translate
+reporter ion	리포터 이온	translate
+shared peptide	공유 펩타이드	translate
+survey scan	전체 스캔	translate
+tandem mass spectrometry	탠덤 질량분석법	translate
+tandem mass tag	탠덤 질량 태그	translate
+target database	표적 데이터베이스	translate
+unique peptide	고유 펩타이드	translate

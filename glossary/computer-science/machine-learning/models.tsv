@@ -11,3 +11,67 @@ knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
 neural stochastic differential equation	신경 확률미분방정식	translate
 random forest	random forest	keep
+automatic relevance determination	자동 관련성 결정	translate
+binary indicator variable	이진 지시변수	translate
+boosted tree	부스팅 트리	translate
+boosting	부스팅	translate
+cell-level split	세포 단위 분할	translate
+cluster centroid	군집 중심점	translate
+cluster core	군집 핵심	translate
+collinear redundancy	공선 중복성	translate
+connectivity matrix	연결 행렬	translate
+consensus dispersion	분산도	translate
+consensus matrix	합의 행렬	translate
+cryptographic hash	암호학적 해시	translate
+database-snapshot leakage	데이터베이스 스냅샷 누수	translate
+dendrogram	덴드로그램	translate
+dissimilarity	비유사도	translate
+donor-blocked split	공여자 단위 분할	translate
+donor-level split	공여자 단위 분할	translate
+ensemble model	앙상블 모형	translate
+feature attribution	예측 기여도 분석	translate
+feature selector	특성 선택기	translate
+Gaussian mixture model	가우스 혼합 모형	translate
+generalization	일반화	translate
+global minimum	전역 최소점	translate
+hard assignment	확정적 배정	translate
+held-out test	따로 남겨 둔 자료로 하는 검증	translate
+hyperparameter	하이퍼파라미터	translate
+identifier-only floor	식별자 전용 기준선	translate
+integer linear program	정수 선형계획 문제	translate
+integer linear programming	정수 선형계획법	translate
+joining height	병합 높이	translate
+k-means clustering	k-평균 군집화	translate
+k-nearest neighbors	k-최근접 이웃	translate
+local minimum	국소 최소점	translate
+memorization	암기	translate
+mixing proportion	혼합 비율	translate
+modality ablation	모달리티 ablation	translate
+model replicate	반복 학습한 모형	translate
+multiplicative update	곱셈 갱신	translate
+nested cross-validation	중첩 cross-validation	translate
+non-learned baseline	비학습 기준선	translate
+objective function	목적함수	translate
+optimal solution	최적해	translate
+optimization stability	최적화 안정성	translate
+out-of-fold	폴드 외	translate
+overfitting	과적합	translate
+post-hoc modality slicing	학습 후 모달리티 제거	translate
+provenance split	출처 기반 분할	translate
+random initialization	무작위 초기화	translate
+receptive field	수용 영역	translate
+regression tree	회귀 트리	translate
+regularization	규제	translate
+regularization grid	규제 하이퍼파라미터 탐색 격자	translate
+resampling	재표집	translate
+root mean squared error	평균제곱근오차	translate
+scale ambiguity	척도 불확정성	translate
+selection frequency	선택 빈도	translate
+silhouette coefficient	실루엣 계수	translate
+soft membership probability	소속 확률	translate
+step size	스텝 크기	translate
+stopping rule	종료 기준	translate
+transformer neural network	트랜스포머 신경망	translate
+variable importance	변수 중요도	translate
+view-drop ablation	뷰 제거 ablation	translate
+within-cluster sum of squares	군집 내 제곱합	translate

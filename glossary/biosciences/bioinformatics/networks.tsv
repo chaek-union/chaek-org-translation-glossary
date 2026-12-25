@@ -15,3 +15,33 @@ pathway enrichment	경로 연관 분석	translate
 prior knowledge network	prior knowledge network	keep
 scale-free network	scale-free network	keep
 topological overlap matrix	topological overlap matrix	keep
+average linkage	평균 연결법	translate
+background universe	배경 유전자 집합	translate
+canonical pathway	정준 경로	translate
+curated database	큐레이션된 데이터베이스	translate
+directed acyclic graph	유향 비순환 그래프	translate
+domain ontology	분야 특화 온톨로지	translate
+electronic annotation	전산 추론 기반 주석	translate
+functional enrichment	기능 풍부도 분석	translate
+gene significance	유전자 유의성	translate
+gene-by-pathway incidence matrix	유전자–경로 소속 관계 행렬	translate
+graph edge	간선	translate
+graph neural network	그래프 신경망	translate
+lineage marker	계통 표지 유전자	translate
+maximal independent set	극대 독립집합	translate
+minimum spanning tree	최소 신장 트리	translate
+module membership	모듈 소속도	translate
+module preservation	모듈 보존성	translate
+overlapping gene	중첩 유전자	translate
+pathway topology	경로의 위상 구조	translate
+ranking metric	순위 지표	translate
+recovery curve	누적 회수 곡선	translate
+running sum	누적합	translate
+shared neighbor	공통 이웃	translate
+signed network	부호 있는 네트워크	translate
+soft-threshold power	소프트 임계화 지수	translate
+subnetwork	부분 네트워크	translate
+substrate set	기질 집합	translate
+union enrichment	합집합 기반 풍부도 분석	translate
+weighted adjacency	인접 가중치	translate
+weighted module	가중 모듈	translate

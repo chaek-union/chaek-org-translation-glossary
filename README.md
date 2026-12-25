@@ -56,23 +56,24 @@ genome	genome	keep
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
-| 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 13 |
-| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 44 |
-| 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 26 |
-| 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 18 |
-| 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 11 |
-| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 20 |
-| 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 15 |
-| 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 16 |
-| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 9 |
-| 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 6 |
-| 생명과학 | 대사체학 | [질량분석](glossary/biosciences/metabolomics/mass-spectrometry.tsv) | 14 |
+| 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 21 |
+| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 66 |
+| 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 53 |
+| 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 21 |
+| 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 22 |
+| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 54 |
+| 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 38 |
+| 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 46 |
+| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 51 |
+| 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 12 |
+| 생명과학 | 단백질체학 | [질량분석](glossary/biosciences/proteomics/mass-spectrometry.tsv) | 34 |
+| 생명과학 | 대사체학 | [질량분석](glossary/biosciences/metabolomics/mass-spectrometry.tsv) | 17 |
 | 생명과학 | 대사체학 | [화합물 동정](glossary/biosciences/metabolomics/identification.tsv) | 8 |
-| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 8 |
-| 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 7 |
+| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 13 |
+| 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 13 |
 | 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 5 |
-| 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 8 |
-| 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 23 |
-| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 14 |
-| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 12 |
-| 컴퓨터과학 | 기계학습 | [표현과 차원 축소](glossary/computer-science/machine-learning/representations.tsv) | 8 |
+| 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 34 |
+| 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 64 |
+| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 110 |
+| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 76 |
+| 컴퓨터과학 | 기계학습 | [표현과 차원 축소](glossary/computer-science/machine-learning/representations.tsv) | 28 |

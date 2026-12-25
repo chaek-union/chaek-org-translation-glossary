@@ -5,3 +5,9 @@ MaveDB	MaveDB	keep
 non-isogenic	non-isogenic	keep
 perturbation	섭동	translate
 wet lab	wet lab	keep
+aliquot	분주 시료	translate
+knockout	녹아웃	translate
+lymphoblastoid cell line	림프모구양 세포주	translate
+rescue condition	기능 회복 조건	translate
+technical replicate	기술적 반복	translate
+wild-type	야생형	translate

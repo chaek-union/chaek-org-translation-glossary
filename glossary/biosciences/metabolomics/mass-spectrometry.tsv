@@ -13,3 +13,6 @@ precursor m/z	precursor m/z	keep
 QC sample	QC 시료	translate
 quality control sample	QC 시료	translate
 retention time	retention time	keep
+ionization efficiency	이온화 효율	translate
+precursor mass	전구체 질량	translate
+response factor	기기 응답계수	translate
