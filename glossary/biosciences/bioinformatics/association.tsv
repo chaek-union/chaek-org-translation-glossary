@@ -3,17 +3,23 @@ burden analysis	burden 분석	translate
 burden test	burden 검정	translate
 colocalization	colocalization	keep
 conditional analysis	conditional analysis	keep
+credible set	credible set	keep
+depletion	depletion	keep
 discovery cohort	discovery cohort	keep
 effect allele	effect allele	keep
 fine-mapping	fine-mapping	keep
 gene-based association test	gene-based association test	keep
 gene-based test	gene-based test	keep
+liability	liability	keep
+liability threshold model	liability threshold model	keep
 Mendelian randomization	Mendelian randomization	keep
 mutational burden	mutational burden	keep
 novel locus	novel locus	keep
 polygenic burden	polygenic burden	keep
 polygenic risk score	polygenic risk score	keep
 polygenic score	polygenic score	keep
+rare-variant burden gene	rare-variant burden gene	keep
 replication cohort	replication cohort	keep
+risk allele	risk allele	keep
 transcriptome-wide association study	transcriptome-wide association study	keep
 variant burden	variant burden	keep

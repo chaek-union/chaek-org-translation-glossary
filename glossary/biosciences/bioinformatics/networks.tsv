@@ -11,7 +11,7 @@ module eigengene	module eigengene	keep
 node degree	node degree	keep
 node strength	node strength	keep
 over-representation analysis	over-representation analysis	keep
-pathway enrichment	경로 연관 분석	translate
+pathway enrichment	pathway enrichment	keep
 prior knowledge network	prior knowledge network	keep
 scale-free network	scale-free network	keep
 topological overlap matrix	topological overlap matrix	keep

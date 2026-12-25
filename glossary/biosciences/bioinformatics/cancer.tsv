@@ -1,12 +1,12 @@
 #en	ko	mode
-copy number signature	copy number 시그니쳐	translate
+copy number signature	copy number 시그니처	translate
 exposure	exposure	keep
 gene fusion	gene fusion	keep
 loss of heterozygosity	loss of heterozygosity	keep
 loss-of-heterozygosity	loss-of-heterozygosity	keep
 matched normal	matched normal	keep
 microsatellite instability	microsatellite instability	keep
-mutation signature	mutation 시그니쳐	translate
-mutational signature	mutation 시그니쳐	translate
+mutation signature	mutation 시그니처	translate
+mutational signature	mutation 시그니처	translate
 somatic variant	somatic variant	keep
 tumor purity	tumor purity	keep

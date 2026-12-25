@@ -1,10 +1,24 @@
 #en	ko	mode
 alternative splicing	alternative splicing	keep
 antisense oligonucleotide	antisense oligonucleotide	keep
+bivalent promoter	bivalent promoter	keep
+bulk tissue	bulk tissue	keep
 cell fate	세포 운명	translate
 chromatin accessibility	chromatin accessibility	keep
+coding sequence	단백질 코딩 서열	translate
+enhancer hijacking	enhancer hijacking	keep
 fusion transcript	fusion transcript	keep
+gene body	gene body	keep
 intron retention	intron retention	keep
 isoform	isoform	keep
+loop anchor	loop anchor	keep
+loop extrusion	loop extrusion	keep
+ortholog	ortholog	keep
+paralog	paralog	keep
+poised enhancer	poised enhancer	keep
+poised promoter	poised promoter	keep
 post-translational modification	post-translational modification	keep
 synthetic enhancer	합성 인핸서	translate
+topologically associating domain	topologically associating domain	keep
+transcript	전사산물	translate
+transcriptome	전사체	translate

@@ -1,9 +1,13 @@
 #en	ko	mode
+adaptive sweep	adaptive sweep	keep
 allele	allele	keep
-allele count	allele의 갯수	translate
-allele frequency	allele의 빈도	translate
-allele number	allele의 총 갯수	translate
+allele count	allele 사본 수	translate
+allele dosage	allele dosage	keep
+allele frequency	allele 빈도	translate
+allele number	전체 allele 사본 수	translate
+allelic recombination	allelic recombination	keep
 alternate allele	alternate allele	keep
+ancestry	ancestry	keep
 co-segregation	co-segregation	keep
 compound heterozygous	compound heterozygous	keep
 genetic ancestry	유전적 계통	translate
@@ -14,14 +18,21 @@ genotype	genotype	keep
 genotype imputation	genotype imputation	keep
 genotyping array	genotyping array	keep
 haplotype	haplotype	keep
+haplotype dosage	haplotype dosage	keep
 haplotype phasing	haplotype phasing	keep
 HLA typing	HLA typing	keep
 joint genotyping	joint genotyping	keep
 linkage disequilibrium	linkage disequilibrium	keep
+major allele	major allele	keep
 Mendelian violation	Mendelian violation	keep
+minor allele	minor allele	keep
+minor allele frequency	minor allele frequency	keep
+phasing	phasing	keep
 population stratification	population stratification	keep
 reference allele	reference allele	keep
 reference panel	reference panel	keep
+selective sweep	selective sweep	keep
+singleton	singleton	keep
 SNP array	SNP array	keep
 transmission bias	transmission bias	keep
 transmission disequilibrium test	transmission disequilibrium test	keep
