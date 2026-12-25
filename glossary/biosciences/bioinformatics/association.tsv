@@ -17,3 +17,6 @@ polygenic score	polygenic score	keep
 replication cohort	replication cohort	keep
 transcriptome-wide association study	transcriptome-wide association study	keep
 variant burden	variant burden	keep
+attenuation ratio	감쇠비	translate
+binary trait	이분형 형질	translate
+summary statistics	요약 통계량	translate

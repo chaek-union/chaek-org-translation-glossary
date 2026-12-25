@@ -12,3 +12,11 @@ sequencing chemistry	시퀀싱 화학	translate
 short-read	숏리드	translate
 short-read sequencing	숏리드 시퀀싱	translate
 variant callset	variant callset	keep
+alignment gap	갭	translate
+capture design	표적 포획 설계	translate
+discordant read	불일치 read	translate
+exome capture	exome 포획	translate
+reference assembly	기준 genome 어셈블리	translate
+reference genome build	기준 genome의 빌드	translate
+sample identity	시료의 식별 정보	translate
+strand reversal	가닥 반전	translate

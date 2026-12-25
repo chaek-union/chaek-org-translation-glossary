@@ -8,3 +8,45 @@ intron retention	intron retention	keep
 isoform	isoform	keep
 post-translational modification	post-translational modification	keep
 synthetic enhancer	합성 인핸서	translate
+binding pocket	결합 포켓	translate
+binding site	결합 부위	translate
+cis-regulatory enhancer	시스 조절 인핸서	translate
+clonal lineage	클론 계통	translate
+composite element	복합 조절 요소	translate
+convergent differentiation	수렴 분화	translate
+dedifferentiation	역분화	translate
+digital genomic footprinting	디지털 genome 풋프린팅	translate
+dinucleotide shuffling	디뉴클레오타이드 빈도 보존 무작위화	translate
+distal enhancer	원위 인핸서	translate
+effector program	효과기 유전자 발현 프로그램	translate
+fate commitment	세포 운명 결정	translate
+genomic context window	유전체 문맥 창	translate
+half-site	반쪽 결합 부위	translate
+intronic branchpoint	인트론 분기점	translate
+ion channel	이온 채널	translate
+kinase	인산화효소	translate
+major groove	주홈	translate
+minor groove	부홈	translate
+mRNA degradation rate	mRNA 분해 속도 상수	translate
+multipotency	다분화능	translate
+myoblast	근아세포	translate
+naked DNA	단백질이 결합하지 않은 DNA	translate
+nucleosome-free region	뉴클레오솜이 없는 구간	translate
+ortholog	직계상동유전자	translate
+phosphatase	탈인산화효소	translate
+phosphorylation	인산화	translate
+phosphorylation turnover	인산화와 탈인산화의 회전율	translate
+physical occupancy	물리적 점유	translate
+sequence logo	서열 로고	translate
+splice junction	스플라이싱 접합부	translate
+splice site	스플라이싱 부위	translate
+spliced mRNA	스플라이싱된 mRNA	translate
+splicing rate	스플라이싱 속도 상수	translate
+transcribed strand	전사 주형 가닥	translate
+transcription factor family	전사인자 계열	translate
+transcription start site	전사 개시점	translate
+transcriptional strand asymmetry	전사 가닥 비대칭성	translate
+transdifferentiation	전환분화	translate
+unspliced pre-mRNA	스플라이싱되지 않은 전구 mRNA	translate
+untranscribed strand	비주형 가닥	translate
+zinc finger	아연 손가락	translate

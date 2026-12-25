@@ -7,3 +7,23 @@ non-negative matrix factorization	non-negative matrix factorization	keep
 optimal transport	최적수송	translate
 principal component analysis	principal component analysis	keep
 singular value decomposition	singular value decomposition	keep
+component loading	성분 가중치	translate
+cosine shrinkage	코사인 수축	translate
+coupling penalty	결합 벌점	translate
+deep generative model	심층 생성 모형	translate
+dense matrix	밀집 행렬	translate
+factorization rank	분해 차수	translate
+feature weight	특성 가중치	translate
+joint factorization	공동 분해	translate
+joint latent space	공동 잠재 공간	translate
+joint representation	공동 표현	translate
+latent component	잠재 성분	translate
+membership score	소속 점수	translate
+pretrained language embedding	사전학습 언어 임베딩	translate
+principal axis	주성분 축	translate
+principal curve	주곡선	translate
+reconstruction error	재구성 오차	translate
+right singular vector	우특이벡터	translate
+sparse matrix	희소 행렬	translate
+structural zero	구조적 영점	translate
+zero lock	영점 고착	translate

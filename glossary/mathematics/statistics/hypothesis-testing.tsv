@@ -22,3 +22,44 @@ two-sided test	two-sided test	keep
 Wald test	Wald test	keep
 Wilcoxon rank-sum test	Wilcoxon rank-sum test	keep
 Z-score	Z-score	keep
+adaptive multilevel splitting	적응형 다단계 분할	translate
+adjusted p-value	보정 p-value	translate
+anti-conservative	비보수적	translate
+case series	증례군	translate
+Cauchy combination test	코시 결합 검정	translate
+competitive gene set test	경쟁 검정	translate
+confidence band	신뢰대	translate
+contingency table	분할표	translate
+coverage probability	포함확률	translate
+cross-product ratio	교차곱비	translate
+directional alternative hypothesis	방향성 대립가설	translate
+double dipping	데이터 이중 사용	translate
+exact enumeration	완전 열거	translate
+exchangeability	교환가능성	translate
+forward cumulative maximum	정방향 누적 최댓값	translate
+gene-label permutation	유전자 라벨 permutation	translate
+Independent Hypothesis Weighting	독립 가설 가중치 부여	translate
+likelihood ratio	우도비	translate
+local false discovery rate	국소 위양성 발견율	translate
+local false sign rate	국소 부호 오류율	translate
+multiple testing correction	다중검정 보정	translate
+nominal false-positive rate	명목 위양성률	translate
+paired experiment	대응표본 실험	translate
+per-comparison error rate	개별 비교 오류율	translate
+phenotype permutation	표현형 permutation	translate
+positive dependence	양의 의존성	translate
+positive regression dependence on a subset	부분집합에 대한 양의 회귀 의존성	translate
+post-selection artifact	결과 선택에 따른 왜곡	translate
+rank sum	순위합	translate
+raw p-value	보정 전 p-value	translate
+realized FDP	실제 FDP	translate
+reverse cumulative minimum	역방향 누적 최솟값	translate
+sample-label permutation	시료 라벨 permutation	translate
+sampling with replacement	복원 추출	translate
+significance threshold	유의성 기준값	translate
+step-down procedure	단계적 하향 절차	translate
+step-up procedure	단계적 상향 절차	translate
+target-decoy competition	표적-미끼 경쟁	translate
+tied ranks	동순위	translate
+true-null proportion	참 귀무가설 비율	translate
+Type I error	제1종 오류	translate

@@ -43,3 +43,25 @@ ultra-rare variant	극희귀변이	translate
 variant	variant	keep
 variant caller	variant caller	keep
 variant calling	variant calling	keep
+benign variant	비유해성 변이	translate
+callable base	variant를 판정할 수 있는 염기	translate
+callable region	variant를 판정할 수 있는 영역	translate
+causal variant	인과적 유전변이	translate
+disruptive variant	기능을 손상하는 variant	translate
+genotype quality	유전형 품질	translate
+haploinsufficiency	반수불충분성	translate
+joint analysis	공동 분석	translate
+low-frequency variant	저빈도 variant	translate
+microhomology	미세상동성	translate
+missing call	결측 판정	translate
+missing genotype call	결측 유전형	translate
+mutagenesis	mutation 생성 과정	translate
+partial call	부분 판정	translate
+reading frame	해독틀	translate
+recurrence threshold	반복 발생 판정 기준	translate
+reference block	reference block	keep
+reference confidence	기준 서열과 일치한다는 판정의 신뢰도	translate
+replication slippage	복제 미끄러짐	translate
+sequence context	서열 문맥	translate
+strand bias	가닥 편향	translate
+symbolic allele	기호형 allele	translate

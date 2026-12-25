@@ -14,3 +14,26 @@ spatial transcriptomics	spatial transcriptomics	keep
 spatially variable gene	spatially variable gene	keep
 trajectory inference	trajectory inference	keep
 virtual cell	가상세포	translate
+asynchronous differentiation	비동기적 분화	translate
+biological jitter	생물학적 변동	translate
+branch-divergence test	분기 간 발현 패턴 차이 검정	translate
+capture compartment	포획 구획	translate
+capture depth	포획 깊이	translate
+capture efficiency	포획 효율	translate
+cell identity	세포 정체성	translate
+cell lineage	세포 계통	translate
+developmental manifold	분화 다양체	translate
+droplet-based assay	액적 기반 분석법	translate
+fate probability	운명 확률	translate
+first-order moment	1차 적률	translate
+held-out gene	검증용 유전자	translate
+latent time	잠재 시간	translate
+lineage barcode	계통 바코드	translate
+metacell	메타셀	translate
+phase portrait	위상도	translate
+progenitor stem	전구세포 경로	translate
+rank cutoff	순위 기준값	translate
+root cell	시작 세포	translate
+shared stem	공통 초기 경로	translate
+soft lineage weight	계통별 소속 가중치	translate
+technical dropout	기술적 드롭아웃	translate

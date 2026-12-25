@@ -13,3 +13,99 @@ relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+adaptive shrinkage	적응적 수축	translate
+additive model	가산 모형	translate
+attenuation bias	감쇠 편향	translate
+auxiliary regression	보조 회귀	translate
+baseline risk	기저 위험도	translate
+Bayesian information criterion	베이즈 정보 기준	translate
+bias-variance tradeoff	편향–분산 절충 관계	translate
+binary outcome	이분형 결과	translate
+bootstrap	부트스트랩	translate
+Cholesky whitening	숄레스키 백색화	translate
+closed-form	폐형식	translate
+complete case	완전 관측 사례	translate
+complete-case filtering	완전 관측 사례 필터링	translate
+compositional constraint	조성 데이터의 제약	translate
+conditional effect	조건부 효과	translate
+continuous shrinkage prior	연속형 수축 사전분포	translate
+cross-fitting	교차 적합	translate
+deviance residual	이탈도 잔차	translate
+effective number of independent measurements	유효 독립 측정 수	translate
+empirical Bayes	경험적 베이즈	translate
+estimator	추정량	translate
+explained variance	설명된 분산	translate
+feature coverage	측정값 확보 비율	translate
+Frobenius norm	프로베니우스 노름	translate
+generalized additive model	일반화 가법 모형	translate
+goodness of fit	적합도	translate
+hierarchical model	계층 모형	translate
+holdout fold	학습에서 제외한 폴드	translate
+hyperparameter of a prior distribution	초모수	translate
+identifiability	식별 가능성	translate
+importance weight	중요도 가중치	translate
+indicator variable	지시변수	translate
+joint likelihood	결합우도	translate
+joint model	결합 모형	translate
+lasso	lasso	keep
+leaky covariate	정보 누출이 있는 공변량	translate
+least concave majorant	최소 오목 상계	translate
+linear predictor	선형 예측자	translate
+log odds	로그 오즈	translate
+Mahalanobis distance	마할라노비스 거리	translate
+marginal effect	marginal effect	keep
+mean squared error	평균제곱오차	translate
+mean squared residual	평균제곱잔차	translate
+missing at random	무작위 결측	translate
+missing completely at random	완전 무작위 결측	translate
+missing not at random	비무작위 결측	translate
+missing value	결측값	translate
+missingness mechanism	결측 기전	translate
+mixed model	혼합모형	translate
+mixture component	혼합 성분	translate
+mixture distribution	혼합분포	translate
+model misspecification	모형의 잘못된 설정	translate
+model selection	모형 선택	translate
+multivariable regression	multivariable regression	keep
+multivariate regression	multivariate regression	keep
+non-additivity	비가산성	translate
+nonnegative least squares	비음수 최소제곱법	translate
+nuisance covariate	주된 관심 대상이 아닌 공변량	translate
+omitted-variable bias	누락변수 편향	translate
+one-sided residualization	한쪽 변수만 잔차화하는 방법	translate
+ordinary differential equation	상미분방정식	translate
+ordinary least squares	보통최소제곱법	translate
+paired donor-blocked bootstrap	공여자 단위 대응 부트스트랩	translate
+partial regression	부분 회귀	translate
+Pearson residual	피어슨 잔차	translate
+penalized regression	벌점 회귀	translate
+penalty parameter	벌점 매개변수	translate
+phenotypic variance	표현형 분산	translate
+Poisson family	포아송 분포족	translate
+pooled analysis	합동 분석	translate
+pooled estimate	통합 추정치	translate
+positional independence	위치 독립성	translate
+proportion of variance explained	분산 설명 비율	translate
+quantitative trait	양적 형질	translate
+quintile group	5분위 그룹	translate
+random intercept	임의 절편	translate
+random variable	확률변수	translate
+raw residual	원잔차	translate
+receiver operating characteristic curve	수신자 조작 특성 곡선	translate
+regularity conditions	정칙조건	translate
+residual confounding	잔류 교란	translate
+residual sum of squares	잔차제곱합	translate
+residualization	잔차화	translate
+ridge regression	ridge regression	keep
+sampling error	표집오차	translate
+selection effect	선택 효과	translate
+spherical covariance	구형 공분산	translate
+stacked bar chart	누적 막대그래프	translate
+steady state	정상상태	translate
+subsampling	부분 표집	translate
+super-additive synergy	초가산적 상승효과	translate
+target population	목표 모집단	translate
+total centered sum of squares	평균 중심화된 총제곱합	translate
+transition probability	상태 전이 확률	translate
+variance shrinkage	분산 수축	translate
+weighted average	가중평균	translate

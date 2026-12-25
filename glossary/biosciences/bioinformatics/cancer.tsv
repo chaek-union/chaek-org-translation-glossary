@@ -10,3 +10,14 @@ mutation signature	mutation 시그니쳐	translate
 mutational signature	mutation 시그니쳐	translate
 somatic variant	somatic variant	keep
 tumor purity	tumor purity	keep
+de novo extraction	신규 시그니처 추출	translate
+intrinsic subtype	내재 아형	translate
+luminal A	내강형 A	translate
+luminal B	내강형 B	translate
+mutation channel	mutation 채널	translate
+mutation spectrum	mutation 스펙트럼	translate
+mutational catalog	mutation 목록	translate
+reference fitting	기준 시그니처 적합	translate
+sequence opportunity	mutation 발생 가능 위치 수	translate
+stromal infiltration	기질 침윤	translate
+tissue composition	조직 구성	translate
