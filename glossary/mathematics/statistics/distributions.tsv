@@ -1,9 +1,10 @@
 #en	ko	mode
 binomial distribution	binomial distribution	keep
 hypergeometric distribution	hypergeometric distribution	keep
+likelihood	우도	translate
 null distribution	null distribution	keep
 overdispersion	overdispersion	keep
-posterior probability	posterior probability	keep
-prior probability	prior probability	keep
+posterior probability	사후확률	translate
+prior probability	사전확률	translate
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep

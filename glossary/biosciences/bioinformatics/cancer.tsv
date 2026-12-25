@@ -8,5 +8,5 @@ matched normal	matched normal	keep
 microsatellite instability	microsatellite instability	keep
 mutation signature	mutation 시그니쳐	translate
 mutational signature	mutation 시그니쳐	translate
-somatic variant	somatic variant	keep
+somatic variant	체세포 변이	translate
 tumor purity	tumor purity	keep

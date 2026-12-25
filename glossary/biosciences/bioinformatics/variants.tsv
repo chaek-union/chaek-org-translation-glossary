@@ -2,12 +2,15 @@
 allele balance	allele balance	keep
 allele-specific copy number	allele-specific copy number	keep
 call rate	판정률	translate
+coding exon	단백질 코딩 엑손	translate
+coding region	코딩 영역	translate
+coding sequence	코딩 서열	translate
 common variant	common variant	keep
 copy number variant	copy number variant	keep
 cryptic exon	cryptic exon	keep
 de novo variant	de novo variant	keep
-DNA deletion	DNA deletion	keep
-DNA insertion	DNA insertion	keep
+DNA deletion	DNA 결실	translate
+DNA insertion	DNA 삽입	translate
 exome	exome	keep
 exon skipping	exon skipping	keep
 frameshift variant	frameshift variant	keep
@@ -16,21 +19,27 @@ gain-of-function	gain-of-function	keep
 gene constraint	gene constraint	keep
 genotype call	genotype 판정	translate
 genotype likelihood	유전형 우도	translate
+germline variant	생식세포 변이	translate
 indel	indel	keep
 loss of function	loss of function	keep
 loss-of-function	loss-of-function	keep
 missense variant	missense variant	keep
 mutation	mutation	keep
 mutation rate	mutation rate	keep
+non-coding RNA	비코딩 RNA	translate
 noncoding variant	noncoding variant	keep
 nonsense variant	nonsense variant	keep
 pangenome	pangenome	keep
+paralog	패럴로그	translate
+paralog-specific variant	패럴로그 특이적 변이	translate
 private variant	private variant	keep
+protein-coding gene	단백질 코딩 유전자	translate
 protein-truncating variant	protein-truncating variant	keep
 rare deleterious variant	rare deleterious variant	keep
 rare noncoding variant	rare noncoding variant	keep
 rare variant	rare variant	keep
 reference call	기준 서열과 일치한다는 판정	translate
+segmental duplication	분절 중복	translate
 single-nucleotide variant	single-nucleotide variant	keep
 splicing variant	splicing variant	keep
 structural variant	structural variant	keep
@@ -40,6 +49,6 @@ tandem repeat	tandem repeat	keep
 tandem repeat expansion	tandem repeat expansion	keep
 trinucleotide context	trinucleotide context	keep
 ultra-rare variant	극희귀변이	translate
-variant	variant	keep
-variant caller	variant caller	keep
-variant calling	variant calling	keep
+variant	유전변이	translate
+variant caller	변이 검출 프로그램	translate
+variant calling	변이 검출	translate

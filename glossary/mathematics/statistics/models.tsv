@@ -1,4 +1,6 @@
 #en	ko	mode
+binning	구간화	translate
+calibration	보정	translate
 censoring	censoring	keep
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
@@ -9,7 +11,10 @@ incidence rate ratio	incidence rate ratio	keep
 linear mixed model	linear mixed model	keep
 odds ratio	odds ratio	keep
 proportional hazards	proportional hazards	keep
+quantization	양자화	translate
+recalibration	재보정	translate
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+threshold	임계값	translate
