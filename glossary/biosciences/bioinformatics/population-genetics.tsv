@@ -1,16 +1,16 @@
 #en	ko	mode
 allele	allele	keep
-allele count	allele의 갯수	translate
-allele frequency	allele의 빈도	translate
-allele number	allele의 총 갯수	translate
+allele count	allele 사본 수	translate
+allele frequency	allele 빈도	translate
+allele number	전체 allele 사본 수	translate
 alternate allele	alternate allele	keep
 co-segregation	co-segregation	keep
 compound heterozygous	compound heterozygous	keep
 genetic ancestry	유전적 계통	translate
 genetic architecture	유전적 조성	translate
 genetic relatedness	genetic relatedness	keep
-genome	genome	keep
-genotype	genotype	keep
+genome	유전체	translate
+genotype	유전형	translate
 genotype imputation	genotype imputation	keep
 genotyping array	genotyping array	keep
 haplotype	haplotype	keep

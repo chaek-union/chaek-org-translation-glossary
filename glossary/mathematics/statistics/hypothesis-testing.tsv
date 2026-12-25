@@ -1,16 +1,16 @@
 #en	ko	mode
 binomial test	binomial test	keep
 Bonferroni correction	Bonferroni correction	keep
-confidence interval	confidence interval	keep
+confidence interval	신뢰구간	translate
 enrichment test	enrichment 검정	translate
-false discovery rate	false discovery rate	keep
+false discovery rate	위양성 발견율	translate
 family of tests	family of tests	keep
 family-wise error rate	family-wise error rate	keep
 Fisher's exact test	Fisher's exact test	keep
 hypergeometric test	hypergeometric test	keep
-likelihood ratio test	likelihood ratio test	keep
+likelihood ratio test	우도비 검정	translate
 Mann-Whitney U test	Mann-Whitney U test	keep
-null hypothesis	null hypothesis	keep
+null hypothesis	귀무가설	translate
 null model	null model	keep
 one-sided test	one-sided test	keep
 P-value	P-value	keep
@@ -19,6 +19,6 @@ Q-value	Q-value	keep
 significance level	significance level	keep
 statistical power	statistical power	keep
 two-sided test	two-sided test	keep
-Wald test	Wald test	keep
-Wilcoxon rank-sum test	Wilcoxon rank-sum test	keep
+Wald test	왈드 검정	translate
+Wilcoxon rank-sum test	윌콕슨 순위합 검정	translate
 Z-score	Z-score	keep

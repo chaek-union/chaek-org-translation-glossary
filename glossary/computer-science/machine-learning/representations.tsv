@@ -5,5 +5,5 @@ latent factor	latent factor	keep
 matrix factorization	matrix factorization	keep
 non-negative matrix factorization	non-negative matrix factorization	keep
 optimal transport	최적수송	translate
-principal component analysis	principal component analysis	keep
+principal component analysis	주성분 분석	translate
 singular value decomposition	singular value decomposition	keep
