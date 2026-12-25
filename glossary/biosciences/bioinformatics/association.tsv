@@ -15,7 +15,11 @@ liability threshold model	liability threshold model	keep
 Mendelian randomization	Mendelian randomization	keep
 mutational burden	mutational burden	keep
 novel locus	novel locus	keep
+polygenic	양적유전	translate
 polygenic burden	polygenic burden	keep
+polygenic genetics	양적유전학	translate
+polygenic inheritance	양적유전	translate
+polygenic model	양적유전 모형	translate
 polygenic risk score	polygenic risk score	keep
 polygenic score	polygenic score	keep
 rare-variant burden gene	rare-variant burden gene	keep
