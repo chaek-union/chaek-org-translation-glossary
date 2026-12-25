@@ -1,5 +1,7 @@
 #en	ko	mode
 dynamic tree cut	dynamic tree cut	keep
+enrichment analysis	enrichment 분석	translate
+enrichment heatmap	enrichment 히트맵	translate
 gene co-expression	gene co-expression	keep
 gene co-expression network	gene co-expression network	keep
 gene regulatory network	gene regulatory network	keep
