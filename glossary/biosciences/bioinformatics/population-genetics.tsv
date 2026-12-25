@@ -1,5 +1,9 @@
 #en	ko	mode
 adaptive sweep	adaptive sweep	keep
+additive	가산적	translate
+additive allele	가산적 allele	translate
+additive effect	가산적 효과	translate
+additive genetic variance	가산적 유전 분산	translate
 allele	allele	keep
 allele count	allele 사본 수	translate
 allele dosage	allele dosage	keep
