@@ -47,6 +47,7 @@ genome	genome	keep
 - 여러 단어가 겹치면 긴 표현을 먼저 읽는다. `ultra-rare variant`는 ‘극희귀변이’로 쓰고 `rare variant`는 영어로 둔다.
 - 실험에서 분리하는 과정은 ‘인산화 펩타이드 농축’, 통계적 검정은 ‘enrichment 검정’으로 구별한다. 암에서 관찰한 패턴을 일컫는 signature는 ‘시그니쳐’로 쓴다.
 - reference allele과 alternate allele은 영어로 쓰고 처음 나올 때 각각 기준 서열에 있는 allele과 그와 다른 allele이라고 풀이한다. variant와 mutation은 구분해 원문을 쓴다. read depth는 ‘해당 위치의 read 수’로 풀고 coverage는 영어로 쓴다.
+- DNA에 염기서열이 추가되거나 빠지는 사건은 각각 insertion과 deletion으로 쓰고 두 종류를 통틀어 indel로 쓴다. 일반 문서의 편집 용어와 구별하도록 자동번역용 표에는 DNA insertion과 DNA deletion으로 등록한다.
 - 유전적 관계의 단계와 한국의 촌수는 다르다. 예를 들어 사촌은 유전적으로 3단계 친족이다.
 - 단순 무방향 그래프의 degree는 직접 연결된 서로 다른 이웃 수이고 strength는 그 노드에 연결된 가중치의 합이다. 둘 다 영어로 쓴다. 다른 분야에서 쓰는 일반어와 구별하려고 자동번역용 표에는 node degree와 node strength로 등록한다.
 - effect allele은 영어로 쓰고 처음 나올 때 회귀계수를 추정할 때 사본 수를 세는 allele이라고 풀이한다.
@@ -56,7 +57,7 @@ genome	genome	keep
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
 | 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 12 |
-| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 41 |
+| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 44 |
 | 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 26 |
 | 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 18 |
 | 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 11 |
