@@ -2,14 +2,31 @@
 censoring	censoring	keep
 coefficient of determination	coefficient of determination	keep
 competing risk	competing risk	keep
+contrast	대비	translate
+degree of freedom	자유도	translate
 Firth logistic regression	Firth logistic regression	keep
+fitted value	적합값	translate
 generalized linear model	generalized linear model	keep
 hazard ratio	hazard ratio	keep
 incidence rate ratio	incidence rate ratio	keep
+least squares	최소제곱법	translate
 linear mixed model	linear mixed model	keep
+linear regression	선형회귀	translate
+loss function	손실함수	translate
+multicollinearity	다중공선성	translate
+multiple regression	다중회귀	translate
+observational unit	관찰 단위	translate
 odds ratio	odds ratio	keep
+orthogonal projection	정사영	translate
+predictor	설명변수	translate
 proportional hazards	proportional hazards	keep
 relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
+residual	잔차	translate
+residual variance	잔차분산	translate
+response variable	반응변수	translate
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+standard error	표준오차	translate
+sum of squared residuals	잔차제곱합	translate
+univariate linear model	단변량 선형모형	translate

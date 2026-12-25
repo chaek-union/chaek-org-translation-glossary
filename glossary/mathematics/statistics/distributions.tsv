@@ -1,9 +1,13 @@
 #en	ko	mode
 binomial distribution	binomial distribution	keep
+chi-squared distribution	카이제곱분포	translate
 hypergeometric distribution	hypergeometric distribution	keep
 null distribution	null distribution	keep
 overdispersion	overdispersion	keep
 posterior probability	posterior probability	keep
 prior probability	prior probability	keep
+sampling distribution	표본분포	translate
+standard normal distribution	표준정규분포	translate
+Student's t distribution	스튜던트 t 분포	translate
 zero-inflated	zero-inflated	keep
 zero-inflation	zero-inflation	keep

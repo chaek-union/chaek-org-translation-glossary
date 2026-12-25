@@ -1,7 +1,10 @@
 #en	ko	mode
+biological replicate	생물학적 반복 단위	translate
+chromatin immunoprecipitation followed by sequencing	염색질 면역침강 후 시퀀싱	translate
 isogenic	isogenic	keep
 massively-parallel reporter assay	massively-parallel reporter assay	keep
 MaveDB	MaveDB	keep
 non-isogenic	non-isogenic	keep
-perturbation	섭동	translate
+perturbation	실험적 교란	translate
+targeted perturbation	표적화된 실험적 교란	translate
 wet lab	wet lab	keep
