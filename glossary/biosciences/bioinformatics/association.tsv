@@ -13,7 +13,7 @@ mutational burden	mutational burden	keep
 novel locus	novel locus	keep
 polygenic burden	polygenic burden	keep
 polygenic risk score	polygenic risk score	keep
-polygenic score	polygenic score	keep
+polygenic score	양적유전점수	translate
 replication cohort	replication cohort	keep
 transcriptome-wide association study	transcriptome-wide association study	keep
 variant burden	variant burden	keep

@@ -9,8 +9,8 @@ compound heterozygous	compound heterozygous	keep
 genetic ancestry	유전적 계통	translate
 genetic architecture	유전적 조성	translate
 genetic relatedness	genetic relatedness	keep
-genome	genome	keep
-genotype	genotype	keep
+genome	유전체	translate
+genotype	유전형	translate
 genotype imputation	genotype imputation	keep
 genotyping array	genotyping array	keep
 haplotype	haplotype	keep

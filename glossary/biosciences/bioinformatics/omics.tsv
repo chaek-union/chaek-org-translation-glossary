@@ -1,6 +1,6 @@
 #en	ko	mode
 batch correction	batch correction	keep
-batch effect	batch effect	keep
+batch effect	배치 효과	translate
 batch effect removal	batch effect removal	keep
 deconvolution	deconvolution	keep
 differential abundance	differential abundance	keep
@@ -13,7 +13,7 @@ differential phosphorylation	differential phosphorylation	keep
 differential splicing	differential splicing	keep
 differentially expressed gene	differentially expressed gene	keep
 fold change	fold change	keep
-log2 fold change	log2 fold change	keep
+log2 fold change	로그 배수 변화량	translate
 multi-omics	멀티오믹스	translate
 omics	오믹스	translate
 peak calling	peak calling	keep
