@@ -1,14 +1,34 @@
 #en	ko	mode
-aligner	aligner	keep
+aligner	정렬 프로그램	translate
+alignment	정렬	translate
+assembly	조립 서열	translate
+base calling	염기 판정	translate
+base quality	염기 품질	translate
 callset	callset	keep
-coverage	coverage	keep
+circular consensus sequencing	원형 컨센서스 시퀀싱	translate
+collapsed duplication	하나의 사본으로 축약된 중복 서열	translate
+consensus sequence	컨센서스 서열	translate
+coverage	커버리지	translate
+homopolymer	동일 염기 반복 서열	translate
 long-read	롱리드	translate
 long-read sequencing	롱리드 시퀀싱	translate
+low mappability	낮은 매핑 가능성	translate
 low-complexity region	low-complexity region	keep
+mappability	매핑 가능성	translate
+mapping	매핑	translate
+mapping quality	매핑 품질	translate
 multiple sequence alignment	multiple sequence alignment	keep
-read depth	해당 위치의 read 수	translate
+paired-end	페어드엔드	translate
+polishing	서열 보정	translate
+read	리드	translate
+read depth	리드 깊이	translate
+reference-induced artifact	참조 유전체로 인한 분석 오류	translate
 sequencing	시퀀싱	translate
 sequencing chemistry	시퀀싱 화학	translate
 short-read	숏리드	translate
 short-read sequencing	숏리드 시퀀싱	translate
+single-end alignment	싱글엔드 리드 정렬	translate
+subread	서브리드	translate
+telomere-to-telomere	텔로미어에서 텔로미어까지	translate
 variant callset	variant callset	keep
+whole-genome sequencing	전장 유전체 시퀀싱	translate

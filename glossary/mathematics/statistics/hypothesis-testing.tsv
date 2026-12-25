@@ -4,6 +4,8 @@ Bonferroni correction	Bonferroni correction	keep
 confidence interval	confidence interval	keep
 enrichment test	enrichment 검정	translate
 false discovery rate	false discovery rate	keep
+false negative	위음성	translate
+false positive	위양성	translate
 family of tests	family of tests	keep
 family-wise error rate	family-wise error rate	keep
 Fisher's exact test	Fisher's exact test	keep

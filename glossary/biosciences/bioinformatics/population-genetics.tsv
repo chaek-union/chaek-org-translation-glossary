@@ -9,18 +9,19 @@ compound heterozygous	compound heterozygous	keep
 genetic ancestry	유전적 계통	translate
 genetic architecture	유전적 조성	translate
 genetic relatedness	genetic relatedness	keep
-genome	genome	keep
-genotype	genotype	keep
+genome	유전체	translate
+genotype	유전형	translate
 genotype imputation	genotype imputation	keep
 genotyping array	genotyping array	keep
-haplotype	haplotype	keep
-haplotype phasing	haplotype phasing	keep
+haplotype	일배체형	translate
+haplotype phasing	일배체형 위상 결정	translate
 HLA typing	HLA typing	keep
 joint genotyping	joint genotyping	keep
 linkage disequilibrium	linkage disequilibrium	keep
 Mendelian violation	Mendelian violation	keep
 population stratification	population stratification	keep
 reference allele	reference allele	keep
+reference genome	참조 유전체	translate
 reference panel	reference panel	keep
 SNP array	SNP array	keep
 transmission bias	transmission bias	keep

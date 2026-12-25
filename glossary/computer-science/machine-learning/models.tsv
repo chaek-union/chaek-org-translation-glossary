@@ -5,8 +5,10 @@ consensus clustering	consensus clustering	keep
 convolutional neural network	convolutional neural network	keep
 cross-validation	cross-validation	keep
 dev set	dev set	keep
+dynamic programming	동적 계획법	translate
 evaluation set	evaluation set	keep
 genomic language model	genomic language model	keep
+heuristic	휴리스틱	translate
 knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
 neural stochastic differential equation	신경 확률미분방정식	translate

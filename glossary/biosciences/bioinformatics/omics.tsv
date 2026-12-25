@@ -2,7 +2,7 @@
 batch correction	batch correction	keep
 batch effect	batch effect	keep
 batch effect removal	batch effect removal	keep
-deconvolution	deconvolution	keep
+deconvolution	디컨볼루션	translate
 differential abundance	differential abundance	keep
 differential accessibility	differential accessibility	keep
 differential binding	differential binding	keep
