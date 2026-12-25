@@ -12,6 +12,7 @@ low-complexity region	low-complexity region	keep
 mapping bias	정렬 편향	translate
 multiple sequence alignment	multiple sequence alignment	keep
 normalized depth	정규화된 read depth	translate
+read	read	keep
 read depth	해당 위치의 read 수	translate
 relative depth	상대적 read depth	translate
 sequencing	시퀀싱	translate
