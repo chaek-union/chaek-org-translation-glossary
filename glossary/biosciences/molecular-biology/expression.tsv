@@ -66,3 +66,8 @@ ortholog	ortholog	keep
 paralog	paralog	keep
 sense strand	sense strand	keep
 antisense strand	antisense strand	keep
+bile-salt export pump	담즙산 배출 펌프	translate
+nuclear receptor	핵수용체	translate
+proximal promoter	근접 프로모터	translate
+chromatin priming	chromatin priming	keep
+chromatin remodeling	염색질 재구성	translate

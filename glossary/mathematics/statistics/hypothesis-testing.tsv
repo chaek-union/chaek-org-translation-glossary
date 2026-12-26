@@ -28,3 +28,6 @@ positive predictive value	양성 예측도	translate
 score test	스코어 검정	translate
 causal inference	인과 추론	translate
 do-intervention	do-intervention	keep
+survivorship bias	생존자 편향	translate
+class prevalence	양성 클래스 비율	translate
+class-prevalence shift	양성 클래스 비율 변화	translate

@@ -59,3 +59,12 @@ gene-disjoint split	유전자 비중복 분할	translate
 chromosome-disjoint split	염색체 비중복 분할	translate
 homology leakage	서열 상동성에 의한 데이터 누출	translate
 gene-position confounding	유전자 위치 교란	translate
+hepatic zonation	간 소엽의 대사 구역화	translate
+non-parenchymal cell	비실질세포	translate
+primary human hepatocyte	일차 인간 간세포	translate
+drug-coupled virtual cell	약물 연계 가상세포	translate
+alveolar type 2 cell	제2형 폐포 상피세포	translate
+tertiary lymphoid structure	3차 림프조직 구조	translate
+clonal history	클론 이력	translate
+periderm	periderm	keep
+fin-fold	지느러미막	translate

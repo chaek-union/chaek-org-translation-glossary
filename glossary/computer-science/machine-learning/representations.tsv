@@ -37,3 +37,8 @@ protein-anchored	단백질 임베딩 기반	translate
 soft basis bin	soft basis bin	keep
 parallel associative scan	parallel associative scan	keep
 associative recall	연관 정보 검색	translate
+phenotypic prior	표현형 사전 정보	translate
+multi-view	multi-view	keep
+dual-view	dual-view	keep
+compact bottleneck	저차원 잠재 병목	translate
+terminal attractor	최종 attractor	translate

@@ -121,3 +121,26 @@ phase-shift augmentation	phase-shift augmentation	keep
 ratio loss	압축률 제어 손실 함수	translate
 ablation reversal	구성 요소 제거에 따른 성능 역전	translate
 model audit	체계적 검증	translate
+detached autoencoder	gradient 전달을 차단한 오토인코더	translate
+amortized inference	amortized inference	keep
+amortized potential jump	amortized potential jump	keep
+normalizing flow	normalizing flow	keep
+endpoint-supervised	평가변수 기반 지도학습	translate
+parameter-free retrieval	추가 학습 매개변수가 없는 검색	translate
+null drift	무효 대조 조건 예측 편향	translate
+hard-negative decoy	hard-negative decoy	keep
+model capacity	모델 용량	translate
+capacity gate	모델 용량 제한 기준	translate
+target-grounding loss	target-grounding loss	keep
+belief state	믿음 상태	translate
+ground truth	ground truth	keep
+multi-step rollout	다단계 전개	translate
+compounding rollout error	전개 누적 오차	translate
+carry-forward offset baseline	초기 변위 이월 기준선	translate
+linear rotary attention	linear rotary attention	keep
+late fusion	후기 융합	translate
+intermediate fusion	중간 융합	translate
+identity mapping	항등 사상	translate
+soft voting	소프트 투표	translate
+capability ladder	역량 단계	translate
+virtual cell world model	가상세포 월드 모델	translate

@@ -24,3 +24,7 @@ subsampling	부분 표집	translate
 unbalanced optimal transport	불균형 최적수송	translate
 stratum-adjusted correlation	층별 보정 상관계수	translate
 Matthews correlation coefficient	Matthews correlation coefficient	keep
+primal optimal transport	primal optimal transport	keep
+Gaussian graphical model	가우시안 그래프 모델	translate
+heteroscedastic Gaussian loss	이분산 가우시안 손실	translate
+upper confidence bound	신뢰 상한	translate

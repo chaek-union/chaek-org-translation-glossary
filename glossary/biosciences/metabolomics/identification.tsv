@@ -7,3 +7,15 @@ proposed structure	proposed structure	keep
 SMILES	SMILES	keep
 structure database	structure database	keep
 unknown compound	unknown compound	keep
+activity cliff	activity cliff	keep
+canonical SMILES	canonical SMILES	keep
+SMILES serialization	SMILES 직렬화	translate
+conformer	conformer	keep
+molecular descriptor	분자 descriptor	translate
+RDKit-2D descriptor	RDKit-2D descriptor	keep
+scaffold split	scaffold split	keep
+Bemis-Murcko scaffold split	Bemis-Murcko scaffold 분할	translate
+diastereomer	부분입체이성질체	translate
+stereoisomer	입체이성질체	translate
+reactive metabolite	반응성 대사물질	translate
+xenobiotic	외인성 물질	translate

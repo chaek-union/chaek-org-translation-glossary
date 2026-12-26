@@ -6,3 +6,5 @@ microglia	microglia	keep
 miniature excitatory postsynaptic current	miniature excitatory postsynaptic current	keep
 oligodendrocyte	oligodendrocyte	keep
 oligodendrocyte precursor cell	oligodendrocyte precursor cell	keep
+intratelencephalic neuron	종뇌 내 투사 뉴런	translate
+radial glia	radial glia	keep

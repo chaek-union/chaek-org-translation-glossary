@@ -28,3 +28,7 @@ maximum mean discrepancy	최대 평균 불일치	translate
 Sinkhorn divergence	Sinkhorn 발산	translate
 energy distance	에너지 거리	translate
 Poisson distribution	포아송 분포	translate
+stationary density	정상상태 확률밀도	translate
+marginal-fit degeneracy	주변분포 적합의 비유일성	translate
+surprisal	surprisal	keep
+nonzero-curl	nonzero-curl	keep

@@ -64,7 +64,7 @@ rejected substitutions	rejected substitutions	keep
 CpG depletion	CpG depletion	keep
 epistasis	epistasis	keep
 pleiotropy	다면발현	translate
-polygenicity	다유전자성	translate
+polygenicity	양적유전성	translate
 mutational saturation	mutational saturation	keep
 trio filtering	trio filtering	keep
 variant consequence	variant consequence	keep
