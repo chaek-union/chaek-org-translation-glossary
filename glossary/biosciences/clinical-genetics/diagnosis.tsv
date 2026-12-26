@@ -7,3 +7,19 @@ proband	proband	keep
 second-degree relatives	유전적으로 2단계 친족	translate
 third-degree relatives	유전적으로 3단계 친족	translate
 unaffected sibling	unaffected sibling	keep
+campomelic dysplasia	굴곡성 골이형성증	translate
+preaxial polydactyly	축전성 다지증	translate
+actionable gene	임상적 조치가 가능한 유전자	translate
+variant of uncertain significance	임상적 의의가 불확실한 변이	translate
+computational evidence	계산적 예측 근거	translate
+drug-induced liver injury	약물 유발 간손상	translate
+cholestasis	담즙정체	translate
+steatosis	지방간	translate
+peak plasma concentration	최고 혈장 농도	translate
+margin of safety	안전역	translate
+clinical endpoint	임상 평가변수	translate
+clinical prediction target	임상 예측 대상	translate
+idiosyncratic reaction	특이체질성 반응	translate
+polypharmacy	복합 다약제 사용	translate
+antiproliferative	항증식성	translate
+HLA-restricted adaptive immunity	HLA 제한성 적응 면역	translate

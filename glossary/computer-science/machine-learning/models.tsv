@@ -11,3 +11,136 @@ knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
 neural stochastic differential equation	신경 확률미분방정식	translate
 random forest	random forest	keep
+foundation model	파운데이션 모델	translate
+DNA language model	DNA 언어 모델	translate
+transformer	트랜스포머	translate
+self-attention	셀프 어텐션	translate
+multi-head attention	멀티헤드 어텐션	translate
+scaled dot-product attention	scaled dot-product attention	keep
+sparse attention	희소 어텐션	translate
+dilated convolution	dilated convolution	keep
+long convolution	long convolution	keep
+state-space model	상태 공간 모델	translate
+selective state-space model	선택적 상태 공간 모델	translate
+sub-quadratic	sub-quadratic	keep
+shared trunk	공유 신경망 본체	translate
+structural trunk	구조 예측 핵심 네트워크	translate
+convolutional stem	초기 합성곱 블록	translate
+transformer trunk	트랜스포머 본체	translate
+cropping layer	cropping layer	keep
+fully-connected layer	완전 연결층	translate
+bias term	편향항	translate
+inductive bias	귀납적 편향	translate
+activation function	활성화 함수	translate
+backpropagation	역전파	translate
+gradient descent	경사 하강법	translate
+vanishing gradient	기울기 소실	translate
+residual connection	잔차 연결	translate
+skip connection	skip connection	keep
+reverse-complement equivariance	역상보 등변성	translate
+permutation-equivariant	순열 등변	translate
+permutation-invariant	순열 불변	translate
+self-supervised learning	자기지도 학습	translate
+transfer learning	전이 학습	translate
+active learning	능동 학습	translate
+multi-task learning	다중 과제 학습	translate
+ensemble learning	앙상블 학습	translate
+masked language modeling	마스크드 언어 모델링	translate
+causal language modeling	causal language modeling	keep
+pretraining	사전학습	translate
+fine-tuning	파인튜닝	translate
+parameter-efficient fine-tuning	매개변수 효율적 파인튜닝	translate
+low-rank adaptation	저랭크 적응	translate
+zero-shot	zero-shot	keep
+few-shot learning	퓨샷 학습	translate
+frozen probing	frozen probing	keep
+linear probing	선형 프로빙	translate
+downstream task	downstream task	keep
+shortcut learning	shortcut learning	keep
+hallucination	환각	translate
+knowledge distillation	지식 증류	translate
+induction head	induction head	keep
+bag-of-tokens	bag-of-tokens	keep
+acquisition rule	실험 대상 선택 규칙	translate
+transition closure	transition closure	keep
+Monge gap	Monge gap	keep
+mechanistic interpretability	기전적 해석 가능성	translate
+saliency	saliency	keep
+saliency track	saliency track	keep
+simplex-corrected saliency	simplex 보정 saliency	translate
+seqlet	seqlet	keep
+motif marginalization	motif marginalization	keep
+model attribution	모델 기여도 분석	translate
+gene-identity confounding	유전자 식별 정보에 의한 교란	translate
+benchmark circularity	벤치마크 순환성	translate
+mean reciprocal rank	순위 역수의 평균	translate
+area under the precision-recall curve	정밀도–재현율 곡선 아래 면적	translate
+conformal prediction	conformal prediction	keep
+out-of-distribution shift	OOD shift	translate
+domain shift	도메인 이동	translate
+catastrophic forgetting	파국적 망각	translate
+causal attention	causal attention	keep
+focal loss	focal loss	keep
+perplexity	perplexity	keep
+beam search	beam search	keep
+metric learning	metric learning	keep
+triplet metric learning	triplet metric learning	keep
+gated retention	gated retention	keep
+linear retention	선형 retention	translate
+classifier-free guidance	classifier-free guidance	keep
+oracle guidance	oracle guidance	keep
+zero-shot probing	zero-shot probing	keep
+frozen embedding	가중치가 고정된 임베딩	translate
+flow matching	플로우 매칭	translate
+Schrödinger bridge	슈뢰딩거 브리지	translate
+mode collapse	모드 붕괴	translate
+dictionary learning	딕셔너리 학습	translate
+activation patching	activation patching	keep
+overcomplete SAE	overcomplete SAE	keep
+calibrated uncertainty	보정된 예측 불확실성	translate
+calibrated abstention	불확실성 보정 기반 예측 보류	translate
+abstention gate	예측 보류 관문	translate
+pretraining contamination	사전학습 데이터 오염	translate
+signal dilution	신호 희석	translate
+covariate transfer	covariate transfer	keep
+learned baseline	데이터로부터 학습한 기준 모델	translate
+null baseline	null baseline	keep
+constructed negative	인위적으로 생성한 음성 샘플	translate
+genomic negative	실제 genome에서 추출한 음성 샘플	translate
+expected calibration error	기대 보정 오차	translate
+post-hoc calibration	사후 보정	translate
+claim-matched hold-out	claim-matched hold-out	keep
+in-context learning	인컨텍스트 학습	translate
+world model	world model	keep
+mean-token pooling	mean-token pooling	keep
+summary-token pooling	summary-token pooling	keep
+input-convex neural network	입력 볼록 신경망	translate
+residual tower	잔차 블록 스택	translate
+evolutionary conditioning	진화적 조건화	translate
+phase-shift augmentation	phase-shift augmentation	keep
+ratio loss	압축률 제어 손실 함수	translate
+ablation reversal	구성 요소 제거에 따른 성능 역전	translate
+model audit	체계적 검증	translate
+detached autoencoder	gradient 전달을 차단한 오토인코더	translate
+amortized inference	amortized inference	keep
+amortized potential jump	amortized potential jump	keep
+normalizing flow	normalizing flow	keep
+endpoint-supervised	평가변수 기반 지도학습	translate
+parameter-free retrieval	추가 학습 매개변수가 없는 검색	translate
+null drift	무효 대조 조건 예측 편향	translate
+hard-negative decoy	hard-negative decoy	keep
+model capacity	모델 용량	translate
+capacity gate	모델 용량 제한 기준	translate
+target-grounding loss	target-grounding loss	keep
+belief state	믿음 상태	translate
+ground truth	ground truth	keep
+multi-step rollout	다단계 전개	translate
+compounding rollout error	전개 누적 오차	translate
+carry-forward offset baseline	초기 변위 이월 기준선	translate
+linear rotary attention	linear rotary attention	keep
+late fusion	후기 융합	translate
+intermediate fusion	중간 융합	translate
+identity mapping	항등 사상	translate
+soft voting	소프트 투표	translate
+capability ladder	역량 단계	translate
+virtual cell world model	가상세포 월드 모델	translate

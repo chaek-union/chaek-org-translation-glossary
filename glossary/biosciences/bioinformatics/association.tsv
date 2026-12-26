@@ -17,3 +17,10 @@ polygenic score	polygenic score	keep
 replication cohort	replication cohort	keep
 transcriptome-wide association study	transcriptome-wide association study	keep
 variant burden	variant burden	keep
+credible set	credible set	keep
+expression quantitative trait locus	expression quantitative trait locus	keep
+methylation quantitative trait locus	methylation quantitative trait locus	keep
+polyadenylation quantitative trait locus	polyadenylation quantitative trait locus	keep
+binding quantitative trait locus	binding quantitative trait locus	keep
+chromatin accessibility quantitative trait locus	chromatin accessibility quantitative trait locus	keep
+heritability enrichment	heritability enrichment	keep

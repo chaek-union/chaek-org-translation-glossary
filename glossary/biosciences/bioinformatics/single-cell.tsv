@@ -14,3 +14,57 @@ spatial transcriptomics	spatial transcriptomics	keep
 spatially variable gene	spatially variable gene	keep
 trajectory inference	trajectory inference	keep
 virtual cell	가상세포	translate
+dropout	dropout	keep
+spatial imputation	공간 발현값 추정	translate
+spatial niche	spatial niche	keep
+co-accessibility	co-accessibility	keep
+multiplet	multiplet	keep
+heterotypic doublet	heterotypic doublet	keep
+homotypic multiplet	homotypic multiplet	keep
+cellular senescence	세포 노화 상태	translate
+quiescence	세포 휴지 상태	translate
+donor-disjoint split	공여자 비중복 분할	translate
+composition effect	구성 효과	translate
+rank-value encoding	순위값 인코딩	translate
+equal-mass binning	동일 빈도 구간화	translate
+single-cell foundation model	단일세포 파운데이션 모델	translate
+naive T cell	naive T세포	translate
+effector T cell	효과기 T세포	translate
+effector cell	효과기 세포	translate
+pulmonary surfactant	폐 표면활성물질	translate
+niche	niche	keep
+count-aware	count-aware	keep
+cross-modal translation	모달리티 간 변환	translate
+paired integration	paired 통합	translate
+unpaired integration	unpaired 통합	translate
+pseudo-pair	pseudo-pair	keep
+static-to-predictive gap	정적 표현과 예측 간 간극	translate
+perturbed centroid	perturbed centroid	keep
+technical duplicate	기술적 반복 측정	translate
+replicate ceiling	반복 실험 기반 성능 상한	translate
+multiplexed spatial proteomics	다중 표지 공간 단백질체학	translate
+cell-state manifold	세포 상태 다양체	translate
+systematic perturbation variation	체계적 perturbation 변동	translate
+zero-donor ceiling	zero-donor ceiling	keep
+macrogene	macrogene	keep
+capture depth	전사산물 포획 깊이	translate
+analytic Pearson residuals	해석적 Pearson 잔차	translate
+average silhouette width	평균 silhouette width	translate
+Leiden clustering	Leiden 군집화	translate
+scar-associated macrophage	scar-associated macrophage	keep
+metabolic zonation	대사 구역화	translate
+agent-based modeling	에이전트 기반 모델링	translate
+agent-based simulation	에이전트 기반 시뮬레이션	translate
+gene-disjoint split	유전자 비중복 분할	translate
+chromosome-disjoint split	염색체 비중복 분할	translate
+homology leakage	서열 상동성에 의한 데이터 누출	translate
+gene-position confounding	유전자 위치 교란	translate
+hepatic zonation	간 소엽의 대사 구역화	translate
+non-parenchymal cell	비실질세포	translate
+primary human hepatocyte	일차 인간 간세포	translate
+drug-coupled virtual cell	약물 연계 가상세포	translate
+alveolar type 2 cell	제2형 폐포 상피세포	translate
+tertiary lymphoid structure	3차 림프조직 구조	translate
+clonal history	클론 이력	translate
+periderm	periderm	keep
+fin-fold	지느러미막	translate

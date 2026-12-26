@@ -13,3 +13,18 @@ relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+binary cross-entropy	이진 교차 엔트로피	translate
+nuisance	nuisance	keep
+latent Gaussian process	잠재 가우시안 프로세스	translate
+regularization	규제	translate
+closed-form	폐형식	translate
+likelihood	우도	translate
+log-likelihood ratio	로그 우도비	translate
+subsampling	부분 표집	translate
+unbalanced optimal transport	불균형 최적수송	translate
+stratum-adjusted correlation	층별 보정 상관계수	translate
+Matthews correlation coefficient	Matthews correlation coefficient	keep
+primal optimal transport	primal optimal transport	keep
+Gaussian graphical model	가우시안 그래프 모델	translate
+heteroscedastic Gaussian loss	이분산 가우시안 손실	translate
+upper confidence bound	신뢰 상한	translate
