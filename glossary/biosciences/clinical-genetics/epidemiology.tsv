@@ -4,7 +4,7 @@ cohort	코호트	translate
 epidemiology	역학	translate
 monozygotic twin	일란성 쌍둥이	translate
 dizygotic twin	이란성 쌍둥이	translate
-prevalence	유병률	translate
+disease prevalence	유병률	translate
 comorbidity	동반 질환	translate
 confounder	교란변수	translate
 reverse causation	역인과	translate
@@ -36,3 +36,6 @@ intravenous injection	정맥주사	translate
 survivorship bias	생존자 편향	translate
 pharmacovigilance	약물감시	translate
 sibling-control analysis	형제자매 비교 분석	translate
+environmental exposure	환경적 노출	translate
+drug exposure	약물 노출	translate
+case prevalence	표본 내 환자군 비율	translate

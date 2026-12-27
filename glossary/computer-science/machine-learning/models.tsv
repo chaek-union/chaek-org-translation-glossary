@@ -143,3 +143,9 @@ decoder-only transformer	디코더 전용 트랜스포머	translate
 encoder-only transformer	인코더 전용 트랜스포머	translate
 long short-term memory	장단기 메모리	translate
 multi-head self-attention	멀티헤드 셀프 어텐션	translate
+genomic context window	유전체 문맥 창	translate
+forward pass	순전파	translate
+class prevalence	양성 클래스 비율	translate
+class-prevalence shift	양성 클래스 비율 변화	translate
+DILI+ prevalence	DILI+ 양성 클래스 비율	translate
+training prevalence	학습 데이터의 양성 클래스 비율	translate

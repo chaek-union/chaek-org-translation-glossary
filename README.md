@@ -56,6 +56,9 @@ genome	genome	keep
 
 ### 교재에서 뜻을 구분하는 표제어
 
+- prevalence의 분모가 누구인지 확인한다. 질환을 조사한 집단에는 유병률, 환자군과 대조군으로 구성한 연구 표본에는 표본 내 환자군 비율, 이진 분류 자료에는 실제 표지가 positive인 사례의 비율을 쓴다.
+- exposure는 약물이나 환경에 노출된 경우와 사건이 생길 기회, 시그니처 기여도를 문맥으로 구분한다.
+- fold change는 두 값의 비다. 20에서 40으로 늘면 배수 변화는 2이고 log2 fold change는 1이다.
 - 염색체 부위인 centromere는 ‘동원체’, 그 위에 조립되는 단백질 복합체인 kinetochore는 ‘동원체판’으로 쓴다. 기존 한국어 문장의 ‘동원체’는 가리키는 구조를 확인한 뒤 옮긴다.
 - hybridization capture, hybrid capture, hybrid-capture는 같은 방법을 가리키므로 ‘혼합 캡처’로 쓴다. 프로브와 상보적인 서열이 결합하는 반응은 ‘혼성화’로 설명한다.
 - genotype과 genotype call은 각각 ‘유전형’과 ‘유전형 판정’으로 쓴다. 서열에서 변이를 찾는 variant calling은 ‘변이 검출’로 쓴다. 한영 표의 ‘변이 탐지’도 ‘변이 검출’로 맞췄다.
@@ -66,7 +69,7 @@ genome	genome	keep
 - standard error는 통계에서 ‘표준오차’다. 프로그램에서 오류 메시지를 내보내는 standard error stream은 구 전체를 먼저 찾는다.
 - CADD는 컴퓨터 기반 신약 설계와 유전변이의 기능 예측 점수에 모두 쓰인다. E-value도 역학과 서열 검색에서 뜻이 다르다. 두 표현은 원어만으로 번역을 정하지 않는다.
 
-### 영한 표 1,606개 표제어
+### 영한 표 1,617개 표제어
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
@@ -75,7 +78,7 @@ genome	genome	keep
 | 생명과학 | 분자생물학 | [면역학](glossary/biosciences/molecular-biology/immunology.tsv) | 25 |
 | 생명과학 | 분자생물학 | [생물물리학](glossary/biosciences/molecular-biology/biophysics.tsv) | 15 |
 | 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 73 |
-| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 147 |
+| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 149 |
 | 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 57 |
 | 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 102 |
 | 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 59 |
@@ -87,7 +90,7 @@ genome	genome	keep
 | 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 27 |
 | 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 64 |
 | 생명과학 | 신경과학 | [신경해부학](glossary/biosciences/neuroscience/anatomy.tsv) | 52 |
-| 생명과학 | 임상유전학 | [역학과 임상 연구](glossary/biosciences/clinical-genetics/epidemiology.tsv) | 37 |
+| 생명과학 | 임상유전학 | [역학과 임상 연구](glossary/biosciences/clinical-genetics/epidemiology.tsv) | 40 |
 | 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 42 |
 | 수학 | 대수학 | [벡터와 행렬, 그래프](glossary/mathematics/algebra/linear-algebra.tsv) | 13 |
 | 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 34 |
@@ -95,7 +98,7 @@ genome	genome	keep
 | 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 118 |
 | 일반 | 연구 방법론 | [논문과 출판](glossary/general/research-methodology/publishing.tsv) | 22 |
 | 일반 | 연구 방법론 | [연구 설계와 분석](glossary/general/research-methodology/studies.tsv) | 29 |
-| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 144 |
+| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 150 |
 | 컴퓨터과학 | 기계학습 | [언어와 말소리](glossary/computer-science/machine-learning/language.tsv) | 25 |
 | 컴퓨터과학 | 기계학습 | [표현과 차원 축소](glossary/computer-science/machine-learning/representations.tsv) | 25 |
 | 컴퓨터과학 | 컴퓨터 시스템 | [네트워크](glossary/computer-science/systems/networking.tsv) | 5 |
