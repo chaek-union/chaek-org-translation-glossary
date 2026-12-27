@@ -57,3 +57,89 @@ self-supervised learning	자기지도학습	translate
 protein language model	단백질 언어 모델	translate
 zero-shot transfer	제로샷 전이	translate
 sparse autoencoder	희소 오토인코더	translate
+artificial intelligence	인공지능	translate
+training data	학습 데이터	translate
+transfer learning	전이 학습	translate
+multilayer perceptron	다층 퍼셉트론	translate
+overfitting	과적합	translate
+binary cross-entropy	이진 교차 엔트로피	translate
+variational inference	변분 추론	translate
+expected calibration error	기대 보정 오차	translate
+forward propagation	순전파	translate
+backpropagation	역전파	translate
+sigmoid function	시그모이드 함수	translate
+output layer	출력층	translate
+hidden layer	은닉층	translate
+vanishing gradient	기울기 소실	translate
+decision boundary	결정 경계	translate
+deep neural network	심층 신경망	translate
+input layer	입력층	translate
+learning rate	학습률	translate
+early stopping	조기 종료	translate
+underfitting	과소적합	translate
+weight decay	가중치 감쇠	translate
+batch normalization	배치 정규화	translate
+layer normalization	층 정규화	translate
+inductive bias	귀납적 편향	translate
+fully-connected layer	완전 연결층	translate
+weight sharing	가중치 공유	translate
+max pooling	최대 풀링	translate
+recurrent neural network	순환 신경망	translate
+forget gate	망각 게이트	translate
+self-attention	셀프 어텐션	translate
+multi-head attention	멀티헤드 어텐션	translate
+skip connection	스킵 연결	translate
+false-positive rate	위양성률	translate
+ensemble learning	앙상블 학습	translate
+feature matrix	특성 행렬	translate
+feature vector	특성 벡터	translate
+label leakage	레이블 누출	translate
+reverse-complement data augmentation	역상보 데이터 증강	translate
+convolutional layer	합성곱 층	translate
+class imbalance	클래스 불균형	translate
+support vector machine	서포트 벡터 머신	translate
+multi-task learning	다중 과제 학습	translate
+residual block	잔차 블록	translate
+residual connection	잔차 연결	translate
+attention weight	어텐션 가중치	translate
+positional encoding	위치 인코딩	translate
+relative positional encoding	상대 위치 인코딩	translate
+attention pooling	어텐션 풀링	translate
+mean reciprocal rank	순위 역수의 평균	translate
+Low-Rank Adaptation	저랭크 적응	translate
+contrastive learning	대조 학습	translate
+catastrophic forgetting	파국적 망각	translate
+linear probing	선형 프로빙	translate
+few-shot learning	퓨샷 학습	translate
+negative transfer	음의 전이	translate
+DNA tokenization	DNA 토큰화	translate
+reverse-complement equivariance	역상보 등변성	translate
+cross-entropy	교차 엔트로피	translate
+feature map	특성 맵	translate
+transposed convolution	전치 합성곱	translate
+pointwise convolution	점별 합성곱	translate
+adaptive layer normalization	적응형 층 정규화	translate
+premature stop codon	조기 종결 코돈	translate
+nearest-neighbor graph	최근접 이웃 그래프	translate
+mean pooling	평균 풀링	translate
+donor-disjoint split	공여자 비중복 분할	translate
+cross-modal attention	모달리티 간 어텐션	translate
+set transformer	집합 트랜스포머	translate
+counterfactual prediction	반사실적 예측	translate
+mode collapse	모드 붕괴	translate
+pretraining contamination	사전학습 데이터 오염	translate
+Tanimoto similarity	Tanimoto 유사도	translate
+balanced accuracy	균형 정확도	translate
+model-based reinforcement learning	모델 기반 강화학습	translate
+partially observable Markov decision process	부분 관측 마르코프 결정 과정	translate
+agent-based modeling	에이전트 기반 모델링	translate
+graph neural network	그래프 신경망	translate
+automatic differentiation	자동 미분	translate
+activation function	활성화 함수	translate
+bidirectional LSTM	양방향 LSTM	translate
+contiguous span masking	연속 구간 마스킹	translate
+convolutional filter	합성곱 필터	translate
+decoder-only transformer	디코더 전용 트랜스포머	translate
+encoder-only transformer	인코더 전용 트랜스포머	translate
+long short-term memory	장단기 메모리	translate
+multi-head self-attention	멀티헤드 셀프 어텐션	translate

@@ -16,3 +16,11 @@ left singular vector	좌특이벡터	translate
 fitting axes	주성분 축을 추정하다	translate
 edit distance	편집 거리	translate
 latent representation	잠재 표현	translate
+autoencoder	오토인코더	translate
+contextualized embedding	문맥 의존적 임베딩	translate
+mean-pooled embedding	평균 풀링 임베딩	translate
+cell embedding	세포 임베딩	translate
+cell-state manifold	세포 상태 다양체	translate
+one-hot encoding	원-핫 인코딩	translate
+multidimensional scaling	다차원 척도법	translate
+dimensionality reduction	차원 축소	translate

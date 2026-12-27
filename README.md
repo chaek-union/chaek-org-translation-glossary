@@ -64,41 +64,41 @@ genome	genome	keep
 - standard error는 통계에서 ‘표준오차’다. 프로그램에서 오류 메시지를 내보내는 standard error stream은 구 전체를 먼저 찾는다.
 - CADD는 컴퓨터 기반 신약 설계와 유전변이의 기능 예측 점수에 모두 쓰인다. E-value도 역학과 서열 검색에서 뜻이 다르다. 두 표현은 원어만으로 번역을 정하지 않는다.
 
-### 영한 표 1,273개 표제어
+### 영한 표 1,602개 표제어
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
 | 생명과학 | 대사체학 | [질량분석](glossary/biosciences/metabolomics/mass-spectrometry.tsv) | 19 |
 | 생명과학 | 대사체학 | [화합물 확인](glossary/biosciences/metabolomics/identification.tsv) | 8 |
-| 생명과학 | 분자생물학 | [면역학](glossary/biosciences/molecular-biology/immunology.tsv) | 21 |
+| 생명과학 | 분자생물학 | [면역학](glossary/biosciences/molecular-biology/immunology.tsv) | 25 |
 | 생명과학 | 분자생물학 | [생물물리학](glossary/biosciences/molecular-biology/biophysics.tsv) | 15 |
-| 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 63 |
-| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 120 |
-| 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 54 |
-| 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 96 |
-| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 52 |
+| 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 73 |
+| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 145 |
+| 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 57 |
+| 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 100 |
+| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 59 |
 | 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 26 |
-| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 105 |
+| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 106 |
 | 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 34 |
-| 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 21 |
-| 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 100 |
-| 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 23 |
-| 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 35 |
-| 생명과학 | 신경과학 | [신경해부학](glossary/biosciences/neuroscience/anatomy.tsv) | 19 |
+| 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 25 |
+| 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 102 |
+| 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 27 |
+| 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 64 |
+| 생명과학 | 신경과학 | [신경해부학](glossary/biosciences/neuroscience/anatomy.tsv) | 52 |
 | 생명과학 | 임상유전학 | [역학과 임상 연구](glossary/biosciences/clinical-genetics/epidemiology.tsv) | 37 |
-| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 37 |
-| 수학 | 대수학 | [벡터와 행렬, 그래프](glossary/mathematics/algebra/linear-algebra.tsv) | 11 |
-| 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 31 |
-| 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 15 |
-| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 92 |
-| 일반 | 연구 방법론 | [논문과 출판](glossary/general/research-methodology/publishing.tsv) | 1 |
-| 일반 | 연구 방법론 | [연구 설계와 분석](glossary/general/research-methodology/studies.tsv) | 20 |
-| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 58 |
-| 컴퓨터과학 | 기계학습 | [언어와 말소리](glossary/computer-science/machine-learning/language.tsv) | 10 |
-| 컴퓨터과학 | 기계학습 | [표현과 차원 축소](glossary/computer-science/machine-learning/representations.tsv) | 17 |
+| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 42 |
+| 수학 | 대수학 | [벡터와 행렬, 그래프](glossary/mathematics/algebra/linear-algebra.tsv) | 13 |
+| 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 34 |
+| 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 16 |
+| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 118 |
+| 일반 | 연구 방법론 | [논문과 출판](glossary/general/research-methodology/publishing.tsv) | 22 |
+| 일반 | 연구 방법론 | [연구 설계와 분석](glossary/general/research-methodology/studies.tsv) | 29 |
+| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 144 |
+| 컴퓨터과학 | 기계학습 | [언어와 말소리](glossary/computer-science/machine-learning/language.tsv) | 25 |
+| 컴퓨터과학 | 기계학습 | [표현과 차원 축소](glossary/computer-science/machine-learning/representations.tsv) | 25 |
 | 컴퓨터과학 | 컴퓨터 시스템 | [네트워크](glossary/computer-science/systems/networking.tsv) | 5 |
-| 컴퓨터과학 | 컴퓨터 시스템 | [운영체제](glossary/computer-science/systems/operating-systems.tsv) | 16 |
+| 컴퓨터과학 | 컴퓨터 시스템 | [운영체제](glossary/computer-science/systems/operating-systems.tsv) | 17 |
 | 컴퓨터과학 | 컴퓨터 시스템 | [클라우드 컴퓨팅](glossary/computer-science/systems/cloud.tsv) | 37 |
-| 컴퓨터과학 | 프로그래밍 | [자료와 파일](glossary/computer-science/programming/data.tsv) | 24 |
-| 컴퓨터과학 | 프로그래밍 | [프로그래밍 언어](glossary/computer-science/programming/languages.tsv) | 28 |
-| 화학 | 일반화학 | [분자 구조와 반응](glossary/chemistry/general-chemistry/structure.tsv) | 23 |
+| 컴퓨터과학 | 프로그래밍 | [자료와 파일](glossary/computer-science/programming/data.tsv) | 43 |
+| 컴퓨터과학 | 프로그래밍 | [프로그래밍 언어](glossary/computer-science/programming/languages.tsv) | 34 |
+| 화학 | 일반화학 | [분자 구조와 반응](glossary/chemistry/general-chemistry/structure.tsv) | 24 |

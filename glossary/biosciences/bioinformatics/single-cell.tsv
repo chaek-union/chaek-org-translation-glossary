@@ -53,3 +53,6 @@ SpatialData	SpatialData	keep
 napari	napari	keep
 single-cell atlas	단일세포 아틀라스	translate
 cell-by-gene matrix	세포-유전자 행렬	translate
+count matrix	카운트 행렬	translate
+Leiden clustering	Leiden 군집화	translate
+cell barcoding	세포 바코딩	translate

@@ -1,2 +1,23 @@
 #en	ko	mode
 fabricated citation	허위 인용	translate
+correction notice	정정 공고	translate
+retraction notice	철회 공고	translate
+reference management software	문헌관리 프로그램	translate
+OpenAlex	OpenAlex	keep
+PubMed	PubMed	keep
+preprint server	프리프린트 서버	translate
+preprint	프리프린트	translate
+citation context analysis	인용 문맥 분석	translate
+citation function analysis	인용 기능 분석	translate
+numeric citation	번호식 인용	translate
+author-year citation	저자명-연도식 인용	translate
+review article	종설	translate
+DOI	DOI	keep
+PMID	PMID	keep
+figure legend	그림 설명	translate
+predatory journal	부실 저널	translate
+first author	제1저자	translate
+conflict of interest	이해상충	translate
+research article	연구 논문	translate
+supplementary material	논문 보충 자료	translate
+corresponding author	교신저자	translate

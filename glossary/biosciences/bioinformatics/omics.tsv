@@ -51,3 +51,10 @@ MA plot	MA plot	keep
 library-size normalization	library-size normalization	keep
 CIBERSORT	CIBERSORT	keep
 gene expression signature matrix	유전자 발현 시그니처 행렬	translate
+functional genomics	기능 유전체학	translate
+toxicogenomics	독성유전체학	translate
+metabolic flux	대사 플럭스	translate
+whole-cell model	전세포 모델	translate
+stoichiometric matrix	화학량론 행렬	translate
+flux balance analysis	플럭스 균형 분석	translate
+single-cell analysis	단일세포 분석	translate

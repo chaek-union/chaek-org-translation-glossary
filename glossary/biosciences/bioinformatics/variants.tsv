@@ -104,3 +104,4 @@ LOEUF	LOEUF	keep
 strand bias	가닥 편향	translate
 dense VCF	밀집 VCF	translate
 sparse VCF	희소 VCF	translate
+joint variant calling	joint variant calling	keep

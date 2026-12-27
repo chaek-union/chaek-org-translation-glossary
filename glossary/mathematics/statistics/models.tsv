@@ -91,3 +91,29 @@ shrinkage estimation	수축 추정	translate
 instrumental variable	도구변수	translate
 exclusion restriction assumption	배제 제약 가정	translate
 variance partitioning	분산 분할	translate
+Bayesian updating	베이즈 갱신	translate
+scatter plot	산점도	translate
+Bayesian inference	베이즈 추론	translate
+credible interval	신용구간	translate
+highest posterior density interval	최고 사후밀도 구간	translate
+negative log-likelihood	음의 로그 우도	translate
+likelihood ratio	우도비	translate
+phylogenetic hidden Markov model	계통 은닉 마르코프 모델	translate
+empirical Bayes model	경험적 베이즈 모델	translate
+autocorrelation	자기상관	translate
+equal-mass binning	동일 빈도 구간화	translate
+maximum mean discrepancy	최대 평균 불일치	translate
+unbalanced optimal transport	불균형 최적수송	translate
+ordinary differential equation	상미분방정식	translate
+stochastic differential equation	확률미분방정식	translate
+structural causal model	구조적 인과 모형	translate
+observational equivalence	관측 동등성	translate
+uncertainty quantification	불확실성 정량화	translate
+state-space model	상태 공간 모델	translate
+Pearson correlation	Pearson correlation	keep
+random seed	난수 시드	translate
+correlation matrix	상관행렬	translate
+hierarchical clustering	계층적 군집화	translate
+dendrogram	덴드로그램	translate
+phylogenetic tree	계통수	translate
+significant figures	유효숫자	translate

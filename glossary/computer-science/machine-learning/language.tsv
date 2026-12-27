@@ -9,3 +9,18 @@ tokenizer	토큰화 도구	translate
 special token	특수 토큰	translate
 retrieval-augmented generation	검색 증강 생성	translate
 context engineering	문맥 엔지니어링	translate
+subword tokenization	서브워드 토큰화	translate
+word embedding	단어 임베딩	translate
+named entity recognition	개체명 인식	translate
+attention mask	어텐션 마스크	translate
+causal mask	인과 마스크	translate
+next-token prediction	다음 토큰 예측	translate
+relationship extraction	관계 추출	translate
+chatbot	챗봇	translate
+lexical search	어휘 검색	translate
+semantic search	의미 검색	translate
+BM25	BM25	keep
+term frequency saturation	빈도 포화	translate
+document length normalization	문서 길이 보정	translate
+prompt injection	프롬프트 인젝션	translate
+speech recognition model	음성 인식 모델	translate

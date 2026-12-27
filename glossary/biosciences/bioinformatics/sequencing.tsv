@@ -95,3 +95,7 @@ high-molecular-weight DNA	고분자량 DNA	translate
 trio sequencing	트리오 시퀀싱	translate
 targeted sequencing	표적 시퀀싱	translate
 reference bias	참조 편향	translate
+GC bias	GC 편향	translate
+overlapping k-mer	중첩 k-mer	translate
+non-overlapping k-mer	비중첩 k-mer	translate
+whole-genome alignment	전장 유전체 정렬	translate
