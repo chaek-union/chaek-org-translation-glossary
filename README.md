@@ -56,6 +56,7 @@ genome	genome	keep
 
 ### 교재에서 뜻을 구분하는 표제어
 
+- 염색체 부위인 centromere는 ‘동원체’, 그 위에 조립되는 단백질 복합체인 kinetochore는 ‘동원체판’으로 쓴다. 기존 한국어 문장의 ‘동원체’는 가리키는 구조를 확인한 뒤 옮긴다.
 - hybridization capture, hybrid capture, hybrid-capture는 같은 방법을 가리키므로 ‘혼합 캡처’로 쓴다. 프로브와 상보적인 서열이 결합하는 반응은 ‘혼성화’로 설명한다.
 - genotype과 genotype call은 각각 ‘유전형’과 ‘유전형 판정’으로 쓴다. 서열에서 변이를 찾는 variant calling은 ‘변이 검출’로 쓴다. 한영 표의 ‘변이 탐지’도 ‘변이 검출’로 맞췄다.
 - allele count는 특정 allele의 개수이고 allele number는 해당 위치에서 집계한 allele의 전체 개수다.
@@ -65,7 +66,7 @@ genome	genome	keep
 - standard error는 통계에서 ‘표준오차’다. 프로그램에서 오류 메시지를 내보내는 standard error stream은 구 전체를 먼저 찾는다.
 - CADD는 컴퓨터 기반 신약 설계와 유전변이의 기능 예측 점수에 모두 쓰인다. E-value도 역학과 서열 검색에서 뜻이 다르다. 두 표현은 원어만으로 번역을 정하지 않는다.
 
-### 영한 표 1,604개 표제어
+### 영한 표 1,606개 표제어
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
@@ -74,7 +75,7 @@ genome	genome	keep
 | 생명과학 | 분자생물학 | [면역학](glossary/biosciences/molecular-biology/immunology.tsv) | 25 |
 | 생명과학 | 분자생물학 | [생물물리학](glossary/biosciences/molecular-biology/biophysics.tsv) | 15 |
 | 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 73 |
-| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 145 |
+| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 147 |
 | 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 57 |
 | 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 102 |
 | 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 59 |
