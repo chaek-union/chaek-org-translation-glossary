@@ -38,7 +38,7 @@ single-molecule real-time sequencing	단일분자 실시간 시퀀싱	translate
 mapping quality	매핑 품질	translate
 analog-to-digital converter	아날로그 디지털 변환기	translate
 homopolymer	동일 염기 반복 서열	translate
-basecaller	염기 판정기	translate
+basecaller	염기 판정 프로그램	translate
 circular consensus sequencing	원형 컨센서스 시퀀싱	translate
 flow sequencing	플로 시퀀싱	translate
 clonal amplification	클론 증폭	translate
@@ -101,3 +101,8 @@ non-overlapping k-mer	비중첩 k-mer	translate
 whole-genome alignment	전장 유전체 정렬	translate
 hybrid capture	혼합 캡처	translate
 hybrid-capture	혼합 캡처	translate
+systematic sequencing error	체계적 오류	translate
+demultiplexing sample sheet	표본 명세서	translate
+base caller	염기 판정 프로그램	translate
+alignment rate	정렬률	translate
+demultiplexing	디멀티플렉싱	translate

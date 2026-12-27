@@ -60,7 +60,7 @@ genome	genome	keep
 - exposure는 약물이나 환경에 노출된 경우와 사건이 생길 기회, 시그니처 기여도를 문맥으로 구분한다.
 - fold change는 두 값의 비다. 20에서 40으로 늘면 배수 변화는 2이고 log2 fold change는 1이다.
 - 염색체 부위인 centromere는 ‘동원체’, 그 위에 조립되는 단백질 복합체인 kinetochore는 ‘동원체판’으로 쓴다. 기존 한국어 문장의 ‘동원체’는 가리키는 구조를 확인한 뒤 옮긴다.
-- hybridization capture, hybrid capture, hybrid-capture는 같은 방법을 가리키므로 ‘혼합 캡처’로 쓴다. 프로브와 상보적인 서열이 결합하는 반응은 ‘혼성화’로 설명한다.
+- hybridization capture, hybrid capture, hybrid-capture는 같은 방법을 가리키므로 ‘혼합 캡처’로 쓴다. 탐침과 상보적인 서열이 결합하는 반응은 ‘혼성화’로 설명한다.
 - genotype과 genotype call은 각각 ‘유전형’과 ‘유전형 판정’으로 쓴다. 서열에서 변이를 찾는 variant calling은 ‘변이 검출’로 쓴다. 한영 표의 ‘변이 탐지’도 ‘변이 검출’로 맞췄다.
 - allele count는 특정 allele의 개수이고 allele number는 해당 위치에서 집계한 allele의 전체 개수다.
 - GO enrichment와 pathway enrichment는 영어를 유지한다. 특정 범주나 경로의 유전자가 예상보다 많이 포함됐는지 묻는 검정과 유전변이의 연관 분석을 구분한다.
@@ -70,7 +70,23 @@ genome	genome	keep
 - standard error는 통계에서 ‘표준오차’다. 프로그램에서 오류 메시지를 내보내는 standard error stream은 구 전체를 먼저 찾는다.
 - CADD는 컴퓨터 기반 신약 설계와 유전변이의 기능 예측 점수에 모두 쓰인다. E-value도 역학과 서열 검색에서 뜻이 다르다. 두 표현은 원어만으로 번역을 정하지 않는다.
 
-### 영한 표 1,628개 표제어
+### 같은 원어를 문맥에 따라 다르게 옮길 때
+
+다음 다섯 단어는 앞뒤 문장을 읽고 뜻을 결정한다. 영한 표에는 뜻을 구별할 수 있는 구만 등록했다. 원어만 나오면 한 가지 번역을 강제하지 않는다.
+
+| 원문 | 첫 번째 용법 | 두 번째 용법 |
+|---|---|---|
+| therapeutic window | 약물 농도 범위는 [치료창](glossary/biosciences/clinical-genetics/epidemiology.tsv#L42) | 치료를 시작할 수 있는 때는 [치료 개입 가능 시기](glossary/biosciences/clinical-genetics/epidemiology.tsv#L43) |
+| systematic error | 추정값이 한쪽으로 치우치면 [계통 오차](glossary/mathematics/statistics/models.tsv#L28) | 같은 조건에서 판독을 반복해 틀리면 [체계적 오류](glossary/biosciences/bioinformatics/sequencing.tsv#L104) |
+| autozygosity | 같은 선대에서 유래한 구간을 부모 양쪽에서 물려받은 상태는 [자가접합성](glossary/biosciences/bioinformatics/population-genetics.tsv#L104) | 그 구간이 유전체에서 차지하는 비율은 [자가접합도](glossary/biosciences/bioinformatics/population-genetics.tsv#L105) |
+| sample sheet | 시퀀싱에 쓰는 인덱스 목록은 [표본 명세서](glossary/biosciences/bioinformatics/sequencing.tsv#L105) | 시료별 실험 정보를 기록한 표는 [시료 정보표](glossary/biosciences/bioinformatics/omics.tsv#L62) |
+| epigenetics | 현상은 [후성유전](glossary/biosciences/molecular-biology/expression.tsv#L154) | 학문은 [후성유전학](glossary/biosciences/molecular-biology/expression.tsv#L153) |
+
+공간오믹스에서 포획 영역을 뜻하는 spot은 ‘[스폿](glossary/biosciences/bioinformatics/single-cell.tsv#L59)’, 표적 핵산에 결합하는 probe는 ‘[탐침](glossary/biosciences/molecular-biology/experiments.tsv#L75)’, 신경전달물질인 glutamate는 ‘[글루타메이트](glossary/biosciences/neuroscience/cells.tsv#L69)’로 쓴다. 이 세 표기도 해당 문맥에 한정한다.
+
+Pearson correlation은 수치 r을 가리킬 때 ‘피어슨 상관계수’로 쓴다. clustering은 ‘군집화’, cluster analysis는 ‘군집 분석’으로 구별한다.
+
+### 영한 표 1,684개 표제어
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
@@ -78,28 +94,28 @@ genome	genome	keep
 | 생명과학 | 대사체학 | [화합물 확인](glossary/biosciences/metabolomics/identification.tsv) | 8 |
 | 생명과학 | 분자생물학 | [면역학](glossary/biosciences/molecular-biology/immunology.tsv) | 25 |
 | 생명과학 | 분자생물학 | [생물물리학](glossary/biosciences/molecular-biology/biophysics.tsv) | 16 |
-| 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 73 |
-| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 151 |
-| 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 57 |
-| 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 102 |
-| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 60 |
-| 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 26 |
-| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 107 |
+| 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 75 |
+| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 163 |
+| 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 58 |
+| 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 107 |
+| 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 64 |
+| 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 29 |
+| 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 109 |
 | 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 36 |
 | 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 26 |
-| 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 102 |
-| 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 27 |
-| 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 64 |
+| 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 105 |
+| 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 29 |
+| 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 72 |
 | 생명과학 | 신경과학 | [신경해부학](glossary/biosciences/neuroscience/anatomy.tsv) | 52 |
-| 생명과학 | 임상유전학 | [역학과 임상 연구](glossary/biosciences/clinical-genetics/epidemiology.tsv) | 40 |
-| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 44 |
+| 생명과학 | 임상유전학 | [역학과 임상 연구](glossary/biosciences/clinical-genetics/epidemiology.tsv) | 42 |
+| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 48 |
 | 수학 | 대수학 | [벡터와 행렬, 그래프](glossary/mathematics/algebra/linear-algebra.tsv) | 13 |
 | 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 34 |
 | 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 16 |
-| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 119 |
+| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 122 |
 | 일반 | 연구 방법론 | [논문과 출판](glossary/general/research-methodology/publishing.tsv) | 22 |
 | 일반 | 연구 방법론 | [연구 설계와 분석](glossary/general/research-methodology/studies.tsv) | 29 |
-| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 150 |
+| 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 155 |
 | 컴퓨터과학 | 기계학습 | [언어와 말소리](glossary/computer-science/machine-learning/language.tsv) | 25 |
 | 컴퓨터과학 | 기계학습 | [표현과 차원 축소](glossary/computer-science/machine-learning/representations.tsv) | 25 |
 | 컴퓨터과학 | 컴퓨터 시스템 | [네트워크](glossary/computer-science/systems/networking.tsv) | 5 |

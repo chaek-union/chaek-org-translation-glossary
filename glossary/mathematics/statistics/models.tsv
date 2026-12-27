@@ -25,7 +25,7 @@ cross-product matrix	교차곱 행렬	translate
 sample covariance matrix	표본 공분산 행렬	translate
 squared correlation	상관계수의 제곱	translate
 expected residual covariance	두 잔차의 공분산	translate
-systematic error	계통 오차	translate
+systematic error in estimation	계통 오차	translate
 prior odds	사전 오즈	translate
 Markov property	마르코프 성질	translate
 hidden Markov model	은닉 마르코프 모형	translate
@@ -81,7 +81,7 @@ intraclass correlation coefficient	급내 상관계수	translate
 centered log-ratio	중심 로그비	translate
 complete separation	완전 분리	translate
 quasi-complete separation	준완전 분리	translate
-box plot	박스 플롯	translate
+box plot	상자그림	translate
 heatmap	히트맵	translate
 violin plot	바이올린 플롯	translate
 heteroscedasticity	이분산성	translate
@@ -110,7 +110,7 @@ structural causal model	구조적 인과 모형	translate
 observational equivalence	관측 동등성	translate
 uncertainty quantification	불확실성 정량화	translate
 state-space model	상태 공간 모델	translate
-Pearson correlation	Pearson correlation	keep
+Pearson correlation	피어슨 상관계수	translate
 random seed	난수 시드	translate
 correlation matrix	상관행렬	translate
 hierarchical clustering	계층적 군집화	translate
@@ -118,3 +118,6 @@ dendrogram	덴드로그램	translate
 phylogenetic tree	계통수	translate
 significant figures	유효숫자	translate
 empirical Bayes shrinkage	경험적 베이즈 수축	translate
+Pearson correlation coefficient	피어슨 상관계수	translate
+mixed-effects model	혼합효과 모형	translate
+clustering	군집화	translate

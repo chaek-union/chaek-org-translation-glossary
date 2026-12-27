@@ -46,7 +46,7 @@ beta diversity	베타 다양성	translate
 gamma diversity	감마 다양성	translate
 strandedness	가닥 특이성	translate
 PyDESeq2	PyDESeq2	keep
-volcano plot	volcano plot	keep
+volcano plot	화산 그림	translate
 MA plot	MA plot	keep
 library-size normalization	library-size normalization	keep
 CIBERSORT	CIBERSORT	keep
@@ -59,3 +59,7 @@ stoichiometric matrix	화학량론 행렬	translate
 flux balance analysis	플럭스 균형 분석	translate
 single-cell analysis	단일세포 분석	translate
 contact map	접촉 지도	translate
+sample metadata sheet	시료 정보표	translate
+spatial omics	공간오믹스	translate
+proteome	단백질체	translate
+bioinformatics	생명정보학	translate

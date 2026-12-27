@@ -106,3 +106,5 @@ dense VCF	밀집 VCF	translate
 sparse VCF	희소 VCF	translate
 joint variant calling	joint variant calling	keep
 splice site variant	스플라이싱 부위 변이	translate
+causal variant	원인 variant	translate
+evolutionary conservation	진화적 보존성	translate

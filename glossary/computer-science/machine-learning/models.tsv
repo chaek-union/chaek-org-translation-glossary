@@ -149,3 +149,8 @@ class prevalence	양성 클래스 비율	translate
 class-prevalence shift	양성 클래스 비율 변화	translate
 DILI+ prevalence	DILI+ 양성 클래스 비율	translate
 training prevalence	학습 데이터의 양성 클래스 비율	translate
+baseline model	기준 모델	translate
+foundation model	기반 모델	translate
+machine learning	기계학습	translate
+deep learning	심층 학습	translate
+fine-tuning	미세 조정	translate

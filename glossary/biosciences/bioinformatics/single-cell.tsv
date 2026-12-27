@@ -15,7 +15,7 @@ spatially variable gene	spatially variable gene	keep
 trajectory inference	trajectory inference	keep
 virtual cell	가상세포	translate
 cell barcode	세포 바코드	translate
-unique molecular identifier	UMI	translate
+unique molecular identifier	고유 분자 식별자	translate
 UMI collision	UMI 충돌	translate
 single-cell RNA sequencing	단일세포 RNA 시퀀싱	translate
 cellular heterogeneity	세포 이질성	translate
@@ -56,3 +56,4 @@ cell-by-gene matrix	세포-유전자 행렬	translate
 count matrix	카운트 행렬	translate
 Leiden clustering	Leiden 군집화	translate
 cell barcoding	세포 바코딩	translate
+capture spot	스폿	translate
