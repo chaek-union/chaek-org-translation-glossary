@@ -96,3 +96,11 @@ genotype caller	유전형 판정 프로그램	translate
 single-base substitution	단일 염기 치환	translate
 compound heterozygosity	compound heterozygosity	keep
 ANNOVAR	ANNOVAR	keep
+pseudoautosomal region	가성상염색체 영역	translate
+aneuploidy	이수성	translate
+gene duplication	유전자 중복	translate
+conservation score	보존성 점수	translate
+LOEUF	LOEUF	keep
+strand bias	가닥 편향	translate
+dense VCF	밀집 VCF	translate
+sparse VCF	희소 VCF	translate

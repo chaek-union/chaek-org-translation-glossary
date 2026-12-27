@@ -2,3 +2,10 @@
 speaker diarization	화자 분리	translate
 natural language processing	자연어 처리	translate
 natural language query	자연어 질의	translate
+sampling temperature	샘플링 온도	translate
+autoregressive generation	자기회귀 생성	translate
+context window	문맥 창	translate
+tokenizer	토큰화 도구	translate
+special token	특수 토큰	translate
+retrieval-augmented generation	검색 증강 생성	translate
+context engineering	문맥 엔지니어링	translate

@@ -84,3 +84,14 @@ Cutadapt	Cutadapt	keep
 adapter contamination	어댑터 오염	translate
 mapping rate	매핑률	translate
 PCR duplicate	PCR duplicate	keep
+Sanger sequencing	생어 시퀀싱	translate
+Human Genome Project	인간 유전체 프로젝트	translate
+reference sequence	참조 서열	translate
+shotgun sequencing	샷건 시퀀싱	translate
+sequence identity	서열 일치도	translate
+variation graph	변이 그래프	translate
+DNA fragmentation	DNA 단편화	translate
+high-molecular-weight DNA	고분자량 DNA	translate
+trio sequencing	트리오 시퀀싱	translate
+targeted sequencing	표적 시퀀싱	translate
+reference bias	참조 편향	translate

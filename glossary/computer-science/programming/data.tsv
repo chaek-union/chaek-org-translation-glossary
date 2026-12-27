@@ -21,3 +21,5 @@ DICOM	DICOM	keep
 re-identification risk	재식별 위험	translate
 dbGaP	dbGaP	keep
 European Genome-phenome Archive	유럽 유전체-표현형 아카이브	translate
+lossy compression	손실 압축	translate
+run-length encoding	런렝스 부호화	translate

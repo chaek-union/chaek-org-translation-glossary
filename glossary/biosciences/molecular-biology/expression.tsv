@@ -76,3 +76,46 @@ Ensembl canonical transcript	Ensembl 표준 전사산물	translate
 triploid	삼배체	translate
 retrotransposon	레트로트랜스포존	translate
 endogenous retrovirus	내인성 레트로바이러스	translate
+pyroptosis	파이롭토시스	translate
+codon	코돈	translate
+ubiquitin	유비퀴틴	translate
+proteasome	프로테아좀	translate
+targeted protein degradation	표적 단백질 분해	translate
+receptor agonist	수용체 작용제	translate
+incretin	인크레틴	translate
+hyaluronidase	히알루로니다제	translate
+small interfering RNA	작은 간섭 RNA	translate
+RNA-induced silencing complex	RNA 유도 침묵 복합체	translate
+base editing	염기교정	translate
+regulatory sequence	조절 서열	translate
+telomere	텔로미어	translate
+ribosomal DNA array	리보솜 DNA 배열	translate
+alpha satellite DNA	알파 위성 DNA	translate
+transposable element	전이 인자	translate
+endoreduplication	핵내배가	translate
+somatic cell	체세포	translate
+end-replication problem	말단 복제 문제	translate
+telomerase	텔로머레이스	translate
+DNA polymerase	DNA 중합효소	translate
+euchromatin	진정염색질	translate
+histone methyltransferase	히스톤 메틸전달효소	translate
+non-allelic homologous recombination	비대립 상동 재조합	translate
+non-homologous end joining	비상동 말단 연결	translate
+replication slippage	복제 미끄러짐	translate
+RNA interference	RNA 간섭	translate
+ectopic expression	이소성 발현	translate
+gene regulation	유전자 조절	translate
+general transcription factor	일반 전사인자	translate
+pre-initiation complex	전사 개시 전 복합체	translate
+enhancer RNA	인핸서 RNA	translate
+cohesin	코헤신	translate
+genomic imprinting	유전체 각인	translate
+facultative heterochromatin	조건적 이질염색질	translate
+constitutive heterochromatin	구성적 이질염색질	translate
+polyadenylation site	폴리아데닐화 부위	translate
+chromatin looping	염색질 고리 형성	translate
+H3K4me1	H3K4me1	keep
+H3K4me3	H3K4me3	keep
+nonsense-mediated decay	nonsense-mediated decay	keep
+ribosomal DNA	리보솜 DNA	translate
+small nuclear RNA	소핵 RNA	translate

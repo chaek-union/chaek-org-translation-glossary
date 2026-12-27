@@ -51,3 +51,5 @@ spatial neighbor graph	공간 이웃 그래프	translate
 spatial co-occurrence analysis	공간 동시 발생 분석	translate
 SpatialData	SpatialData	keep
 napari	napari	keep
+single-cell atlas	단일세포 아틀라스	translate
+cell-by-gene matrix	세포-유전자 행렬	translate

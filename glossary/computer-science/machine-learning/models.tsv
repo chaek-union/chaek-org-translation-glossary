@@ -40,3 +40,20 @@ PyTorch	PyTorch	keep
 PyTorch Lightning	PyTorch Lightning	keep
 multiclass classification	다중 클래스 분류	translate
 variational autoencoder	variational autoencoder	keep
+large language model	대규모 언어 모델	translate
+artificial neuron	인공 뉴런	translate
+supervised fine-tuning	지도 미세조정	translate
+automation bias	자동화 편향	translate
+reasoning model	추론 모델	translate
+reinforcement learning	강화학습	translate
+reinforcement learning with verifiable rewards	검증 가능한 보상을 이용한 강화학습	translate
+reinforcement learning from human feedback	사람의 피드백을 활용한 강화학습	translate
+zero-shot evaluation	제로샷 평가	translate
+combinatorial explosion	조합 폭발	translate
+reward hacking	보상 해킹	translate
+knowledge distillation	지식 증류	translate
+federated learning	연합학습	translate
+self-supervised learning	자기지도학습	translate
+protein language model	단백질 언어 모델	translate
+zero-shot transfer	제로샷 전이	translate
+sparse autoencoder	희소 오토인코더	translate
