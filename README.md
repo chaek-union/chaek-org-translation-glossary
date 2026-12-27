@@ -69,7 +69,7 @@ genome	genome	keep
 - standard error는 통계에서 ‘표준오차’다. 프로그램에서 오류 메시지를 내보내는 standard error stream은 구 전체를 먼저 찾는다.
 - CADD는 컴퓨터 기반 신약 설계와 유전변이의 기능 예측 점수에 모두 쓰인다. E-value도 역학과 서열 검색에서 뜻이 다르다. 두 표현은 원어만으로 번역을 정하지 않는다.
 
-### 영한 표 1,625개 표제어
+### 영한 표 1,627개 표제어
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
@@ -84,7 +84,7 @@ genome	genome	keep
 | 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 60 |
 | 생명과학 | 생명정보학 | [유전 연관 분석](glossary/biosciences/bioinformatics/association.tsv) | 26 |
 | 생명과학 | 생명정보학 | [유전변이](glossary/biosciences/bioinformatics/variants.tsv) | 107 |
-| 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 34 |
+| 생명과학 | 생명정보학 | [유전자 네트워크와 경로](glossary/biosciences/bioinformatics/networks.tsv) | 36 |
 | 생명과학 | 생명정보학 | [종양 유전체](glossary/biosciences/bioinformatics/cancer.tsv) | 26 |
 | 생명과학 | 생명정보학 | [집단유전학](glossary/biosciences/bioinformatics/population-genetics.tsv) | 102 |
 | 생명과학 | 신경과학 | [신경발달](glossary/biosciences/neuroscience/neurodevelopment.tsv) | 27 |

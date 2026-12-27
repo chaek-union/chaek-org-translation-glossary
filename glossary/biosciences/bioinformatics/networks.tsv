@@ -33,3 +33,5 @@ position weight matrix	위치 가중치 행렬	translate
 sequence logo	서열 로고	translate
 regulon	regulon	keep
 weighted gene co-expression network analysis	weighted gene co-expression network analysis	keep
+sample-label permutation	시료 라벨 permutation	translate
+gene-label permutation	유전자 라벨 permutation	translate
