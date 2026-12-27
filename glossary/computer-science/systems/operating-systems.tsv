@@ -1,0 +1,17 @@
+#en	ko	mode
+home directory	홈 디렉터리	translate
+working directory	작업 디렉터리	translate
+relative path	상대 경로	translate
+Unix shell	유닉스 셸	translate
+environment variable	환경 변수	translate
+command line argument	명령줄 인수	translate
+virtual machine	가상 머신	translate
+Docker image	Docker 이미지	translate
+Docker container	Docker 컨테이너	translate
+file descriptor	파일 디스크립터	translate
+standard input	표준 입력	translate
+standard output	표준 출력	translate
+standard error stream	표준 에러	translate
+process substitution	프로세스 치환	translate
+shebang	셔뱅	translate
+symbolic link	심볼릭 링크	translate

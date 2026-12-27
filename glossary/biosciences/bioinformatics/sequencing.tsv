@@ -72,3 +72,15 @@ TSS enrichment score	TSS enrichment 점수	translate
 sequencing depth	시퀀싱 깊이	translate
 exome sequencing	엑솜 시퀀싱	translate
 whole-genome sequencing	전장 유전체 시퀀싱	translate
+base quality score	염기 품질 점수	translate
+GC content	GC 함량	translate
+BLAST	BLAST	keep
+sequence similarity search	서열 유사성 검색	translate
+FASTA	FASTA	keep
+query sequence	쿼리 서열	translate
+genome browser	유전체 브라우저	translate
+FastQC	FastQC	keep
+Cutadapt	Cutadapt	keep
+adapter contamination	어댑터 오염	translate
+mapping rate	매핑률	translate
+PCR duplicate	PCR duplicate	keep

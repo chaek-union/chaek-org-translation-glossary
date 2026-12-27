@@ -35,3 +35,19 @@ non-specific binding	비특이적 결합	translate
 bulk tissue	벌크 조직	translate
 gut microbiota	장내 미생물	translate
 gut microbiome	장내 마이크로바이옴	translate
+phosphosite	인산화 부위	translate
+expression matrix	유전자 발현 행렬	translate
+biomedical informatics	의생명정보학	translate
+metabolome	대사체	translate
+metabolomics	대사체학	translate
+metagenome	메타유전체	translate
+alpha diversity	알파 다양성	translate
+beta diversity	베타 다양성	translate
+gamma diversity	감마 다양성	translate
+strandedness	가닥 특이성	translate
+PyDESeq2	PyDESeq2	keep
+volcano plot	volcano plot	keep
+MA plot	MA plot	keep
+library-size normalization	library-size normalization	keep
+CIBERSORT	CIBERSORT	keep
+gene expression signature matrix	유전자 발현 시그니처 행렬	translate

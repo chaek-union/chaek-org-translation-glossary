@@ -19,3 +19,24 @@ weighted nearest neighbor	가중 최근접 이웃	translate
 classification precision	정밀도	translate
 classification recall	재현율	translate
 classification accuracy	정확도	translate
+regression tree	회귀 트리	translate
+variable importance	변수 중요도	translate
+unsupervised clustering	비지도 군집화	translate
+silhouette coefficient	실루엣 계수	translate
+donor-blocked split	공여자 단위 분할	translate
+model inference	모델 추론	translate
+AI coding agent	AI 코딩 에이전트	translate
+AI agent	AI 에이전트	translate
+mutual nearest neighbors	상호 최근접 이웃	translate
+curse of dimensionality	차원의 저주	translate
+elbow plot	엘보우 플롯	translate
+gradient descent	경사하강법	translate
+mean squared error	평균 제곱 오차	translate
+mean absolute error	평균 절댓값 오차	translate
+cross-entropy loss	교차 엔트로피 손실	translate
+explainable AI	설명 가능한 AI	translate
+k-nearest neighbor graph	k-최근접 이웃 그래프	translate
+PyTorch	PyTorch	keep
+PyTorch Lightning	PyTorch Lightning	keep
+multiclass classification	다중 클래스 분류	translate
+variational autoencoder	variational autoencoder	keep

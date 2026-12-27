@@ -1,0 +1,23 @@
+#en	ko	mode
+data lineage	데이터 계보	translate
+one-based closed interval	1-based 닫힌 구간	translate
+zero-based half-open interval	0-based 반열린 구간	translate
+checksum	체크섬	translate
+MatrixTable	MatrixTable	keep
+Spark shuffle	Spark 셔플	translate
+container image digest	컨테이너 이미지 digest	translate
+BGZF	BGZF	keep
+BGZF virtual offset	BGZF virtual offset	keep
+AnnData	AnnData	keep
+OME-Zarr	OME-Zarr	keep
+data lake	데이터 레이크	translate
+data structure	자료구조	translate
+key-value pair	키-값 쌍	translate
+MuData	MuData	keep
+relational database	관계형 데이터베이스	translate
+MCP server	MCP 서버	translate
+MCP client	MCP 클라이언트	translate
+DICOM	DICOM	keep
+re-identification risk	재식별 위험	translate
+dbGaP	dbGaP	keep
+European Genome-phenome Archive	유럽 유전체-표현형 아카이브	translate

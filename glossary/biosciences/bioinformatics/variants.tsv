@@ -92,3 +92,7 @@ discordant read pair	discordant read pair	keep
 paired-end mapping	페어드엔드 정렬	translate
 microhomology	미세상동성	translate
 inherited variant	유전된 변이	translate
+genotype caller	유전형 판정 프로그램	translate
+single-base substitution	단일 염기 치환	translate
+compound heterozygosity	compound heterozygosity	keep
+ANNOVAR	ANNOVAR	keep

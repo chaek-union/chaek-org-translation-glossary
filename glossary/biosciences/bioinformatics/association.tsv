@@ -20,3 +20,6 @@ variant burden	variant burden	keep
 GWAS locus	GWAS 연관 위치	translate
 GWAS loci	GWAS 연관 위치	translate
 genome-wide association study	전장 유전체 연관 분석	translate
+LD score regression	LD score regression	keep
+Manhattan plot	맨해튼 플롯	translate
+epigenome-wide association study	후성유전체 연관 분석	translate

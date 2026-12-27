@@ -10,3 +10,13 @@ mutation signature	mutation 시그니처	translate
 mutational signature	mutation 시그니처	translate
 somatic variant	somatic variant	keep
 tumor purity	tumor purity	keep
+mutation channel	mutation 채널	translate
+major copy number	major copy number	keep
+minor copy number	minor copy number	keep
+mutation multiplicity	mutation multiplicity	keep
+proto-oncogene	원암유전자	translate
+oncogene	암유전자	translate
+inter-tumor heterogeneity	종양 간 이질성	translate
+intra-tumor heterogeneity	종양 내 이질성	translate
+clonal evolution	클론 진화	translate
+circulating tumor cell	순환종양세포	translate

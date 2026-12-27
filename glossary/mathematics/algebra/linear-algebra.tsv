@@ -4,3 +4,9 @@ orthogonal projection	정사영	translate
 unit vector	단위벡터	translate
 dot product	내적	translate
 Euclidean distance	유클리드 거리	translate
+dense matrix	밀집 행렬	translate
+identity matrix	단위행렬	translate
+adjacency matrix	인접행렬	translate
+minimum spanning tree	최소 신장 트리	translate
+directed acyclic graph	유향 비순환 그래프	translate
+eigenvalue decomposition	고윳값 분해	translate

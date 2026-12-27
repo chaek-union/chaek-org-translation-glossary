@@ -1,0 +1,38 @@
+#en	ko	mode
+on-premises server	온프레미스 서버	translate
+EC2 instance	EC2 인스턴스	translate
+high-performance computing	고성능 컴퓨팅	translate
+AWS Region	AWS 리전	translate
+availability zone	가용 영역	translate
+data locality	데이터 지역성	translate
+object storage	객체 스토리지	translate
+S3 bucket	S3 버킷	translate
+S3 object key	S3 객체 키	translate
+multipart upload	멀티파트 업로드	translate
+S3 storage class	S3 스토리지 클래스	translate
+hypervisor	하이퍼바이저	translate
+EC2 instance type	EC2 인스턴스 유형	translate
+EC2 instance family	EC2 인스턴스 패밀리	translate
+block storage	블록 스토리지	translate
+IOPS	IOPS	keep
+incremental snapshot	증분 스냅샷	translate
+multi-factor authentication	다중 요소 인증	translate
+identity-based policy	자격 증명 기반 정책	translate
+resource-based policy	리소스 기반 정책	translate
+IAM trust policy	IAM 신뢰 정책	translate
+IAM permissions policy	IAM 권한 정책	translate
+principle of least privilege	최소 권한 원칙	translate
+AWS Batch job definition	AWS Batch 작업 정의	translate
+job queue	작업 대기열	translate
+AWS Batch compute environment	AWS Batch 컴퓨팅 환경	translate
+array job	array job	keep
+workflow call caching	워크플로 호출 캐싱	translate
+S3 general purpose bucket	S3 범용 버킷	translate
+S3 directory bucket	S3 디렉터리 버킷	translate
+envelope encryption	봉투 암호화	translate
+cost allocation tag	비용 할당 태그	translate
+service control policy	서비스 제어 정책	translate
+incomplete multipart upload	완료되지 않은 멀티파트 업로드	translate
+S3 Lifecycle rule	S3 수명 주기 규칙	translate
+S3 Versioning	S3 버전 관리	translate
+EBS snapshot	EBS 스냅샷	translate

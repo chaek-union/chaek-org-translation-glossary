@@ -39,3 +39,15 @@ in vivo Perturb-seq	생체 내 Perturb-seq	translate
 single-nucleus transcriptome	단일핵 전사체	translate
 single-nucleus RNA sequencing	단일핵 RNA 시퀀싱	translate
 cell atlas	세포 지도	translate
+homotypic doublet	homotypic doublet	keep
+heterotypic doublet	heterotypic doublet	keep
+local inverse Simpson index	국소 역 심슨 지수	translate
+cell type annotation	세포 유형 주석	translate
+Leiden algorithm	Leiden 알고리즘	translate
+Scanpy	Scanpy	keep
+scVI	scVI	keep
+Squidpy	Squidpy	keep
+spatial neighbor graph	공간 이웃 그래프	translate
+spatial co-occurrence analysis	공간 동시 발생 분석	translate
+SpatialData	SpatialData	keep
+napari	napari	keep
