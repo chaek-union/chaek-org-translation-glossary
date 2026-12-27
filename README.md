@@ -69,7 +69,7 @@ genome	genome	keep
 - standard error는 통계에서 ‘표준오차’다. 프로그램에서 오류 메시지를 내보내는 standard error stream은 구 전체를 먼저 찾는다.
 - CADD는 컴퓨터 기반 신약 설계와 유전변이의 기능 예측 점수에 모두 쓰인다. E-value도 역학과 서열 검색에서 뜻이 다르다. 두 표현은 원어만으로 번역을 정하지 않는다.
 
-### 영한 표 1,623개 표제어
+### 영한 표 1,625개 표제어
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
@@ -78,7 +78,7 @@ genome	genome	keep
 | 생명과학 | 분자생물학 | [면역학](glossary/biosciences/molecular-biology/immunology.tsv) | 25 |
 | 생명과학 | 분자생물학 | [생물물리학](glossary/biosciences/molecular-biology/biophysics.tsv) | 16 |
 | 생명과학 | 분자생물학 | [실험 기법](glossary/biosciences/molecular-biology/experiments.tsv) | 73 |
-| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 150 |
+| 생명과학 | 분자생물학 | [유전자 발현과 조절](glossary/biosciences/molecular-biology/expression.tsv) | 151 |
 | 생명과학 | 생명정보학 | [단일세포와 공간 분석](glossary/biosciences/bioinformatics/single-cell.tsv) | 57 |
 | 생명과학 | 생명정보학 | [시퀀싱과 정렬](glossary/biosciences/bioinformatics/sequencing.tsv) | 102 |
 | 생명과학 | 생명정보학 | [오믹스 비교 분석](glossary/biosciences/bioinformatics/omics.tsv) | 60 |
@@ -91,7 +91,7 @@ genome	genome	keep
 | 생명과학 | 신경과학 | [신경세포와 교세포](glossary/biosciences/neuroscience/cells.tsv) | 64 |
 | 생명과학 | 신경과학 | [신경해부학](glossary/biosciences/neuroscience/anatomy.tsv) | 52 |
 | 생명과학 | 임상유전학 | [역학과 임상 연구](glossary/biosciences/clinical-genetics/epidemiology.tsv) | 40 |
-| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 43 |
+| 생명과학 | 임상유전학 | [진단과 가계](glossary/biosciences/clinical-genetics/diagnosis.tsv) | 44 |
 | 수학 | 대수학 | [벡터와 행렬, 그래프](glossary/mathematics/algebra/linear-algebra.tsv) | 13 |
 | 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 34 |
 | 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 16 |
