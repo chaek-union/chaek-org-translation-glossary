@@ -3,5 +3,47 @@ isogenic	isogenic	keep
 massively-parallel reporter assay	massively-parallel reporter assay	keep
 MaveDB	MaveDB	keep
 non-isogenic	non-isogenic	keep
-perturbation	섭동	translate
+perturbation	perturbation	keep
 wet lab	wet lab	keep
+affinity purification	친화성 정제	translate
+immunoprecipitation	면역침강	translate
+DNA aptamer	DNA 압타머	translate
+active site	활성 부위	translate
+linear amplification	선형 증폭	translate
+template-switching oligo	주형 전환 올리고	translate
+T4 DNA ligase	T4 DNA 연결효소	translate
+methylated RNA immunoprecipitation sequencing	MeRIP-seq	translate
+elution	용출	translate
+competitive elution	경쟁 용출	translate
+spike-in	스파이크인	translate
+nested PCR	중첩 PCR	translate
+rolling circle amplification	회전환 증폭	translate
+chromatin immunoprecipitation	염색질 면역침강	translate
+magnetic bead	자성 구슬	translate
+CUT&RUN	CUT&RUN	keep
+aromatic cage	방향족 케이지	translate
+fusion protein	융합 단백질	translate
+micrococcal nuclease	미세구균 뉴클레아제	translate
+supernatant	상층액	translate
+DNA ligase	DNA 연결효소	translate
+CUT&Tag	CUT&Tag	keep
+biotin	비오틴	translate
+streptavidin	스트렙타비딘	translate
+fluorescence in situ hybridization	형광 제자리 혼성화	translate
+proximity extension assay	근접 연장 분석법	translate
+NPX	NPX	keep
+limit of detection	검출 한계	translate
+standard curve	표준 곡선	translate
+aptamer	압타머	translate
+SELEX	SELEX	keep
+SOMAmer	SOMAmer	keep
+photocleavable linker	광절단성 연결 부위	translate
+microarray	마이크로어레이	translate
+relative fluorescence unit	상대 형광 단위	translate
+calibration curve	검량선	translate
+chromatin immunoprecipitation followed by sequencing	염색질 면역침강 후 시퀀싱	translate
+induced pluripotent stem cell	유도만능줄기세포	translate
+organoid	오가노이드	translate
+brain organoid	뇌 오가노이드	translate
+assembloid	어셈블로이드	translate
+embryonic stem cell	배아줄기세포	translate

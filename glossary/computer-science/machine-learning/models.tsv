@@ -11,3 +11,11 @@ knowledge graph	knowledge graph	keep
 latent Dirichlet allocation	latent Dirichlet allocation	keep
 neural stochastic differential equation	신경 확률미분방정식	translate
 random forest	random forest	keep
+true positive	진양성	translate
+false negative	위음성	translate
+Jaccard similarity	자카드 유사도	translate
+softmax	소프트맥스	translate
+weighted nearest neighbor	가중 최근접 이웃	translate
+classification precision	정밀도	translate
+classification recall	재현율	translate
+classification accuracy	정확도	translate

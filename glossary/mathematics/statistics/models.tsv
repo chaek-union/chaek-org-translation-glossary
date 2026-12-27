@@ -13,3 +13,35 @@ relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+quantitative trait	양적 형질	translate
+effect size	효과 크기	translate
+additive model	가산적 모형	translate
+phenotypic variance	표현형 분산	translate
+median absolute deviation	중앙절대편차	translate
+centering	중심화	translate
+pooled mean	통합 평균	translate
+systematic deviation	체계적 편차	translate
+cross-product matrix	교차곱 행렬	translate
+sample covariance matrix	표본 공분산 행렬	translate
+squared correlation	상관계수의 제곱	translate
+expected residual covariance	두 잔차의 공분산	translate
+systematic error	계통 오차	translate
+prior odds	사전 오즈	translate
+Markov property	마르코프 성질	translate
+hidden Markov model	은닉 마르코프 모형	translate
+emission probability	방출 확률	translate
+Markov chain Monte Carlo	마르코프 연쇄 몬테카를로	translate
+expectation-maximization algorithm	기댓값-최대화 알고리즘	translate
+standard error	표준오차	translate
+Monte Carlo simulation	몬테카를로 모의실험	translate
+Simpson's paradox	심슨의 역설	translate
+Spearman's rank correlation coefficient	스피어만 순위 상관계수	translate
+canonical correlation analysis	정준상관분석	translate
+tied ranks	동순위	translate
+weighted average	가중평균	translate
+direct standardization	직접 표준화	translate
+cluster analysis	군집 분석	translate
+factor analysis	요인 분석	translate
+covariate	공변량	translate
+standard deviation	표준편차	translate
+odds	오즈	translate

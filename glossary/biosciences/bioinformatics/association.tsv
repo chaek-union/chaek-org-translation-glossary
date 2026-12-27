@@ -17,3 +17,6 @@ polygenic score	polygenic score	keep
 replication cohort	replication cohort	keep
 transcriptome-wide association study	transcriptome-wide association study	keep
 variant burden	variant burden	keep
+GWAS locus	GWAS 연관 위치	translate
+GWAS loci	GWAS 연관 위치	translate
+genome-wide association study	전장 유전체 연관 분석	translate

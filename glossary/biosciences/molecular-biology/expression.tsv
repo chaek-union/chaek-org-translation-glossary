@@ -8,3 +8,66 @@ intron retention	intron retention	keep
 isoform	isoform	keep
 post-translational modification	post-translational modification	keep
 synthetic enhancer	합성 인핸서	translate
+poly(A) tail	poly(A) 꼬리	translate
+open chromatin	열린 염색질	translate
+strand displacement	가닥 치환	translate
+pseudogene	가유전자	translate
+major groove	주홈	translate
+diploid	이배체	translate
+homologous chromosome	상동 염색체	translate
+meiosis	감수분열	translate
+reading frame	해독틀	translate
+coding sequence	단백질 코딩 서열	translate
+messenger RNA	전령 RNA	translate
+ribosomal RNA	리보솜 RNA	translate
+pre-mRNA	전구 mRNA	translate
+intron	인트론	translate
+exon	엑손	translate
+splice junction	스플라이싱 접합부	translate
+reverse transcriptase	역전사효소	translate
+terminal transferase activity	말단 전달효소 활성	translate
+template switching	주형 전환	translate
+alternative polyadenylation	대체 폴리아데닐화	translate
+open reading frame	열린 해독틀	translate
+premature termination codon	조기 종결 코돈	translate
+exon junction complex	엑손 접합 복합체	translate
+reverse transcription	역전사	translate
+allele-specific splicing	allele별 스플라이싱	translate
+inosine	이노신	translate
+deamination	탈아미노화	translate
+transfer RNA	운반 RNA	translate
+total RNA	총 RNA	translate
+5′ untranslated region	5′ 비번역 영역	translate
+3′ untranslated region	3′ 비번역 영역	translate
+chromatin	염색질	translate
+nucleosome	뉴클레오솜	translate
+transcription start site	전사 시작점	translate
+histone modification	히스톤 변형	translate
+enhancer	인핸서	translate
+histone octamer	히스톤 8량체	translate
+linker DNA	연결 DNA	translate
+nucleosome breathing	뉴클레오솜 호흡	translate
+minor groove	부홈	translate
+zinc finger	아연 손가락	translate
+bromodomain	브로모도메인	translate
+histone deacetylase	히스톤 탈아세틸화 효소	translate
+epigenetic inheritance	후성유전	translate
+nucleic acid hybridization	혼성화	translate
+RNA–DNA hybrid	RNA–DNA 혼성 분자	translate
+reporter gene	리포터 유전자	translate
+episome	에피솜	translate
+guide RNA	가이드 RNA	translate
+CRISPR interference	CRISPR 간섭	translate
+cell state	세포 상태	translate
+ribosome	리보솜	translate
+transcriptome	전사체	translate
+histone	히스톤	translate
+methyl group	메틸기	translate
+transcriptional regulator	전사 조절 인자	translate
+transcription factor	전사인자	translate
+cell fate decision	세포 운명 결정	translate
+endoplasmic reticulum	소포체	translate
+endoplasmic reticulum stress	소포체 스트레스	translate
+phosphate group	인산기	translate
+integrated stress response	통합 스트레스 반응	translate
+transcriptional regulation	전사 조절	translate

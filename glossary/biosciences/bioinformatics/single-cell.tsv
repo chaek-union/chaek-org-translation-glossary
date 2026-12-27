@@ -14,3 +14,28 @@ spatial transcriptomics	spatial transcriptomics	keep
 spatially variable gene	spatially variable gene	keep
 trajectory inference	trajectory inference	keep
 virtual cell	가상세포	translate
+cell barcode	세포 바코드	translate
+unique molecular identifier	UMI	translate
+UMI collision	UMI 충돌	translate
+single-cell RNA sequencing	단일세포 RNA 시퀀싱	translate
+cellular heterogeneity	세포 이질성	translate
+gel bead	젤 비드	translate
+sparse matrix	희소 행렬	translate
+microwell	마이크로웰	translate
+whole transcriptome analysis	전사체 전체 분석	translate
+cell calling	세포 판정	translate
+spatial barcode	위치 바코드	translate
+padlock probe	패드록 탐침	translate
+MERFISH	MERFISH	keep
+fiducial bead	기준 구슬	translate
+image registration	영상 정합	translate
+blank barcode	대조용 빈 바코드	translate
+single-cell CUT&Tag	단일세포 CUT&Tag	translate
+single-cell multiomics	단일세포 멀티오믹스	translate
+CITE-seq	CITE-seq	keep
+antibody-derived tag	ADT	translate
+Perturb-seq	Perturb-seq	keep
+in vivo Perturb-seq	생체 내 Perturb-seq	translate
+single-nucleus transcriptome	단일핵 전사체	translate
+single-nucleus RNA sequencing	단일핵 RNA 시퀀싱	translate
+cell atlas	세포 지도	translate

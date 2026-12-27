@@ -22,3 +22,6 @@ two-sided test	two-sided test	keep
 Wald test	Wald test	keep
 Wilcoxon rank-sum test	Wilcoxon rank-sum test	keep
 Z-score	Z-score	keep
+significance threshold	유의성 기준값	translate
+false positive	위양성	translate
+multiple testing correction	다중검정 보정	translate

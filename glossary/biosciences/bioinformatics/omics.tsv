@@ -19,3 +19,19 @@ omics	오믹스	translate
 peak calling	peak calling	keep
 phosphopeptide enrichment	인산화 펩타이드 농축	translate
 proteogenomic	proteogenomic	keep
+kinase-substrate enrichment analysis	kinase-substrate enrichment analysis	keep
+technical replicate	기술적 반복 측정	translate
+biological replicate	생물학적 반복 단위	translate
+pseudoreplication	의사반복	translate
+marker gene	표지 유전자	translate
+RNA integrity number	RNA 완전성 지수	translate
+Hi-C	Hi-C	keep
+lymphoblastoid cell line	림프모구양 세포주	translate
+proximity ligation	근접 연결	translate
+contact matrix	접촉 행렬	translate
+loop anchor	loop anchor	keep
+plasma proteome	혈장 단백질체	translate
+non-specific binding	비특이적 결합	translate
+bulk tissue	벌크 조직	translate
+gut microbiota	장내 미생물	translate
+gut microbiome	장내 마이크로바이옴	translate

@@ -1,8 +1,8 @@
 #en	ko	mode
 allele	allele	keep
-allele count	allele의 갯수	translate
+allele count	allele의 개수	translate
 allele frequency	allele의 빈도	translate
-allele number	allele의 총 갯수	translate
+allele number	allele의 전체 개수	translate
 alternate allele	alternate allele	keep
 co-segregation	co-segregation	keep
 compound heterozygous	compound heterozygous	keep
@@ -10,7 +10,7 @@ genetic ancestry	유전적 계통	translate
 genetic architecture	유전적 조성	translate
 genetic relatedness	genetic relatedness	keep
 genome	genome	keep
-genotype	genotype	keep
+genotype	유전형	translate
 genotype imputation	genotype imputation	keep
 genotyping array	genotyping array	keep
 haplotype	haplotype	keep
@@ -25,3 +25,51 @@ reference panel	reference panel	keep
 SNP array	SNP array	keep
 transmission bias	transmission bias	keep
 transmission disequilibrium test	transmission disequilibrium test	keep
+monoallelic site	단일 allele 위치	translate
+monomorphic site	단일 allele 위치	translate
+biallelic site	이중 allele 위치	translate
+multiallelic site	다중 allele 위치	translate
+private allele	private allele	keep
+comparison population	비교 집단	translate
+comparison sample	비교 표본	translate
+rare allele	rare allele	keep
+common allele	common allele	keep
+purifying selection	정화 선택	translate
+genetic drift	유전적 부동	translate
+fitness cost	적합도 감소	translate
+observed heterozygosity	관찰 이형접합도	translate
+expected heterozygosity	기대 이형접합도	translate
+phasing	phasing	keep
+identical by state	IBS	translate
+identity by state	IBS	translate
+identical by descent	IBD	translate
+identity by descent	IBD	translate
+kinship coefficient	혈연계수	translate
+PI_HAT	PI_HAT	keep
+full siblings	부모가 모두 같은 형제자매	translate
+half siblings	부모 중 한 명만 같은 형제자매	translate
+IBS0	IBS0	keep
+IBD0	IBD0	keep
+IBD1	IBD1	keep
+IBD2	IBD2	keep
+randomly mating population	무작위 교배 집단	translate
+shared heterozygotes	두 사람 모두 이형접합인 위치	translate
+within-family comparison	가족 내 비교	translate
+between-family comparison	가족 간 비교	translate
+within-family formula	가족 내 추정식	translate
+between-family KING estimator	가족 간 KING 추정량	translate
+polymorphic marker	다형성 표지자	translate
+polymorphic biallelic marker	분석 집단에서 두 종류의 allele이 모두 관찰된 표지자	translate
+Hardy–Weinberg normalized PCA	Hardy–Weinberg 정규화 PCA	translate
+LD pruning	LD pruning	keep
+individual allele frequency	개인별로 추정한 allele의 빈도	translate
+expected dosage	allele dosage의 기댓값	translate
+weighted minimum error correction	가중 최소 오류 교정	translate
+genetic map	유전 지도	translate
+centimorgan	센티모건	translate
+heritability	유전력	translate
+polygenic inheritance	양적유전	translate
+penetrance	침투도	translate
+X-chromosome inactivation	X 염색체 비활성화	translate
+Carter effect	카터 효과	translate
+genetic background	유전적 배경	translate

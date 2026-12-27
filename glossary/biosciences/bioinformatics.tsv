@@ -14,7 +14,7 @@ duplicate marking	중복 리드 표시
 # Variant & population
 haplotype	일배체형
 linkage disequilibrium	연관 불균형
-variant calling	변이 탐지
+variant calling	변이 검출
 somatic variant	체세포 변이
 germline variant	생식세포 변이
 passenger mutation	중립적 변이
