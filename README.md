@@ -66,10 +66,11 @@ genome	genome	keep
 - GO enrichment와 pathway enrichment는 영어를 유지한다. 특정 범주나 경로의 유전자가 예상보다 많이 포함됐는지 묻는 검정과 유전변이의 연관 분석을 구분한다.
 - perturbation은 영어를 유지한다. 실험이나 모형에서 무엇을 바꿨는지 설명하고, 관찰 연구에서의 교란(confounding)과 구분한다.
 - precision은 반복 측정에서 측정값끼리 얼마나 가까운지 나타낼 때도 쓰고, 분류에서는 특정 범주로 예측한 사례 가운데 실제로 그 범주에 속하는 비율을 뜻한다. 표에는 분류를 명시한 classification precision을 싣는다.
+- empirical Bayes shrinkage는 ‘경험적 베이즈 수축’으로 쓴다. 분산 추정값을 공통 기준 쪽으로 조정할 때 기준보다 작은 값은 커질 수도 있다.
 - standard error는 통계에서 ‘표준오차’다. 프로그램에서 오류 메시지를 내보내는 standard error stream은 구 전체를 먼저 찾는다.
 - CADD는 컴퓨터 기반 신약 설계와 유전변이의 기능 예측 점수에 모두 쓰인다. E-value도 역학과 서열 검색에서 뜻이 다르다. 두 표현은 원어만으로 번역을 정하지 않는다.
 
-### 영한 표 1,627개 표제어
+### 영한 표 1,628개 표제어
 
 | 대분류 | 중분류 | 소분류 | 표제어 수 |
 |---|---|---|---:|
@@ -95,7 +96,7 @@ genome	genome	keep
 | 수학 | 대수학 | [벡터와 행렬, 그래프](glossary/mathematics/algebra/linear-algebra.tsv) | 13 |
 | 수학 | 통계학 | [가설 검정](glossary/mathematics/statistics/hypothesis-testing.tsv) | 34 |
 | 수학 | 통계학 | [분포와 확률](glossary/mathematics/statistics/distributions.tsv) | 16 |
-| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 118 |
+| 수학 | 통계학 | [통계 모형과 추정](glossary/mathematics/statistics/models.tsv) | 119 |
 | 일반 | 연구 방법론 | [논문과 출판](glossary/general/research-methodology/publishing.tsv) | 22 |
 | 일반 | 연구 방법론 | [연구 설계와 분석](glossary/general/research-methodology/studies.tsv) | 29 |
 | 컴퓨터과학 | 기계학습 | [모형과 평가](glossary/computer-science/machine-learning/models.tsv) | 150 |
