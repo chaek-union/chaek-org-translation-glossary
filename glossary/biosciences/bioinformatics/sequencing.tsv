@@ -99,3 +99,5 @@ GC bias	GC 편향	translate
 overlapping k-mer	중첩 k-mer	translate
 non-overlapping k-mer	비중첩 k-mer	translate
 whole-genome alignment	전장 유전체 정렬	translate
+hybrid capture	혼합 캡처	translate
+hybrid-capture	혼합 캡처	translate
