@@ -1,7 +1,10 @@
 #en	ko	mode
 isogenic	isogenic	keep
+massively parallel reporter assay	massively parallel reporter assay	keep
 massively-parallel reporter assay	massively-parallel reporter assay	keep
 MaveDB	MaveDB	keep
 non-isogenic	non-isogenic	keep
-perturbation	섭동	translate
+perturbation	perturbation	keep
+safe harbor locus	safe harbor locus	keep
+transposase	transposase	keep
 wet lab	wet lab	keep
