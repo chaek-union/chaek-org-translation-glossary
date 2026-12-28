@@ -1,5 +1,5 @@
 #en	ko	mode
-alternative splicing	alternative splicing	keep
+alternative splicing	선택적 스플라이싱	translate
 antisense oligonucleotide	antisense oligonucleotide	keep
 cell fate	세포 운명	translate
 chromatin accessibility	chromatin accessibility	keep
@@ -27,7 +27,7 @@ splice junction	스플라이싱 접합부	translate
 reverse transcriptase	역전사효소	translate
 terminal transferase activity	말단 전달효소 활성	translate
 template switching	주형 전환	translate
-alternative polyadenylation	대체 폴리아데닐화	translate
+alternative polyadenylation	선택적 폴리아데닐화	translate
 open reading frame	열린 해독틀	translate
 premature termination codon	조기 종결 코돈	translate
 exon junction complex	엑손 접합 복합체	translate
