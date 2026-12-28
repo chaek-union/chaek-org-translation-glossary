@@ -5,13 +5,33 @@ enrichment heatmap	enrichment 히트맵	translate
 gene co-expression	gene co-expression	keep
 gene co-expression network	gene co-expression network	keep
 gene regulatory network	gene regulatory network	keep
-GO enrichment	GO 연관 분석	translate
+GO enrichment	GO enrichment	keep
 hub gene	hub gene	keep
 module eigengene	module eigengene	keep
 node degree	node degree	keep
 node strength	node strength	keep
 over-representation analysis	over-representation analysis	keep
-pathway enrichment	경로 연관 분석	translate
+pathway enrichment	pathway enrichment	keep
 prior knowledge network	prior knowledge network	keep
 scale-free network	scale-free network	keep
 topological overlap matrix	topological overlap matrix	keep
+motif enrichment	motif enrichment	keep
+gene set enrichment analysis	gene set enrichment 분석	translate
+fold enrichment	fold enrichment	keep
+Jaccard index	자카드 지수	translate
+normalized enrichment score	정규화 enrichment score	translate
+closeness centrality	근접 중심성	translate
+betweenness centrality	매개 중심성	translate
+edge density	연결 밀도	translate
+local clustering coefficient	국소 군집화 계수	translate
+double-edge swap	이중 연결 교환	translate
+module membership	모듈 소속도	translate
+module preservation	모듈 보존성	translate
+position frequency matrix	위치 빈도 행렬	translate
+position probability matrix	위치 확률 행렬	translate
+position weight matrix	위치 가중치 행렬	translate
+sequence logo	서열 로고	translate
+regulon	regulon	keep
+weighted gene co-expression network analysis	weighted gene co-expression network analysis	keep
+sample-label permutation	시료 라벨 permutation	translate
+gene-label permutation	유전자 라벨 permutation	translate

@@ -1,0 +1,35 @@
+#en	ko	mode
+vibe coding	바이브 코딩	translate
+high-level language	고수준 언어	translate
+source code	소스 코드	translate
+bytecode	바이트코드	translate
+syntax highlighting	문법 강조	translate
+literal constant	리터럴 상수	translate
+newline character	줄바꿈 문자	translate
+regular expression	정규 표현식	translate
+assignment operator	할당 연산자	translate
+control flow statement	흐름 제어문	translate
+function parameter	함수 매개 변수	translate
+local variable	지역 변수	translate
+global variable	전역 변수	translate
+keyword argument	키워드 인자	translate
+object-oriented programming	객체 지향 프로그래밍	translate
+class variable	클래스 변수	translate
+instance variable	인스턴스 변수	translate
+exception handling	예외 처리	translate
+standard library	표준 라이브러리	translate
+function argument	함수 인자	translate
+functional programming	함수형 프로그래밍	translate
+code editor	코드 편집기	translate
+version control system	버전 관리 시스템	translate
+distributed version control system	분산형 버전 관리 시스템	translate
+merge conflict	병합 충돌	translate
+responsive design	반응형 디자인	translate
+file-based routing	파일 기반 라우팅	translate
+Snakemake	Snakemake	keep
+dynamic programming	동적 계획법	translate
+idempotency	멱등성	translate
+Git commit	Git 커밋	translate
+Git branch	Git 브랜치	translate
+pull request	풀 리퀘스트	translate
+Boolean operator	불 연산자	translate

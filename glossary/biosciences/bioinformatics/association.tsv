@@ -17,3 +17,14 @@ polygenic score	polygenic score	keep
 replication cohort	replication cohort	keep
 transcriptome-wide association study	transcriptome-wide association study	keep
 variant burden	variant burden	keep
+GWAS locus	GWAS 연관 위치	translate
+GWAS loci	GWAS 연관 위치	translate
+genome-wide association study	전장 유전체 연관 분석	translate
+LD score regression	LD score regression	keep
+Manhattan plot	맨해튼 플롯	translate
+epigenome-wide association study	후성유전체 연관 분석	translate
+expression quantitative trait locus	eQTL	translate
+protein quantitative trait locus	pQTL	translate
+complex trait	복합 형질	translate
+genetic correlation	유전적 상관	translate
+category-wide association study	범주 전체 연관 분석	translate

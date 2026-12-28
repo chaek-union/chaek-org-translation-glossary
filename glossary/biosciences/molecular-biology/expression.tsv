@@ -1,5 +1,5 @@
 #en	ko	mode
-alternative splicing	alternative splicing	keep
+alternative splicing	선택적 스플라이싱	translate
 antisense oligonucleotide	antisense oligonucleotide	keep
 cell fate	세포 운명	translate
 chromatin accessibility	chromatin accessibility	keep
@@ -8,3 +8,157 @@ intron retention	intron retention	keep
 isoform	isoform	keep
 post-translational modification	post-translational modification	keep
 synthetic enhancer	합성 인핸서	translate
+poly(A) tail	poly(A) 꼬리	translate
+open chromatin	열린 염색질	translate
+strand displacement	가닥 치환	translate
+pseudogene	가유전자	translate
+major groove	주홈	translate
+diploid	이배체	translate
+homologous chromosome	상동 염색체	translate
+meiosis	감수분열	translate
+reading frame	해독틀	translate
+coding sequence	단백질 코딩 서열	translate
+messenger RNA	전령 RNA	translate
+ribosomal RNA	리보솜 RNA	translate
+pre-mRNA	전구 mRNA	translate
+intron	인트론	translate
+exon	엑손	translate
+splice junction	스플라이싱 접합부	translate
+reverse transcriptase	역전사효소	translate
+terminal transferase activity	말단 전달효소 활성	translate
+template switching	주형 전환	translate
+alternative polyadenylation	선택적 폴리아데닐화	translate
+open reading frame	열린 해독틀	translate
+premature termination codon	조기 종결 코돈	translate
+exon junction complex	엑손 접합 복합체	translate
+reverse transcription	역전사	translate
+allele-specific splicing	allele별 스플라이싱	translate
+inosine	이노신	translate
+deamination	탈아미노화	translate
+transfer RNA	운반 RNA	translate
+total RNA	총 RNA	translate
+5′ untranslated region	5′ 비번역 영역	translate
+3′ untranslated region	3′ 비번역 영역	translate
+chromatin	염색질	translate
+nucleosome	뉴클레오솜	translate
+transcription start site	전사 시작점	translate
+histone modification	히스톤 변형	translate
+enhancer	인핸서	translate
+histone octamer	히스톤 8량체	translate
+linker DNA	연결 DNA	translate
+nucleosome breathing	뉴클레오솜 호흡	translate
+minor groove	부홈	translate
+zinc finger	아연 손가락	translate
+bromodomain	브로모도메인	translate
+histone deacetylase	히스톤 탈아세틸화 효소	translate
+epigenetic inheritance	후성유전	translate
+nucleic acid hybridization	혼성화	translate
+RNA–DNA hybrid	RNA–DNA 혼성 분자	translate
+reporter gene	리포터 유전자	translate
+episome	에피솜	translate
+guide RNA	가이드 RNA	translate
+CRISPR interference	CRISPR 간섭	translate
+cell state	세포 상태	translate
+ribosome	리보솜	translate
+transcriptome	전사체	translate
+histone	히스톤	translate
+methyl group	메틸기	translate
+transcriptional regulator	전사 조절 인자	translate
+transcription factor	전사인자	translate
+cell fate decision	세포 운명 결정	translate
+endoplasmic reticulum	소포체	translate
+endoplasmic reticulum stress	소포체 스트레스	translate
+phosphate group	인산기	translate
+integrated stress response	통합 스트레스 반응	translate
+transcriptional regulation	전사 조절	translate
+GENCODE annotation	GENCODE 주석	translate
+Ensembl canonical transcript	Ensembl 표준 전사산물	translate
+triploid	삼배체	translate
+retrotransposon	레트로트랜스포존	translate
+endogenous retrovirus	내인성 레트로바이러스	translate
+pyroptosis	파이롭토시스	translate
+codon	코돈	translate
+ubiquitin	유비퀴틴	translate
+proteasome	프로테아좀	translate
+targeted protein degradation	표적 단백질 분해	translate
+receptor agonist	수용체 작용제	translate
+incretin	인크레틴	translate
+hyaluronidase	히알루로니다제	translate
+small interfering RNA	작은 간섭 RNA	translate
+RNA-induced silencing complex	RNA 유도 침묵 복합체	translate
+base editing	염기 편집	translate
+regulatory sequence	조절 서열	translate
+telomere	텔로미어	translate
+ribosomal DNA array	리보솜 DNA 배열	translate
+alpha satellite DNA	알파 위성 DNA	translate
+transposable element	전이 인자	translate
+endoreduplication	핵내배가	translate
+somatic cell	체세포	translate
+end-replication problem	말단 복제 문제	translate
+telomerase	텔로머레이스	translate
+DNA polymerase	DNA 중합효소	translate
+euchromatin	진정염색질	translate
+histone methyltransferase	히스톤 메틸전달효소	translate
+non-allelic homologous recombination	비대립 상동 재조합	translate
+non-homologous end joining	비상동 말단 연결	translate
+replication slippage	복제 미끄러짐	translate
+RNA interference	RNA 간섭	translate
+ectopic expression	이소성 발현	translate
+gene regulation	유전자 조절	translate
+general transcription factor	일반 전사인자	translate
+pre-initiation complex	전사 개시 전 복합체	translate
+enhancer RNA	인핸서 RNA	translate
+cohesin	코헤신	translate
+genomic imprinting	유전체 각인	translate
+facultative heterochromatin	조건적 이질염색질	translate
+constitutive heterochromatin	구성적 이질염색질	translate
+polyadenylation site	폴리아데닐화 부위	translate
+chromatin looping	염색질 고리 형성	translate
+H3K4me1	H3K4me1	keep
+H3K4me3	H3K4me3	keep
+nonsense-mediated decay	nonsense-mediated decay	keep
+ribosomal DNA	리보솜 DNA	translate
+small nuclear RNA	소핵 RNA	translate
+nucleosome positioning	뉴클레오솜 배치	translate
+exonic splicing enhancer	엑손 스플라이싱 인핸서	translate
+CpG dinucleotide	CpG 이염기 서열	translate
+transcription initiation	전사 개시	translate
+epigenetic memory	후성유전 기억	translate
+polypyrimidine tract	폴리피리미딘 구간	translate
+whole-genome duplication	전장 유전체 중복	translate
+cell-cycle arrest	세포주기 정지	translate
+nuclear receptor	핵수용체	translate
+gene symbol	유전자 기호	translate
+sex chromosome	성염색체	translate
+non-CpG methylation	비CpG 메틸화	translate
+differentially methylated region	differentially methylated region	keep
+transcriptional repressor	전사 억제인자	translate
+RNA-binding protein	RNA 결합 단백질	translate
+cell-type-specific expression	세포 유형별 특이 발현	translate
+phosphatase	탈인산화효소	translate
+ultraconserved element	극보존 요소	translate
+ortholog	직계상동유전자	translate
+paralog	측계상동유전자	translate
+ribonucleoprotein	리보핵단백질	translate
+double-stranded RNA	이중 가닥 RNA	translate
+electron transport chain	전자 전달계	translate
+spliceosome	스플라이소솜	translate
+lipid peroxidation	지질 과산화	translate
+centromere	동원체	translate
+kinetochore	동원체판	translate
+distal enhancer	원위 인핸서	translate
+intronic branchpoint	인트론 분기점	translate
+splice site	스플라이싱 부위	translate
+in vitro transcription	시험관 내 전사	translate
+field of epigenetics	후성유전학	translate
+phenomenon of epigenetics	후성유전	translate
+5-methylcytosine	5-메틸시토신	translate
+5' untranslated region	5′ 비번역 영역	translate
+3' untranslated region	3′ 비번역 영역	translate
+candidate cis-regulatory element	후보 시스 조절 요소	translate
+chromatin remodeling	염색질 재구성	translate
+knockdown	유전자 발현 억제	translate
+central dogma	분자생물학의 중심원리	translate
+apoptosis	세포자멸사	translate
+endocytosis	세포내이입	translate
+scaffold protein	뼈대 단백질	translate

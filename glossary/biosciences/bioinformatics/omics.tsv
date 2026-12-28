@@ -19,3 +19,47 @@ omics	오믹스	translate
 peak calling	peak calling	keep
 phosphopeptide enrichment	인산화 펩타이드 농축	translate
 proteogenomic	proteogenomic	keep
+kinase-substrate enrichment analysis	kinase-substrate enrichment analysis	keep
+technical replicate	기술적 반복 측정	translate
+biological replicate	생물학적 반복 단위	translate
+pseudoreplication	의사반복	translate
+marker gene	표지 유전자	translate
+RNA integrity number	RNA 완전성 지수	translate
+Hi-C	Hi-C	keep
+lymphoblastoid cell line	림프모구양 세포주	translate
+proximity ligation	근접 연결	translate
+contact matrix	접촉 행렬	translate
+loop anchor	loop anchor	keep
+plasma proteome	혈장 단백질체	translate
+non-specific binding	비특이적 결합	translate
+bulk tissue	벌크 조직	translate
+gut microbiota	장내 미생물	translate
+gut microbiome	장내 마이크로바이옴	translate
+phosphosite	인산화 부위	translate
+expression matrix	유전자 발현 행렬	translate
+biomedical informatics	의생명정보학	translate
+metabolome	대사체	translate
+metabolomics	대사체학	translate
+metagenome	메타유전체	translate
+alpha diversity	알파 다양성	translate
+beta diversity	베타 다양성	translate
+gamma diversity	감마 다양성	translate
+strandedness	가닥 특이성	translate
+PyDESeq2	PyDESeq2	keep
+volcano plot	화산 그림	translate
+MA plot	MA plot	keep
+library-size normalization	library-size normalization	keep
+CIBERSORT	CIBERSORT	keep
+gene expression signature matrix	유전자 발현 시그니처 행렬	translate
+functional genomics	기능 유전체학	translate
+toxicogenomics	독성유전체학	translate
+metabolic flux	대사 플럭스	translate
+whole-cell model	전세포 모델	translate
+stoichiometric matrix	화학량론 행렬	translate
+flux balance analysis	플럭스 균형 분석	translate
+single-cell analysis	단일세포 분석	translate
+contact map	접촉 지도	translate
+sample metadata sheet	시료 정보표	translate
+spatial omics	공간오믹스	translate
+proteome	단백질체	translate
+bioinformatics	생명정보학	translate

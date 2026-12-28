@@ -13,3 +13,111 @@ relative risk	relative risk	keep
 relative standard deviation	relative standard deviation	keep
 right censoring	right censoring	keep
 sensitivity analysis	sensitivity analysis	keep
+quantitative trait	양적 형질	translate
+effect size	효과 크기	translate
+additive model	가산적 모형	translate
+phenotypic variance	표현형 분산	translate
+median absolute deviation	중앙절대편차	translate
+centering	중심화	translate
+pooled mean	통합 평균	translate
+systematic deviation	체계적 편차	translate
+cross-product matrix	교차곱 행렬	translate
+sample covariance matrix	표본 공분산 행렬	translate
+squared correlation	상관계수의 제곱	translate
+expected residual covariance	두 잔차의 공분산	translate
+systematic error in estimation	계통 오차	translate
+prior odds	사전 오즈	translate
+Markov property	마르코프 성질	translate
+hidden Markov model	은닉 마르코프 모형	translate
+emission probability	방출 확률	translate
+Markov chain Monte Carlo	마르코프 연쇄 몬테카를로	translate
+expectation-maximization algorithm	기댓값-최대화 알고리즘	translate
+standard error	표준오차	translate
+Monte Carlo simulation	몬테카를로 모의실험	translate
+Simpson's paradox	심슨의 역설	translate
+Spearman's rank correlation coefficient	스피어만 순위 상관계수	translate
+canonical correlation analysis	정준상관분석	translate
+tied ranks	동순위	translate
+weighted average	가중평균	translate
+direct standardization	직접 표준화	translate
+cluster analysis	군집 분석	translate
+factor analysis	요인 분석	translate
+covariate	공변량	translate
+standard deviation	표준편차	translate
+odds	오즈	translate
+exploratory data analysis	탐색적 데이터 분석	translate
+complete confounding	완전 교란	translate
+design matrix	설계행렬	translate
+order statistic	순서통계량	translate
+posterior error probability	사후 오류 확률	translate
+sample variance	표본분산	translate
+linear regression	선형회귀	translate
+logistic regression	로지스틱 회귀	translate
+ridge regression	ridge regression	keep
+penalized regression	벌점 회귀	translate
+quantile–quantile plot	quantile–quantile plot	keep
+saddlepoint approximation	안장점 근사	translate
+prior distribution	사전분포	translate
+posterior odds	사후 오즈	translate
+multivariable regression	다변수 회귀	translate
+omitted-variable bias	누락변수 편향	translate
+Pearson residual	피어슨 잔차	translate
+deviance residual	이탈도 잔차	translate
+collider bias	충돌변수 편향	translate
+adaptive multilevel splitting	적응형 다단계 분할	translate
+pseudocount	가상 카운트	translate
+degrees of freedom	자유도	translate
+mutual information	상호정보량	translate
+principal curve	주곡선	translate
+absorbing Markov chain	흡수 마르코프 연쇄	translate
+Shannon entropy	섀넌 엔트로피	translate
+kernel density estimation	커널 밀도 추정	translate
+Moran's I	모런의 I	translate
+effective sample size	유효 표본수	translate
+Gaussian mixture model	가우스 혼합 모형	translate
+nonnegative least squares	비음수 최소제곱법	translate
+variance stabilization	분산 안정화	translate
+intraclass correlation coefficient	급내 상관계수	translate
+centered log-ratio	중심 로그비	translate
+complete separation	완전 분리	translate
+quasi-complete separation	준완전 분리	translate
+box plot	상자그림	translate
+heatmap	히트맵	translate
+violin plot	바이올린 플롯	translate
+heteroscedasticity	이분산성	translate
+variance-stabilizing transform	분산 안정화 변환	translate
+geometric mean	기하평균	translate
+shrinkage estimation	수축 추정	translate
+instrumental variable	도구변수	translate
+exclusion restriction assumption	배제 제약 가정	translate
+variance partitioning	분산 분할	translate
+Bayesian updating	베이즈 갱신	translate
+scatter plot	산점도	translate
+Bayesian inference	베이즈 추론	translate
+credible interval	신용구간	translate
+highest posterior density interval	최고 사후밀도 구간	translate
+negative log-likelihood	음의 로그 우도	translate
+likelihood ratio	우도비	translate
+phylogenetic hidden Markov model	계통 은닉 마르코프 모델	translate
+empirical Bayes model	경험적 베이즈 모델	translate
+autocorrelation	자기상관	translate
+equal-mass binning	동일 빈도 구간화	translate
+maximum mean discrepancy	최대 평균 불일치	translate
+unbalanced optimal transport	불균형 최적수송	translate
+ordinary differential equation	상미분방정식	translate
+stochastic differential equation	확률미분방정식	translate
+structural causal model	구조적 인과 모형	translate
+observational equivalence	관측 동등성	translate
+uncertainty quantification	불확실성 정량화	translate
+state-space model	상태 공간 모델	translate
+Pearson correlation	피어슨 상관계수	translate
+random seed	난수 시드	translate
+correlation matrix	상관행렬	translate
+hierarchical clustering	계층적 군집화	translate
+dendrogram	덴드로그램	translate
+phylogenetic tree	계통수	translate
+significant figures	유효숫자	translate
+empirical Bayes shrinkage	경험적 베이즈 수축	translate
+Pearson correlation coefficient	피어슨 상관계수	translate
+mixed-effects model	혼합효과 모형	translate
+clustering	군집화	translate

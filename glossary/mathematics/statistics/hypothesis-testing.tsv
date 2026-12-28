@@ -22,3 +22,14 @@ two-sided test	two-sided test	keep
 Wald test	Wald test	keep
 Wilcoxon rank-sum test	Wilcoxon rank-sum test	keep
 Z-score	Z-score	keep
+significance threshold	유의성 기준값	translate
+false positive	위양성	translate
+multiple testing correction	다중검정 보정	translate
+test statistic	검정통계량	translate
+per-comparison error rate	개별 비교 오류율	translate
+false discovery proportion	false discovery proportion	keep
+local false sign rate	국소 부호 오류율	translate
+sharp null hypothesis	sharp null hypothesis	keep
+adjusted p-value	보정 p-value	translate
+sign-flip test	부호 뒤집기 검정	translate
+nonparametric test	비모수 검정	translate
